@@ -1,0 +1,165 @@
+[
+  {
+    "auth_flow": "sasl_handshake",
+    "auth_required": true,
+    "cluster_permissions": {
+      "create": true,
+      "delete": true
+    },
+    "credential_attempts": [
+      {
+        "error": null,
+        "ok": true,
+        "password": "metricspass",
+        "token": null,
+        "username": "metrics"
+      }
+    ],
+    "credential_capabilities": {
+      "topic_count": 4
+    },
+    "defcreds_enabled": false,
+    "dump": true,
+    "dump_coverage": {
+      "complete": true,
+      "error": null,
+      "failed_count": 0,
+      "not_attempted_count": 0,
+      "partial_count": 0,
+      "requested_count": 4,
+      "status": "complete",
+      "successful_count": 4,
+      "topics": [
+        {
+          "error": null,
+          "message_count": 2,
+          "status": "success",
+          "topic": "secure.audit"
+        },
+        {
+          "error": null,
+          "message_count": 2,
+          "status": "success",
+          "topic": "secure.metrics"
+        },
+        {
+          "error": null,
+          "message_count": 3,
+          "status": "success",
+          "topic": "secure.orders"
+        },
+        {
+          "error": null,
+          "message_count": 2,
+          "status": "success",
+          "topic": "secure.pipeline"
+        }
+      ]
+    },
+    "dump_error": null,
+    "dump_errors": {},
+    "dump_partial": false,
+    "dump_results": {
+      "secure.audit": [
+        "<KAFKA_OFFSET> {\"event\":\"sasl_login\",\"user\":\"metrics\",\"source\":\"prometheus\"}",
+        "<KAFKA_OFFSET> {\"event\":\"topic_acl_update\",\"actor\":\"broker\",\"topic\":\"secure.orders\"}"
+      ],
+      "secure.metrics": [
+        "<KAFKA_OFFSET> {\"metric\":\"lag\",\"group\":\"metrics_collector\",\"value\":12}",
+        "<KAFKA_OFFSET> {\"metric\":\"consumer_errors\",\"group\":\"metrics_collector\",\"value\":1}"
+      ],
+      "secure.orders": [
+        "<KAFKA_OFFSET> {\"order_id\":\"sec-2001\",\"status\":\"queued\",\"tenant\":\"internal\"}",
+        "<KAFKA_OFFSET> {\"order_id\":\"sec-2002\",\"status\":\"processed\",\"tenant\":\"internal\"}",
+        "<KAFKA_OFFSET> {\"order_id\":\"sec-2003\",\"status\":\"failed\",\"tenant\":\"internal\",\"reason\":\"card_declined\"}"
+      ],
+      "secure.pipeline": [
+        "<KAFKA_OFFSET> {\"job\":\"nightly-etl\",\"status\":\"started\",\"secret_ref\":\"vault/data/kafka/etl\"}",
+        "<KAFKA_OFFSET> {\"job\":\"nightly-etl\",\"status\":\"completed\",\"rows\":12034}"
+      ]
+    },
+    "dump_topics": [
+      "secure.audit",
+      "secure.metrics",
+      "secure.orders",
+      "secure.pipeline"
+    ],
+    "effective_username": "metrics",
+    "error": null,
+    "host": "127.0.0.1",
+    "is_kafka": true,
+    "max_messages": 50,
+    "max_messages_explicit": true,
+    "module": "kafka",
+    "partial": false,
+    "port": 29092,
+    "provided_credentials": true,
+    "provided_credentials_ok": true,
+    "provided_password": "metricspass",
+    "provided_username": "metrics",
+    "query_topic": null,
+    "query_topic_value": null,
+    "rce": false,
+    "rce_probe_performed": true,
+    "service": "kafka",
+    "show_topics": true,
+    "show_topics_limit": null,
+    "stages": [
+      {
+        "attempt": 1,
+        "error": null,
+        "result": "ok",
+        "stage_name": "detect_protocol"
+      },
+      {
+        "attempt": 1,
+        "error": null,
+        "result": "ok",
+        "stage_name": "auth_inference_credentials"
+      },
+      {
+        "attempt": 1,
+        "error": null,
+        "result": "ok",
+        "stage_name": "access_capabilities"
+      },
+      {
+        "attempt": 1,
+        "error": null,
+        "result": "ok",
+        "stage_name": "data"
+      }
+    ],
+    "status": "valid_credentials",
+    "topic_count": 4,
+    "topic_messages": null,
+    "topic_permissions": {
+      "secure.audit": {
+        "read": true,
+        "write": null
+      },
+      "secure.metrics": {
+        "read": true,
+        "write": null
+      },
+      "secure.orders": {
+        "read": true,
+        "write": null
+      },
+      "secure.pipeline": {
+        "read": true,
+        "write": null
+      }
+    },
+    "topic_read_error": null,
+    "topics": [
+      "secure.audit",
+      "secure.metrics",
+      "secure.orders",
+      "secure.pipeline"
+    ],
+    "transport": "plaintext",
+    "transport_mode": "plaintext",
+    "write_result": null
+  }
+]

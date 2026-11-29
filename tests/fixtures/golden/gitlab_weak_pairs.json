@@ -1,0 +1,217 @@
+[
+  {
+    "attempted_credentials": [
+      {
+        "error": null,
+        "password": "<redacted>",
+        "source": "default",
+        "status": "invalid_credentials",
+        "username": "root"
+      },
+      {
+        "error": null,
+        "password": "<redacted>",
+        "source": "default",
+        "status": "invalid_credentials",
+        "username": "root"
+      },
+      {
+        "error": null,
+        "password": "<redacted>",
+        "source": "default",
+        "status": "invalid_credentials",
+        "username": "root"
+      },
+      {
+        "error": null,
+        "password": "<redacted>",
+        "source": "default",
+        "status": "invalid_credentials",
+        "username": "root"
+      },
+      {
+        "error": null,
+        "password": "<redacted>",
+        "source": "default",
+        "status": "invalid_credentials",
+        "username": "root"
+      },
+      {
+        "error": null,
+        "password": "<redacted>",
+        "source": "default",
+        "status": "invalid_credentials",
+        "username": "root"
+      },
+      {
+        "error": null,
+        "password": "<redacted>",
+        "source": "default",
+        "status": "invalid_credentials",
+        "username": "root"
+      },
+      {
+        "error": null,
+        "password": "<redacted>",
+        "source": "default",
+        "status": "invalid_credentials",
+        "username": "admin"
+      },
+      {
+        "error": null,
+        "password": "<redacted>",
+        "source": "default",
+        "status": "invalid_credentials",
+        "username": "admin"
+      },
+      {
+        "error": null,
+        "password": "<redacted>",
+        "source": "default",
+        "status": "invalid_credentials",
+        "username": "admin"
+      },
+      {
+        "error": null,
+        "password": "<redacted>",
+        "source": "default",
+        "status": "invalid_credentials",
+        "username": "admin"
+      },
+      {
+        "error": null,
+        "password": "<redacted>",
+        "source": "default",
+        "status": "invalid_credentials",
+        "username": "gitlab"
+      },
+      {
+        "error": null,
+        "password": "<redacted>",
+        "source": "default",
+        "status": "invalid_credentials",
+        "username": "gitlab"
+      },
+      {
+        "error": null,
+        "password": "<redacted>",
+        "source": "default",
+        "status": "invalid_credentials",
+        "username": "gitlab"
+      },
+      {
+        "error": null,
+        "password": "<redacted>",
+        "source": "default",
+        "status": "invalid_credentials",
+        "username": "user"
+      },
+      {
+        "error": null,
+        "password": "<redacted>",
+        "source": "default",
+        "status": "invalid_credentials",
+        "username": "user"
+      },
+      {
+        "error": null,
+        "password": "<redacted>",
+        "source": "default",
+        "status": "invalid_credentials",
+        "username": "test"
+      },
+      {
+        "error": null,
+        "password": "<redacted>",
+        "source": "default",
+        "status": "invalid_credentials",
+        "username": "guest"
+      },
+      {
+        "error": null,
+        "password": "<redacted>",
+        "source": "default",
+        "status": "invalid_credentials",
+        "username": "dev"
+      }
+    ],
+    "auth_method": null,
+    "auth_required": null,
+    "clone_dir": null,
+    "clone_requested": false,
+    "clone_results": [],
+    "clone_scope": null,
+    "container_registry": null,
+    "credentials_source": "default",
+    "detection_signals": [
+      "gitlab.probe",
+      "gitlab.product_fingerprint"
+    ],
+    "detection_status": "confirmed",
+    "error": null,
+    "gitlab_surface": "web",
+    "host": "127.0.0.1",
+    "https": false,
+    "is_gitlab": true,
+    "login_page": true,
+    "module": "gitlab",
+    "open_endpoints": [
+      {
+        "status": 200
+      },
+      {
+        "status": 200
+      },
+      {
+        "status": 200
+      }
+    ],
+    "port": 18080,
+    "project_filters": [],
+    "provided_credentials_ok": false,
+    "provided_username": "dev",
+    "public_projects": null,
+    "public_projects_count": 4,
+    "public_projects_error": null,
+    "service": "gitlab",
+    "sso_evidence": [],
+    "sso_protocol": null,
+    "sso_provider": null,
+    "stages": [
+      {
+        "attempt": 1,
+        "error": null,
+        "result": "ok",
+        "stage_name": "detect_protocol"
+      },
+      {
+        "attempt": 1,
+        "error": null,
+        "result": "ok",
+        "stage_name": "auth_inference_credentials"
+      },
+      {
+        "attempt": 1,
+        "error": null,
+        "result": "ok",
+        "stage_name": "access_capabilities"
+      },
+      {
+        "attempt": 1,
+        "error": null,
+        "result": "ok",
+        "stage_name": "data"
+      }
+    ],
+    "status": "invalid_credentials",
+    "token_access": null,
+    "token_projects": null,
+    "token_projects_count": 0,
+    "token_projects_error": null,
+    "token_provided": false,
+    "token_user": null,
+    "token_valid": null,
+    "version": null,
+    "web_credential_reason": "GitLab login rejected"
+  }
+]

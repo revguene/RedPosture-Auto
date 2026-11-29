@@ -1,0 +1,162 @@
+[
+  {
+    "anonymous_auth_probe_results": {
+      "/": "ok"
+    },
+    "auth_error": null,
+    "auth_inference_source": "root_ok",
+    "auth_mechanism": "digest",
+    "auth_probe_trace": [
+      "/:ok"
+    ],
+    "auth_required": false,
+    "can_create_znode": null,
+    "can_delete_znode": null,
+    "connect_error": null,
+    "credential_auth_probe_results": {},
+    "credential_verdict": null,
+    "credential_verification_path": null,
+    "credential_verification_reason": null,
+    "credential_verification_requested": false,
+    "credential_verification_status": "not_requested",
+    "ddl_access": "Absent",
+    "ddl_access_detail": null,
+    "ddl_access_identity": "anonymous",
+    "ddl_access_scope": "/clickhouse/task_queue/ddl",
+    "defcreds_enabled": false,
+    "dump": true,
+    "dump_error": null,
+    "dump_limit": 10,
+    "enum_error": null,
+    "error": null,
+    "expected_implementation": "clickhouse-keeper",
+    "fingerprint_confidence": "confirmed",
+    "fingerprint_errors": {},
+    "host": "127.0.0.1",
+    "implementation": "clickhouse-keeper",
+    "implementation_confidence": "confirmed",
+    "implementation_evidence": "four_letter_word",
+    "is_keeper": true,
+    "is_zookeeper": true,
+    "is_zookeeper_compatible": true,
+    "keeper_virtual_probe": null,
+    "max_znodes": 10,
+    "module": "keeper",
+    "port": 19281,
+    "probe_write_requested": false,
+    "protocol": "zookeeper",
+    "provided_credentials": false,
+    "provided_credentials_ok": null,
+    "provided_password": null,
+    "provided_username": null,
+    "query_error": null,
+    "query_znode": null,
+    "query_znode_dump": null,
+    "query_znode_dump_error": null,
+    "query_znode_value": null,
+    "quorum_status": "healthy",
+    "raft": {
+      "commit_lag": null,
+      "first_log_idx": null,
+      "first_log_term": null,
+      "followers": 0,
+      "last_committed_idx": null,
+      "last_log_idx": null,
+      "last_log_term": null,
+      "last_snapshot_idx": null,
+      "leader_committed_log_idx": null,
+      "log_dir_size": null,
+      "peer_state": null,
+      "pending_syncs": null,
+      "snapshot_dir_size": null,
+      "synced_followers": 0,
+      "target_committed_log_idx": null
+    },
+    "read_only": false,
+    "server_state": "standalone",
+    "service": "keeper",
+    "show_znodes": true,
+    "stage2_error": null,
+    "stages": [
+      {
+        "attempt": 1,
+        "error": null,
+        "result": "ok",
+        "stage_name": "detect_protocol"
+      },
+      {
+        "attempt": 1,
+        "error": null,
+        "result": "ok",
+        "stage_name": "auth_inference_credentials"
+      },
+      {
+        "attempt": 1,
+        "error": null,
+        "result": "ok",
+        "stage_name": "access_capabilities"
+      },
+      {
+        "attempt": 1,
+        "error": null,
+        "result": "ok",
+        "stage_name": "data"
+      }
+    ],
+    "status": "open_no_auth",
+    "transport": "tls",
+    "vendor": "clickhouse",
+    "verification_capability": "not_requested",
+    "version": "v24.8.14.39",
+    "znode_capability_error": null,
+    "znode_capability_identity": null,
+    "znode_capability_scope": null,
+    "znode_count": 3,
+    "znode_count_attempt_timeouts": [],
+    "znode_count_partial": false,
+    "znode_count_unknown": false,
+    "znode_details": [
+      {
+        "bytes": 0,
+        "children": 2,
+        "error": null,
+        "state": "readable"
+      },
+      {
+        "bytes": 1,
+        "children": 0,
+        "error": null,
+        "state": "readable"
+      },
+      {
+        "bytes": 1,
+        "children": 0,
+        "error": null,
+        "state": "readable"
+      }
+    ],
+    "znode_dump_items": [
+      {
+        "value": "<empty>"
+      },
+      {
+        "value": "2"
+      },
+      {
+        "value": "<base64:wA==>"
+      }
+    ],
+    "znode_truncated_reason": null,
+    "znode_values": [
+      "/keeper:<empty>",
+      "/keeper/api_version:2",
+      "/keeper/feature_flags:<base64:wA==>"
+    ],
+    "znodes": [
+      "/keeper",
+      "/keeper/api_version",
+      "/keeper/feature_flags"
+    ],
+    "znodes_truncated": false
+  }
+]

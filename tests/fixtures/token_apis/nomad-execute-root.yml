@@ -1,0 +1,11 @@
+services:
+  nomad-execute:
+    user: "0:0"
+    privileged: true
+    cgroup: private
+    init: false
+    entrypoint: [/bin/sh, /etc/nomad/execute-entrypoint.sh]
+    command: []
+    volumes: ["./nomad-execute-entrypoint.sh:/etc/nomad/execute-entrypoint.sh:ro"]
+    healthcheck:
+      disable: true

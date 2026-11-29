@@ -1,0 +1,240 @@
+[
+  {
+    "admin": true,
+    "admin_evidence": {
+      "endpoint": "/api/users",
+      "error_detail": null,
+      "http_status": 200,
+      "outcome": "ok"
+    },
+    "admin_status": "confirmed",
+    "anonymous": "denied",
+    "anonymous_endpoints": [],
+    "api_endpoint": "http://127.0.0.1:15672",
+    "attempted_credentials": [
+      {
+        "admin": true,
+        "admin_evidence": {
+          "endpoint": "/api/users",
+          "error_detail": null,
+          "http_status": 200,
+          "outcome": "ok"
+        },
+        "admin_status": "confirmed",
+        "credential_control": {
+          "error_detail": "HTTP 401; {\"error\":\"not_authorized\",\"reason\":\"Not_Authorized\"}",
+          "http_status": 401,
+          "outcome": "denied"
+        },
+        "credential_error": null,
+        "credential_http_status": 200,
+        "credential_state": "valid",
+        "error": null,
+        "password": "guest",
+        "source": "provided",
+        "status": "detected",
+        "tags": [
+          "administrator"
+        ],
+        "username": "guest"
+      }
+    ],
+    "auth_required": true,
+    "cluster_name": "redposture-commerce",
+    "credential_control": {
+      "error_detail": "HTTP 401; {\"error\":\"not_authorized\",\"reason\":\"Not_Authorized\"}",
+      "http_status": 401,
+      "outcome": "denied"
+    },
+    "credential_error": null,
+    "credential_http_status": 200,
+    "credential_password": "guest",
+    "credential_state": "valid",
+    "credential_type": "basic",
+    "credential_username": "guest",
+    "credential_verification_status": "available",
+    "default_credentials": true,
+    "detection": {
+      "overview_status": 401,
+      "rabbitmq_realm": true
+    },
+    "detection_signals": [
+      "rabbitmq.probe",
+      "rabbitmq.product_fingerprint"
+    ],
+    "detection_status": "confirmed",
+    "effective_username": "guest",
+    "enumeration": {
+      "bindings": {
+        "error_detail": null,
+        "http_status": 200,
+        "items": [
+          {
+            "destination": "legacy.tasks",
+            "destination_type": "queue",
+            "routing_key": "legacy.tasks",
+            "source": "",
+            "vhost": "/"
+          },
+          {
+            "destination": "legacy.tasks",
+            "destination_type": "queue",
+            "routing_key": "task",
+            "source": "legacy.jobs",
+            "vhost": "/"
+          }
+        ],
+        "status": "ok",
+        "truncated": false
+      },
+      "exchanges": {
+        "error_detail": null,
+        "http_status": 200,
+        "items": [
+          {
+            "auto_delete": false,
+            "durable": true,
+            "internal": false,
+            "type": "direct",
+            "vhost": "/"
+          },
+          {
+            "auto_delete": false,
+            "durable": true,
+            "internal": false,
+            "type": "direct",
+            "vhost": "/"
+          },
+          {
+            "auto_delete": false,
+            "durable": true,
+            "internal": false,
+            "type": "fanout",
+            "vhost": "/"
+          },
+          {
+            "auto_delete": false,
+            "durable": true,
+            "internal": false,
+            "type": "headers",
+            "vhost": "/"
+          },
+          {
+            "auto_delete": false,
+            "durable": true,
+            "internal": false,
+            "type": "headers",
+            "vhost": "/"
+          }
+        ],
+        "status": "ok",
+        "truncated": true
+      },
+      "nodes": {
+        "error_detail": null,
+        "http_status": 200,
+        "items": [
+          {
+            "disk_free_alarm": false,
+            "mem_alarm": false,
+            "partitions": [],
+            "running": true,
+            "type": "disc"
+          },
+          {
+            "disk_free_alarm": false,
+            "mem_alarm": false,
+            "partitions": [],
+            "running": true,
+            "type": "disc"
+          },
+          {
+            "disk_free_alarm": false,
+            "mem_alarm": false,
+            "partitions": [],
+            "running": true,
+            "type": "disc"
+          }
+        ],
+        "status": "ok",
+        "truncated": false
+      },
+      "queues": {
+        "error_detail": null,
+        "http_status": 200,
+        "items": [
+          {
+            "auto_delete": false,
+            "durable": true,
+            "type": "classic",
+            "vhost": "/"
+          }
+        ],
+        "status": "ok",
+        "truncated": false
+      },
+      "vhosts": {
+        "http_status": 200,
+        "items": [
+          {}
+        ],
+        "status": "ok",
+        "truncated": false
+      }
+    },
+    "host": "127.0.0.1",
+    "is_rabbitmq": true,
+    "module": "rabbitmq",
+    "permissions": [
+      {
+        "configure": ".*",
+        "read": ".*",
+        "user": "guest",
+        "vhost": "/",
+        "write": ".*"
+      }
+    ],
+    "permissions_error_detail": null,
+    "permissions_status": "ok",
+    "permissions_truncated": false,
+    "port": 15672,
+    "provided_credentials_ok": true,
+    "service": "rabbitmq",
+    "show_permissions": true,
+    "stages": [
+      {
+        "attempt": 1,
+        "error": null,
+        "result": "ok",
+        "stage_name": "detect_protocol"
+      },
+      {
+        "attempt": 1,
+        "error": null,
+        "result": "ok",
+        "stage_name": "auth_inference_credentials"
+      },
+      {
+        "attempt": 1,
+        "error": null,
+        "result": "ok",
+        "stage_name": "access_capabilities"
+      },
+      {
+        "attempt": 1,
+        "error": null,
+        "result": "ok",
+        "stage_name": "data"
+      }
+    ],
+    "status": "detected",
+    "tags": [
+      "administrator"
+    ],
+    "topic_permissions": [],
+    "topic_permissions_error_detail": null,
+    "topic_permissions_status": "ok",
+    "topic_permissions_truncated": false,
+    "version": "4.1.8"
+  }
+]

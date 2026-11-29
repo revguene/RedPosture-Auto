@@ -1,0 +1,318 @@
+[
+  {
+    "auth_db": "admin",
+    "auth_required": true,
+    "capabilities": {
+      "can_list_collections": true,
+      "can_list_databases": true,
+      "can_list_indexes": null,
+      "can_read_documents": true,
+      "can_run_command": null
+    },
+    "capability_coverage": {
+      "can_list_collections": {
+        "failures": 0,
+        "state": "allowed",
+        "successes": 2
+      },
+      "can_read_documents": {
+        "failures": 0,
+        "state": "allowed",
+        "successes": 4
+      }
+    },
+    "collection_targets": [],
+    "collections": [
+      {
+        "collection": "audit_events",
+        "database": "redposture",
+        "documents": 4
+      },
+      {
+        "collection": "demo_accounts",
+        "database": "redposture",
+        "documents": 5
+      },
+      {
+        "collection": "invoices",
+        "database": "billing",
+        "documents": 3
+      },
+      {
+        "collection": "service_tokens",
+        "database": "redposture",
+        "documents": 3
+      }
+    ],
+    "credential_attempts": [
+      {
+        "error": "authentication failed",
+        "ok": false,
+        "password": "12345678",
+        "token": null,
+        "username": "admin"
+      },
+      {
+        "error": "authentication failed",
+        "ok": false,
+        "password": "admin",
+        "token": null,
+        "username": "admin"
+      },
+      {
+        "error": "authentication failed",
+        "ok": false,
+        "password": "changeme",
+        "token": null,
+        "username": "admin"
+      },
+      {
+        "error": "authentication failed",
+        "ok": false,
+        "password": "mongo",
+        "token": null,
+        "username": "admin"
+      },
+      {
+        "error": "authentication failed",
+        "ok": false,
+        "password": "mongodb",
+        "token": null,
+        "username": "admin"
+      },
+      {
+        "error": "authentication failed",
+        "ok": false,
+        "password": "password",
+        "token": null,
+        "username": "admin"
+      },
+      {
+        "error": "authentication failed",
+        "ok": false,
+        "password": "dev",
+        "token": null,
+        "username": "dev"
+      },
+      {
+        "error": "authentication failed",
+        "ok": false,
+        "password": "mongo",
+        "token": null,
+        "username": "mongo"
+      },
+      {
+        "error": "authentication failed",
+        "ok": false,
+        "password": "password",
+        "token": null,
+        "username": "mongo"
+      },
+      {
+        "error": "authentication failed",
+        "ok": false,
+        "password": "mongodb",
+        "token": null,
+        "username": "mongodb"
+      },
+      {
+        "error": "authentication failed",
+        "ok": false,
+        "password": "password",
+        "token": null,
+        "username": "mongodb"
+      },
+      {
+        "error": "authentication failed",
+        "ok": false,
+        "password": "admin",
+        "token": null,
+        "username": "root"
+      },
+      {
+        "error": "authentication failed",
+        "ok": false,
+        "password": "mongo",
+        "token": null,
+        "username": "root"
+      },
+      {
+        "error": "authentication failed",
+        "ok": false,
+        "password": "mongodb",
+        "token": null,
+        "username": "root"
+      },
+      {
+        "error": "authentication failed",
+        "ok": false,
+        "password": "password",
+        "token": null,
+        "username": "root"
+      },
+      {
+        "credential_capabilities": {
+          "collection_count": 8,
+          "database_count": 5,
+          "database_error": null,
+          "server_implementation": {
+            "evidence": "authenticated_build_info",
+            "product": "MongoDB",
+            "scope": "server_reported"
+          }
+        },
+        "error": null,
+        "ok": true,
+        "password": "root",
+        "token": null,
+        "username": "root"
+      },
+      {
+        "error": "authentication failed",
+        "ok": false,
+        "password": "test",
+        "token": null,
+        "username": "test"
+      },
+      {
+        "error": "authentication failed",
+        "ok": false,
+        "password": "password",
+        "token": null,
+        "username": "user"
+      },
+      {
+        "error": "authentication failed",
+        "ok": false,
+        "password": "user",
+        "token": null,
+        "username": "user"
+      }
+    ],
+    "credential_capabilities": {
+      "collection_count": 8,
+      "database_count": 5,
+      "database_error": null,
+      "server_implementation": {
+        "evidence": "authenticated_build_info",
+        "product": "MongoDB",
+        "scope": "server_reported"
+      }
+    },
+    "credential_state": null,
+    "database": null,
+    "database_count": 5,
+    "database_names": [
+      "admin",
+      "billing",
+      "config",
+      "local",
+      "redposture"
+    ],
+    "defcreds_enabled": true,
+    "document_selector": null,
+    "documents": [],
+    "dump_documents": false,
+    "dump_limit": null,
+    "dump_safety_limit": null,
+    "effective_username": "root",
+    "error": null,
+    "hello": {
+      "isWritablePrimary": true,
+      "maxBsonObjectSize": 16777216,
+      "maxMessageSizeBytes": 48000000,
+      "maxWriteBatchSize": 100000,
+      "ok": 1.0,
+      "readOnly": false
+    },
+    "host": "127.0.0.1",
+    "index_filter": null,
+    "indexes": [],
+    "is_mongodb": true,
+    "module": "mongodb",
+    "nosql_command": null,
+    "nosql_command_database": null,
+    "nosql_command_error": null,
+    "nosql_command_result": null,
+    "operation_results": [
+      {
+        "collection": "audit_events",
+        "database": "redposture",
+        "ok": true,
+        "operation": "count_documents"
+      },
+      {
+        "collection": "demo_accounts",
+        "database": "redposture",
+        "ok": true,
+        "operation": "count_documents"
+      },
+      {
+        "collection": "invoices",
+        "database": "billing",
+        "ok": true,
+        "operation": "count_documents"
+      },
+      {
+        "collection": "service_tokens",
+        "database": "redposture",
+        "ok": true,
+        "operation": "count_documents"
+      },
+      {
+        "database": "billing",
+        "ok": true,
+        "operation": "list_collections"
+      },
+      {
+        "database": "redposture",
+        "ok": true,
+        "operation": "list_collections"
+      }
+    ],
+    "partial": false,
+    "port": 27018,
+    "projection": null,
+    "provided_credentials": true,
+    "provided_credentials_ok": null,
+    "provided_password": "root",
+    "provided_username": "root",
+    "query_documents": [],
+    "query_error": null,
+    "query_filter": null,
+    "service": "mongodb",
+    "show_collections": true,
+    "show_collections_limit": null,
+    "show_databases": true,
+    "show_databases_limit": null,
+    "show_indexes": false,
+    "show_indexes_limit": null,
+    "stages": [
+      {
+        "attempt": 1,
+        "error": null,
+        "result": "ok",
+        "stage_name": "detect_protocol"
+      },
+      {
+        "attempt": 1,
+        "error": null,
+        "result": "ok",
+        "stage_name": "auth_inference_credentials"
+      },
+      {
+        "attempt": 1,
+        "error": null,
+        "result": "ok",
+        "stage_name": "access_capabilities"
+      },
+      {
+        "attempt": 1,
+        "error": null,
+        "result": "ok",
+        "stage_name": "data"
+      }
+    ],
+    "status": "weak_default_creds"
+  }
+]

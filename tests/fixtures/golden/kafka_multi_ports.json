@@ -1,0 +1,857 @@
+[
+  {
+    "auth_required": false,
+    "cluster_permissions": {
+      "create": true,
+      "delete": true
+    },
+    "defcreds_enabled": false,
+    "dump": true,
+    "dump_coverage": {
+      "complete": true,
+      "error": null,
+      "failed_count": 0,
+      "not_attempted_count": 0,
+      "partial_count": 0,
+      "requested_count": 5,
+      "status": "complete",
+      "successful_count": 5,
+      "topics": [
+        {
+          "error": null,
+          "message_count": 3,
+          "status": "success",
+          "topic": "audit.logs"
+        },
+        {
+          "error": null,
+          "message_count": 3,
+          "status": "success",
+          "topic": "inventory.events"
+        },
+        {
+          "error": null,
+          "message_count": 4,
+          "status": "success",
+          "topic": "orders"
+        },
+        {
+          "error": null,
+          "message_count": 3,
+          "status": "success",
+          "topic": "payments.events"
+        },
+        {
+          "error": null,
+          "message_count": 3,
+          "status": "success",
+          "topic": "security.alerts"
+        }
+      ]
+    },
+    "dump_error": null,
+    "dump_errors": {},
+    "dump_partial": false,
+    "dump_results": {
+      "audit.logs": [
+        "<KAFKA_OFFSET> {\"event\":\"login\",\"user\":\"admin\",\"source_ip\":\"10.0.1.11\"}",
+        "<KAFKA_OFFSET> {\"event\":\"token_created\",\"service\":\"grafana\",\"token_hint\":\"gfa_demo_token_123\"}",
+        "<KAFKA_OFFSET> {\"event\":\"config_changed\",\"user\":\"automation\",\"path\":\"/etc/redposture/app.yml\"}"
+      ],
+      "inventory.events": [
+        "<KAFKA_OFFSET> {\"asset_id\":\"srv-001\",\"service\":\"postgres\",\"port\":5432,\"owner\":\"platform\"}",
+        "<KAFKA_OFFSET> {\"asset_id\":\"srv-002\",\"service\":\"kafka\",\"port\":9092,\"owner\":\"data\"}",
+        "<KAFKA_OFFSET> {\"asset_id\":\"srv-003\",\"service\":\"zookeeper\",\"port\":2181,\"owner\":\"data\"}"
+      ],
+      "orders": [
+        "<KAFKA_OFFSET> {\"order_id\":\"ord-1001\",\"status\":\"created\",\"amount\":99.50}",
+        "<KAFKA_OFFSET> {\"order_id\":\"ord-1002\",\"status\":\"paid\",\"amount\":149.00}",
+        "<KAFKA_OFFSET> {\"order_id\":\"ord-1003\",\"status\":\"refunded\",\"amount\":49.00}",
+        "<KAFKA_OFFSET> {\"order\":1,\"api_key\":\"kfk_live_AKIA7SECRET2026\",\"db\":\"postgres://admin:S3cret@db:5432/app\"}"
+      ],
+      "payments.events": [
+        "<KAFKA_OFFSET> {\"payment_id\":\"pay-3001\",\"provider\":\"stripe\",\"status\":\"authorized\",\"amount\":149.00}",
+        "<KAFKA_OFFSET> {\"payment_id\":\"pay-3002\",\"provider\":\"adyen\",\"status\":\"captured\",\"amount\":99.50}",
+        "<KAFKA_OFFSET> {\"payment_id\":\"pay-3003\",\"provider\":\"stripe\",\"status\":\"failed\",\"reason\":\"insufficient_funds\"}"
+      ],
+      "security.alerts": [
+        "<KAFKA_OFFSET> {\"alert_id\":\"sec-9001\",\"severity\":\"high\",\"rule\":\"public_admin_panel\",\"target\":\"grafana-open\"}",
+        "<KAFKA_OFFSET> {\"alert_id\":\"sec-9002\",\"severity\":\"medium\",\"rule\":\"weak_password\",\"target\":\"redis-open\"}",
+        "<KAFKA_OFFSET> {\"alert_id\":\"sec-9003\",\"severity\":\"low\",\"rule\":\"debug_endpoint\",\"target\":\"exporter-lab\"}"
+      ]
+    },
+    "dump_topics": [
+      "audit.logs",
+      "inventory.events",
+      "orders",
+      "payments.events",
+      "security.alerts"
+    ],
+    "effective_username": null,
+    "error": null,
+    "host": "127.0.0.1",
+    "is_kafka": true,
+    "max_messages": 10,
+    "max_messages_explicit": true,
+    "module": "kafka",
+    "partial": false,
+    "port": 39092,
+    "provided_credentials": false,
+    "provided_credentials_ok": null,
+    "provided_password": null,
+    "provided_username": null,
+    "query_topic": null,
+    "query_topic_value": null,
+    "rce": false,
+    "rce_probe_performed": true,
+    "service": "kafka",
+    "show_topics": true,
+    "show_topics_limit": null,
+    "stages": [
+      {
+        "attempt": 1,
+        "error": null,
+        "result": "ok",
+        "stage_name": "detect_protocol"
+      },
+      {
+        "attempt": 1,
+        "error": null,
+        "result": "ok",
+        "stage_name": "auth_inference_credentials"
+      },
+      {
+        "attempt": 1,
+        "error": null,
+        "result": "ok",
+        "stage_name": "access_capabilities"
+      },
+      {
+        "attempt": 1,
+        "error": null,
+        "result": "ok",
+        "stage_name": "data"
+      }
+    ],
+    "status": "open_no_auth",
+    "topic_count": 5,
+    "topic_messages": null,
+    "topic_permissions": {
+      "audit.logs": {
+        "read": true,
+        "write": null
+      },
+      "inventory.events": {
+        "read": true,
+        "write": null
+      },
+      "orders": {
+        "read": true,
+        "write": null
+      },
+      "payments.events": {
+        "read": true,
+        "write": null
+      },
+      "security.alerts": {
+        "read": true,
+        "write": null
+      }
+    },
+    "topic_read_error": null,
+    "topics": [
+      "audit.logs",
+      "inventory.events",
+      "orders",
+      "payments.events",
+      "security.alerts"
+    ],
+    "transport": "plaintext",
+    "transport_mode": "plaintext",
+    "write_result": null
+  },
+  {
+    "auth_required": false,
+    "cluster_permissions": {
+      "create": true,
+      "delete": true
+    },
+    "defcreds_enabled": false,
+    "dump": true,
+    "dump_coverage": {
+      "complete": true,
+      "error": null,
+      "failed_count": 0,
+      "not_attempted_count": 0,
+      "partial_count": 0,
+      "requested_count": 5,
+      "status": "complete",
+      "successful_count": 5,
+      "topics": [
+        {
+          "error": null,
+          "message_count": 3,
+          "status": "success",
+          "topic": "audit.logs"
+        },
+        {
+          "error": null,
+          "message_count": 3,
+          "status": "success",
+          "topic": "inventory.events"
+        },
+        {
+          "error": null,
+          "message_count": 4,
+          "status": "success",
+          "topic": "orders"
+        },
+        {
+          "error": null,
+          "message_count": 3,
+          "status": "success",
+          "topic": "payments.events"
+        },
+        {
+          "error": null,
+          "message_count": 3,
+          "status": "success",
+          "topic": "security.alerts"
+        }
+      ]
+    },
+    "dump_error": null,
+    "dump_errors": {},
+    "dump_partial": false,
+    "dump_results": {
+      "audit.logs": [
+        "<KAFKA_OFFSET> {\"event\":\"login\",\"user\":\"admin\",\"source_ip\":\"10.0.1.11\"}",
+        "<KAFKA_OFFSET> {\"event\":\"token_created\",\"service\":\"grafana\",\"token_hint\":\"gfa_demo_token_123\"}",
+        "<KAFKA_OFFSET> {\"event\":\"config_changed\",\"user\":\"automation\",\"path\":\"/etc/redposture/app.yml\"}"
+      ],
+      "inventory.events": [
+        "<KAFKA_OFFSET> {\"asset_id\":\"srv-001\",\"service\":\"postgres\",\"port\":5432,\"owner\":\"platform\"}",
+        "<KAFKA_OFFSET> {\"asset_id\":\"srv-002\",\"service\":\"kafka\",\"port\":9092,\"owner\":\"data\"}",
+        "<KAFKA_OFFSET> {\"asset_id\":\"srv-003\",\"service\":\"zookeeper\",\"port\":2181,\"owner\":\"data\"}"
+      ],
+      "orders": [
+        "<KAFKA_OFFSET> {\"order_id\":\"ord-1001\",\"status\":\"created\",\"amount\":99.50}",
+        "<KAFKA_OFFSET> {\"order_id\":\"ord-1002\",\"status\":\"paid\",\"amount\":149.00}",
+        "<KAFKA_OFFSET> {\"order_id\":\"ord-1003\",\"status\":\"refunded\",\"amount\":49.00}",
+        "<KAFKA_OFFSET> {\"order\":1,\"api_key\":\"kfk_live_AKIA7SECRET2026\",\"db\":\"postgres://admin:S3cret@db:5432/app\"}"
+      ],
+      "payments.events": [
+        "<KAFKA_OFFSET> {\"payment_id\":\"pay-3001\",\"provider\":\"stripe\",\"status\":\"authorized\",\"amount\":149.00}",
+        "<KAFKA_OFFSET> {\"payment_id\":\"pay-3002\",\"provider\":\"adyen\",\"status\":\"captured\",\"amount\":99.50}",
+        "<KAFKA_OFFSET> {\"payment_id\":\"pay-3003\",\"provider\":\"stripe\",\"status\":\"failed\",\"reason\":\"insufficient_funds\"}"
+      ],
+      "security.alerts": [
+        "<KAFKA_OFFSET> {\"alert_id\":\"sec-9001\",\"severity\":\"high\",\"rule\":\"public_admin_panel\",\"target\":\"grafana-open\"}",
+        "<KAFKA_OFFSET> {\"alert_id\":\"sec-9002\",\"severity\":\"medium\",\"rule\":\"weak_password\",\"target\":\"redis-open\"}",
+        "<KAFKA_OFFSET> {\"alert_id\":\"sec-9003\",\"severity\":\"low\",\"rule\":\"debug_endpoint\",\"target\":\"exporter-lab\"}"
+      ]
+    },
+    "dump_topics": [
+      "audit.logs",
+      "inventory.events",
+      "orders",
+      "payments.events",
+      "security.alerts"
+    ],
+    "effective_username": null,
+    "error": null,
+    "host": "127.0.0.1",
+    "is_kafka": true,
+    "max_messages": 10,
+    "max_messages_explicit": true,
+    "module": "kafka",
+    "partial": false,
+    "port": 39093,
+    "provided_credentials": false,
+    "provided_credentials_ok": null,
+    "provided_password": null,
+    "provided_username": null,
+    "query_topic": null,
+    "query_topic_value": null,
+    "rce": false,
+    "rce_probe_performed": true,
+    "service": "kafka",
+    "show_topics": true,
+    "show_topics_limit": null,
+    "stages": [
+      {
+        "attempt": 1,
+        "error": null,
+        "result": "ok",
+        "stage_name": "detect_protocol"
+      },
+      {
+        "attempt": 1,
+        "error": null,
+        "result": "ok",
+        "stage_name": "auth_inference_credentials"
+      },
+      {
+        "attempt": 1,
+        "error": null,
+        "result": "ok",
+        "stage_name": "access_capabilities"
+      },
+      {
+        "attempt": 1,
+        "error": null,
+        "result": "ok",
+        "stage_name": "data"
+      }
+    ],
+    "status": "open_no_auth",
+    "topic_count": 5,
+    "topic_messages": null,
+    "topic_permissions": {
+      "audit.logs": {
+        "read": true,
+        "write": null
+      },
+      "inventory.events": {
+        "read": true,
+        "write": null
+      },
+      "orders": {
+        "read": true,
+        "write": null
+      },
+      "payments.events": {
+        "read": true,
+        "write": null
+      },
+      "security.alerts": {
+        "read": true,
+        "write": null
+      }
+    },
+    "topic_read_error": null,
+    "topics": [
+      "audit.logs",
+      "inventory.events",
+      "orders",
+      "payments.events",
+      "security.alerts"
+    ],
+    "transport": "plaintext",
+    "transport_mode": "plaintext",
+    "write_result": null
+  },
+  {
+    "auth_required": false,
+    "cluster_permissions": {
+      "create": true,
+      "delete": true
+    },
+    "defcreds_enabled": false,
+    "dump": true,
+    "dump_coverage": {
+      "complete": true,
+      "error": null,
+      "failed_count": 0,
+      "not_attempted_count": 0,
+      "partial_count": 0,
+      "requested_count": 5,
+      "status": "complete",
+      "successful_count": 5,
+      "topics": [
+        {
+          "error": null,
+          "message_count": 3,
+          "status": "success",
+          "topic": "audit.logs"
+        },
+        {
+          "error": null,
+          "message_count": 3,
+          "status": "success",
+          "topic": "inventory.events"
+        },
+        {
+          "error": null,
+          "message_count": 4,
+          "status": "success",
+          "topic": "orders"
+        },
+        {
+          "error": null,
+          "message_count": 3,
+          "status": "success",
+          "topic": "payments.events"
+        },
+        {
+          "error": null,
+          "message_count": 3,
+          "status": "success",
+          "topic": "security.alerts"
+        }
+      ]
+    },
+    "dump_error": null,
+    "dump_errors": {},
+    "dump_partial": false,
+    "dump_results": {
+      "audit.logs": [
+        "<KAFKA_OFFSET> {\"event\":\"login\",\"user\":\"admin\",\"source_ip\":\"10.0.1.11\"}",
+        "<KAFKA_OFFSET> {\"event\":\"token_created\",\"service\":\"grafana\",\"token_hint\":\"gfa_demo_token_123\"}",
+        "<KAFKA_OFFSET> {\"event\":\"config_changed\",\"user\":\"automation\",\"path\":\"/etc/redposture/app.yml\"}"
+      ],
+      "inventory.events": [
+        "<KAFKA_OFFSET> {\"asset_id\":\"srv-001\",\"service\":\"postgres\",\"port\":5432,\"owner\":\"platform\"}",
+        "<KAFKA_OFFSET> {\"asset_id\":\"srv-002\",\"service\":\"kafka\",\"port\":9092,\"owner\":\"data\"}",
+        "<KAFKA_OFFSET> {\"asset_id\":\"srv-003\",\"service\":\"zookeeper\",\"port\":2181,\"owner\":\"data\"}"
+      ],
+      "orders": [
+        "<KAFKA_OFFSET> {\"order_id\":\"ord-1001\",\"status\":\"created\",\"amount\":99.50}",
+        "<KAFKA_OFFSET> {\"order_id\":\"ord-1002\",\"status\":\"paid\",\"amount\":149.00}",
+        "<KAFKA_OFFSET> {\"order_id\":\"ord-1003\",\"status\":\"refunded\",\"amount\":49.00}",
+        "<KAFKA_OFFSET> {\"order\":1,\"api_key\":\"kfk_live_AKIA7SECRET2026\",\"db\":\"postgres://admin:S3cret@db:5432/app\"}"
+      ],
+      "payments.events": [
+        "<KAFKA_OFFSET> {\"payment_id\":\"pay-3001\",\"provider\":\"stripe\",\"status\":\"authorized\",\"amount\":149.00}",
+        "<KAFKA_OFFSET> {\"payment_id\":\"pay-3002\",\"provider\":\"adyen\",\"status\":\"captured\",\"amount\":99.50}",
+        "<KAFKA_OFFSET> {\"payment_id\":\"pay-3003\",\"provider\":\"stripe\",\"status\":\"failed\",\"reason\":\"insufficient_funds\"}"
+      ],
+      "security.alerts": [
+        "<KAFKA_OFFSET> {\"alert_id\":\"sec-9001\",\"severity\":\"high\",\"rule\":\"public_admin_panel\",\"target\":\"grafana-open\"}",
+        "<KAFKA_OFFSET> {\"alert_id\":\"sec-9002\",\"severity\":\"medium\",\"rule\":\"weak_password\",\"target\":\"redis-open\"}",
+        "<KAFKA_OFFSET> {\"alert_id\":\"sec-9003\",\"severity\":\"low\",\"rule\":\"debug_endpoint\",\"target\":\"exporter-lab\"}"
+      ]
+    },
+    "dump_topics": [
+      "audit.logs",
+      "inventory.events",
+      "orders",
+      "payments.events",
+      "security.alerts"
+    ],
+    "effective_username": null,
+    "error": null,
+    "host": "127.0.0.1",
+    "is_kafka": true,
+    "max_messages": 10,
+    "max_messages_explicit": true,
+    "module": "kafka",
+    "partial": false,
+    "port": 39094,
+    "provided_credentials": false,
+    "provided_credentials_ok": null,
+    "provided_password": null,
+    "provided_username": null,
+    "query_topic": null,
+    "query_topic_value": null,
+    "rce": false,
+    "rce_probe_performed": true,
+    "service": "kafka",
+    "show_topics": true,
+    "show_topics_limit": null,
+    "stages": [
+      {
+        "attempt": 1,
+        "error": null,
+        "result": "ok",
+        "stage_name": "detect_protocol"
+      },
+      {
+        "attempt": 1,
+        "error": null,
+        "result": "ok",
+        "stage_name": "auth_inference_credentials"
+      },
+      {
+        "attempt": 1,
+        "error": null,
+        "result": "ok",
+        "stage_name": "access_capabilities"
+      },
+      {
+        "attempt": 1,
+        "error": null,
+        "result": "ok",
+        "stage_name": "data"
+      }
+    ],
+    "status": "open_no_auth",
+    "topic_count": 5,
+    "topic_messages": null,
+    "topic_permissions": {
+      "audit.logs": {
+        "read": true,
+        "write": null
+      },
+      "inventory.events": {
+        "read": true,
+        "write": null
+      },
+      "orders": {
+        "read": true,
+        "write": null
+      },
+      "payments.events": {
+        "read": true,
+        "write": null
+      },
+      "security.alerts": {
+        "read": true,
+        "write": null
+      }
+    },
+    "topic_read_error": null,
+    "topics": [
+      "audit.logs",
+      "inventory.events",
+      "orders",
+      "payments.events",
+      "security.alerts"
+    ],
+    "transport": "plaintext",
+    "transport_mode": "plaintext",
+    "write_result": null
+  },
+  {
+    "auth_required": false,
+    "cluster_permissions": {
+      "create": true,
+      "delete": true
+    },
+    "defcreds_enabled": false,
+    "dump": true,
+    "dump_coverage": {
+      "complete": true,
+      "error": null,
+      "failed_count": 0,
+      "not_attempted_count": 0,
+      "partial_count": 0,
+      "requested_count": 5,
+      "status": "complete",
+      "successful_count": 5,
+      "topics": [
+        {
+          "error": null,
+          "message_count": 3,
+          "status": "success",
+          "topic": "audit.logs"
+        },
+        {
+          "error": null,
+          "message_count": 3,
+          "status": "success",
+          "topic": "inventory.events"
+        },
+        {
+          "error": null,
+          "message_count": 4,
+          "status": "success",
+          "topic": "orders"
+        },
+        {
+          "error": null,
+          "message_count": 3,
+          "status": "success",
+          "topic": "payments.events"
+        },
+        {
+          "error": null,
+          "message_count": 3,
+          "status": "success",
+          "topic": "security.alerts"
+        }
+      ]
+    },
+    "dump_error": null,
+    "dump_errors": {},
+    "dump_partial": false,
+    "dump_results": {
+      "audit.logs": [
+        "<KAFKA_OFFSET> {\"event\":\"login\",\"user\":\"admin\",\"source_ip\":\"10.0.1.11\"}",
+        "<KAFKA_OFFSET> {\"event\":\"token_created\",\"service\":\"grafana\",\"token_hint\":\"gfa_demo_token_123\"}",
+        "<KAFKA_OFFSET> {\"event\":\"config_changed\",\"user\":\"automation\",\"path\":\"/etc/redposture/app.yml\"}"
+      ],
+      "inventory.events": [
+        "<KAFKA_OFFSET> {\"asset_id\":\"srv-001\",\"service\":\"postgres\",\"port\":5432,\"owner\":\"platform\"}",
+        "<KAFKA_OFFSET> {\"asset_id\":\"srv-002\",\"service\":\"kafka\",\"port\":9092,\"owner\":\"data\"}",
+        "<KAFKA_OFFSET> {\"asset_id\":\"srv-003\",\"service\":\"zookeeper\",\"port\":2181,\"owner\":\"data\"}"
+      ],
+      "orders": [
+        "<KAFKA_OFFSET> {\"order_id\":\"ord-1001\",\"status\":\"created\",\"amount\":99.50}",
+        "<KAFKA_OFFSET> {\"order_id\":\"ord-1002\",\"status\":\"paid\",\"amount\":149.00}",
+        "<KAFKA_OFFSET> {\"order_id\":\"ord-1003\",\"status\":\"refunded\",\"amount\":49.00}",
+        "<KAFKA_OFFSET> {\"order\":1,\"api_key\":\"kfk_live_AKIA7SECRET2026\",\"db\":\"postgres://admin:S3cret@db:5432/app\"}"
+      ],
+      "payments.events": [
+        "<KAFKA_OFFSET> {\"payment_id\":\"pay-3001\",\"provider\":\"stripe\",\"status\":\"authorized\",\"amount\":149.00}",
+        "<KAFKA_OFFSET> {\"payment_id\":\"pay-3002\",\"provider\":\"adyen\",\"status\":\"captured\",\"amount\":99.50}",
+        "<KAFKA_OFFSET> {\"payment_id\":\"pay-3003\",\"provider\":\"stripe\",\"status\":\"failed\",\"reason\":\"insufficient_funds\"}"
+      ],
+      "security.alerts": [
+        "<KAFKA_OFFSET> {\"alert_id\":\"sec-9001\",\"severity\":\"high\",\"rule\":\"public_admin_panel\",\"target\":\"grafana-open\"}",
+        "<KAFKA_OFFSET> {\"alert_id\":\"sec-9002\",\"severity\":\"medium\",\"rule\":\"weak_password\",\"target\":\"redis-open\"}",
+        "<KAFKA_OFFSET> {\"alert_id\":\"sec-9003\",\"severity\":\"low\",\"rule\":\"debug_endpoint\",\"target\":\"exporter-lab\"}"
+      ]
+    },
+    "dump_topics": [
+      "audit.logs",
+      "inventory.events",
+      "orders",
+      "payments.events",
+      "security.alerts"
+    ],
+    "effective_username": null,
+    "error": null,
+    "host": "127.0.0.1",
+    "is_kafka": true,
+    "max_messages": 10,
+    "max_messages_explicit": true,
+    "module": "kafka",
+    "partial": false,
+    "port": 39095,
+    "provided_credentials": false,
+    "provided_credentials_ok": null,
+    "provided_password": null,
+    "provided_username": null,
+    "query_topic": null,
+    "query_topic_value": null,
+    "rce": false,
+    "rce_probe_performed": true,
+    "service": "kafka",
+    "show_topics": true,
+    "show_topics_limit": null,
+    "stages": [
+      {
+        "attempt": 1,
+        "error": null,
+        "result": "ok",
+        "stage_name": "detect_protocol"
+      },
+      {
+        "attempt": 1,
+        "error": null,
+        "result": "ok",
+        "stage_name": "auth_inference_credentials"
+      },
+      {
+        "attempt": 1,
+        "error": null,
+        "result": "ok",
+        "stage_name": "access_capabilities"
+      },
+      {
+        "attempt": 1,
+        "error": null,
+        "result": "ok",
+        "stage_name": "data"
+      }
+    ],
+    "status": "open_no_auth",
+    "topic_count": 5,
+    "topic_messages": null,
+    "topic_permissions": {
+      "audit.logs": {
+        "read": true,
+        "write": null
+      },
+      "inventory.events": {
+        "read": true,
+        "write": null
+      },
+      "orders": {
+        "read": true,
+        "write": null
+      },
+      "payments.events": {
+        "read": true,
+        "write": null
+      },
+      "security.alerts": {
+        "read": true,
+        "write": null
+      }
+    },
+    "topic_read_error": null,
+    "topics": [
+      "audit.logs",
+      "inventory.events",
+      "orders",
+      "payments.events",
+      "security.alerts"
+    ],
+    "transport": "plaintext",
+    "transport_mode": "plaintext",
+    "write_result": null
+  },
+  {
+    "auth_required": false,
+    "cluster_permissions": {
+      "create": true,
+      "delete": true
+    },
+    "defcreds_enabled": false,
+    "dump": true,
+    "dump_coverage": {
+      "complete": true,
+      "error": null,
+      "failed_count": 0,
+      "not_attempted_count": 0,
+      "partial_count": 0,
+      "requested_count": 5,
+      "status": "complete",
+      "successful_count": 5,
+      "topics": [
+        {
+          "error": null,
+          "message_count": 3,
+          "status": "success",
+          "topic": "audit.logs"
+        },
+        {
+          "error": null,
+          "message_count": 3,
+          "status": "success",
+          "topic": "inventory.events"
+        },
+        {
+          "error": null,
+          "message_count": 4,
+          "status": "success",
+          "topic": "orders"
+        },
+        {
+          "error": null,
+          "message_count": 3,
+          "status": "success",
+          "topic": "payments.events"
+        },
+        {
+          "error": null,
+          "message_count": 3,
+          "status": "success",
+          "topic": "security.alerts"
+        }
+      ]
+    },
+    "dump_error": null,
+    "dump_errors": {},
+    "dump_partial": false,
+    "dump_results": {
+      "audit.logs": [
+        "<KAFKA_OFFSET> {\"event\":\"login\",\"user\":\"admin\",\"source_ip\":\"10.0.1.11\"}",
+        "<KAFKA_OFFSET> {\"event\":\"token_created\",\"service\":\"grafana\",\"token_hint\":\"gfa_demo_token_123\"}",
+        "<KAFKA_OFFSET> {\"event\":\"config_changed\",\"user\":\"automation\",\"path\":\"/etc/redposture/app.yml\"}"
+      ],
+      "inventory.events": [
+        "<KAFKA_OFFSET> {\"asset_id\":\"srv-001\",\"service\":\"postgres\",\"port\":5432,\"owner\":\"platform\"}",
+        "<KAFKA_OFFSET> {\"asset_id\":\"srv-002\",\"service\":\"kafka\",\"port\":9092,\"owner\":\"data\"}",
+        "<KAFKA_OFFSET> {\"asset_id\":\"srv-003\",\"service\":\"zookeeper\",\"port\":2181,\"owner\":\"data\"}"
+      ],
+      "orders": [
+        "<KAFKA_OFFSET> {\"order_id\":\"ord-1001\",\"status\":\"created\",\"amount\":99.50}",
+        "<KAFKA_OFFSET> {\"order_id\":\"ord-1002\",\"status\":\"paid\",\"amount\":149.00}",
+        "<KAFKA_OFFSET> {\"order_id\":\"ord-1003\",\"status\":\"refunded\",\"amount\":49.00}",
+        "<KAFKA_OFFSET> {\"order\":1,\"api_key\":\"kfk_live_AKIA7SECRET2026\",\"db\":\"postgres://admin:S3cret@db:5432/app\"}"
+      ],
+      "payments.events": [
+        "<KAFKA_OFFSET> {\"payment_id\":\"pay-3001\",\"provider\":\"stripe\",\"status\":\"authorized\",\"amount\":149.00}",
+        "<KAFKA_OFFSET> {\"payment_id\":\"pay-3002\",\"provider\":\"adyen\",\"status\":\"captured\",\"amount\":99.50}",
+        "<KAFKA_OFFSET> {\"payment_id\":\"pay-3003\",\"provider\":\"stripe\",\"status\":\"failed\",\"reason\":\"insufficient_funds\"}"
+      ],
+      "security.alerts": [
+        "<KAFKA_OFFSET> {\"alert_id\":\"sec-9001\",\"severity\":\"high\",\"rule\":\"public_admin_panel\",\"target\":\"grafana-open\"}",
+        "<KAFKA_OFFSET> {\"alert_id\":\"sec-9002\",\"severity\":\"medium\",\"rule\":\"weak_password\",\"target\":\"redis-open\"}",
+        "<KAFKA_OFFSET> {\"alert_id\":\"sec-9003\",\"severity\":\"low\",\"rule\":\"debug_endpoint\",\"target\":\"exporter-lab\"}"
+      ]
+    },
+    "dump_topics": [
+      "audit.logs",
+      "inventory.events",
+      "orders",
+      "payments.events",
+      "security.alerts"
+    ],
+    "effective_username": null,
+    "error": null,
+    "host": "127.0.0.1",
+    "is_kafka": true,
+    "max_messages": 10,
+    "max_messages_explicit": true,
+    "module": "kafka",
+    "partial": false,
+    "port": 9092,
+    "provided_credentials": false,
+    "provided_credentials_ok": null,
+    "provided_password": null,
+    "provided_username": null,
+    "query_topic": null,
+    "query_topic_value": null,
+    "rce": false,
+    "rce_probe_performed": true,
+    "service": "kafka",
+    "show_topics": true,
+    "show_topics_limit": null,
+    "stages": [
+      {
+        "attempt": 1,
+        "error": null,
+        "result": "ok",
+        "stage_name": "detect_protocol"
+      },
+      {
+        "attempt": 1,
+        "error": null,
+        "result": "ok",
+        "stage_name": "auth_inference_credentials"
+      },
+      {
+        "attempt": 1,
+        "error": null,
+        "result": "ok",
+        "stage_name": "access_capabilities"
+      },
+      {
+        "attempt": 1,
+        "error": null,
+        "result": "ok",
+        "stage_name": "data"
+      }
+    ],
+    "status": "open_no_auth",
+    "topic_count": 5,
+    "topic_messages": null,
+    "topic_permissions": {
+      "audit.logs": {
+        "read": true,
+        "write": null
+      },
+      "inventory.events": {
+        "read": true,
+        "write": null
+      },
+      "orders": {
+        "read": true,
+        "write": null
+      },
+      "payments.events": {
+        "read": true,
+        "write": null
+      },
+      "security.alerts": {
+        "read": true,
+        "write": null
+      }
+    },
+    "topic_read_error": null,
+    "topics": [
+      "audit.logs",
+      "inventory.events",
+      "orders",
+      "payments.events",
+      "security.alerts"
+    ],
+    "transport": "plaintext",
+    "transport_mode": "plaintext",
+    "write_result": null
+  }
+]

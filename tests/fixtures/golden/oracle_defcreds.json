@@ -1,0 +1,443 @@
+[
+  {
+    "auth_required": true,
+    "banner": "Oracle AI Database 26ai Free Release 23.26.3.0.0 - Develop, Learn, and Run for Free\nVersion 23.26.3.0.0",
+    "capabilities": {
+      "can_list_dblinks": null,
+      "can_list_tables": null,
+      "can_list_users": true,
+      "can_privesc_check": null,
+      "can_query": true,
+      "can_read_hashes": null
+    },
+    "capability_evidence": {
+      "can_list_dblinks": {
+        "complete": false,
+        "error": null,
+        "scope": null,
+        "state": "not_requested"
+      },
+      "can_list_tables": {
+        "complete": false,
+        "error": null,
+        "scope": null,
+        "state": "not_requested"
+      },
+      "can_list_users": {
+        "complete": true,
+        "error": null,
+        "result_scope": "ALL_USERS",
+        "scope": "ALL_USERS",
+        "state": "allowed"
+      },
+      "can_privesc_check": {
+        "complete": false,
+        "error": null,
+        "scope": null,
+        "state": "not_requested"
+      },
+      "can_query": {
+        "complete": true,
+        "error": null,
+        "scope": "completed USERENV query from DUAL",
+        "state": "allowed"
+      },
+      "can_read_hashes": {
+        "complete": false,
+        "error": null,
+        "scope": null,
+        "state": "not_requested"
+      }
+    },
+    "cdb_name": "FREE",
+    "con_name": "FREEPDB1",
+    "connect_service": "FREEPDB1",
+    "connect_sid": null,
+    "credential_attempts": [
+      {
+        "error": "invalid credentials",
+        "ok": false,
+        "password": "admin",
+        "source": "default",
+        "token": null,
+        "username": "admin"
+      },
+      {
+        "error": "invalid credentials",
+        "ok": false,
+        "password": "changeme",
+        "source": "default",
+        "token": null,
+        "username": "admin"
+      },
+      {
+        "error": "invalid credentials",
+        "ok": false,
+        "password": "oracle",
+        "source": "default",
+        "token": null,
+        "username": "admin"
+      },
+      {
+        "error": "invalid credentials",
+        "ok": false,
+        "password": "password",
+        "source": "default",
+        "token": null,
+        "username": "admin"
+      },
+      {
+        "error": "account locked",
+        "ok": false,
+        "password": "dbsnmp",
+        "source": "default",
+        "token": null,
+        "username": "dbsnmp"
+      },
+      {
+        "error": "invalid credentials",
+        "ok": false,
+        "password": "dev",
+        "source": "default",
+        "token": null,
+        "username": "dev"
+      },
+      {
+        "error": "invalid credentials",
+        "ok": false,
+        "password": "hr",
+        "source": "default",
+        "token": null,
+        "username": "hr"
+      },
+      {
+        "error": "account locked",
+        "ok": false,
+        "password": "outln",
+        "source": "default",
+        "token": null,
+        "username": "outln"
+      },
+      {
+        "error": "invalid credentials",
+        "ok": false,
+        "password": "oracle",
+        "source": "default",
+        "token": null,
+        "username": "pdbadmin"
+      },
+      {
+        "error": "invalid credentials",
+        "ok": false,
+        "password": "pdbadmin",
+        "source": "default",
+        "token": null,
+        "username": "pdbadmin"
+      },
+      {
+        "error": "invalid credentials",
+        "ok": false,
+        "password": "scott",
+        "source": "default",
+        "token": null,
+        "username": "scott"
+      },
+      {
+        "credential_capabilities": {
+          "server_implementation": {
+            "evidence": "authenticated_database_banner",
+            "product": "Oracle Database",
+            "scope": "sql_backend"
+          }
+        },
+        "error": null,
+        "ok": true,
+        "password": "tiger",
+        "source": "default",
+        "token": null,
+        "username": "scott"
+      },
+      {
+        "error": "ORA-28009: connection as SYS should be as SYSDBA or SYSOPER\nHelp: https://docs.oracle.com/error-help/db/ora-28009/",
+        "ok": false,
+        "password": "change_on_install",
+        "source": "default",
+        "token": null,
+        "username": "sys"
+      },
+      {
+        "error": "ORA-28009: connection as SYS should be as SYSDBA or SYSOPER\nHelp: https://docs.oracle.com/error-help/db/ora-28009/",
+        "ok": false,
+        "password": "oracle",
+        "source": "default",
+        "token": null,
+        "username": "sys"
+      },
+      {
+        "error": "ORA-28009: connection as SYS should be as SYSDBA or SYSOPER\nHelp: https://docs.oracle.com/error-help/db/ora-28009/",
+        "ok": false,
+        "password": "sys",
+        "source": "default",
+        "token": null,
+        "username": "sys"
+      },
+      {
+        "error": "invalid credentials",
+        "ok": false,
+        "password": "12345678",
+        "source": "default",
+        "token": null,
+        "username": "system"
+      },
+      {
+        "error": "invalid credentials",
+        "ok": false,
+        "password": "manager",
+        "source": "default",
+        "token": null,
+        "username": "system"
+      },
+      {
+        "credential_capabilities": {
+          "server_implementation": {
+            "evidence": "authenticated_database_banner",
+            "product": "Oracle Database",
+            "scope": "sql_backend"
+          }
+        },
+        "error": null,
+        "ok": true,
+        "password": "oracle",
+        "source": "default",
+        "token": null,
+        "username": "system"
+      },
+      {
+        "error": "invalid credentials",
+        "ok": false,
+        "password": "system",
+        "source": "default",
+        "token": null,
+        "username": "system"
+      },
+      {
+        "error": "invalid credentials",
+        "ok": false,
+        "password": "test",
+        "source": "default",
+        "token": null,
+        "username": "test"
+      },
+      {
+        "error": "invalid credentials",
+        "ok": false,
+        "password": "user",
+        "source": "default",
+        "token": null,
+        "username": "user"
+      }
+    ],
+    "db_links": [],
+    "defcreds_enabled": true,
+    "effective_username": "scott",
+    "error": null,
+    "exec_result": null,
+    "file_results": [],
+    "hashes": [],
+    "host": "127.0.0.1",
+    "is_oracle": true,
+    "listener_dump": null,
+    "listener_password_protected": false,
+    "listener_restricted": false,
+    "listener_services": [
+      {
+        "auth_required": true,
+        "error": "invalid credentials",
+        "exists": true,
+        "protocol": "tcp",
+        "service": "FREEPDB1",
+        "sid": null,
+        "status": "available"
+      }
+    ],
+    "listener_sids": [],
+    "listener_targets": [
+      {
+        "auth_required": true,
+        "error": "invalid credentials",
+        "exists": true,
+        "protocol": "tcp",
+        "service": "FREEPDB1",
+        "sid": null,
+        "status": "available"
+      }
+    ],
+    "module": "oracle",
+    "nne_check": null,
+    "pdbs": [],
+    "port": 1521,
+    "privesc_chain": [],
+    "privesc_chain_executed": [],
+    "privesc_findings": [],
+    "privileges": [],
+    "provided_credentials": true,
+    "provided_password": "tiger",
+    "provided_username": "scott",
+    "query_rows": [],
+    "roles": [],
+    "rows": [],
+    "schemas": [],
+    "sensitive_findings": [],
+    "service": "oracle",
+    "service_candidates": [
+      "FREEPDB1"
+    ],
+    "show_pdbs_limit": null,
+    "show_schemas_limit": null,
+    "show_tables_limit": null,
+    "show_users_limit": null,
+    "sid_candidates": [],
+    "stages": [
+      {
+        "attempt": 1,
+        "error": null,
+        "result": "ok",
+        "stage_name": "detect_protocol"
+      },
+      {
+        "attempt": 1,
+        "error": null,
+        "result": "ok",
+        "stage_name": "auth_inference_credentials"
+      },
+      {
+        "attempt": 1,
+        "error": null,
+        "result": "ok",
+        "stage_name": "access_capabilities"
+      },
+      {
+        "attempt": 1,
+        "error": null,
+        "result": "ok",
+        "stage_name": "data"
+      }
+    ],
+    "status": "weak_default_creds",
+    "tables": [],
+    "tls_supported": false,
+    "transport": "tcp",
+    "transport_mode": "tcp",
+    "users": [
+      {
+        "username": "ANONYMOUS"
+      },
+      {
+        "username": "APPQOSSYS"
+      },
+      {
+        "username": "AUDSYS"
+      },
+      {
+        "username": "BAASSYS"
+      },
+      {
+        "username": "DBSFWUSER"
+      },
+      {
+        "username": "DBSNMP"
+      },
+      {
+        "username": "DGPDB_INT"
+      },
+      {
+        "username": "DIP"
+      },
+      {
+        "username": "DVF"
+      },
+      {
+        "username": "DVSYS"
+      },
+      {
+        "username": "EXPIRED_USER"
+      },
+      {
+        "username": "GGSHAREDCAP"
+      },
+      {
+        "username": "GGSYS"
+      },
+      {
+        "username": "GSMADMIN_INTERNAL"
+      },
+      {
+        "username": "GSMCATUSER"
+      },
+      {
+        "username": "GSMUSER"
+      },
+      {
+        "username": "LBACSYS"
+      },
+      {
+        "username": "LIMITED"
+      },
+      {
+        "username": "LOCKED_USER"
+      },
+      {
+        "username": "OUTLN"
+      },
+      {
+        "username": "PDBADMIN"
+      },
+      {
+        "username": "PRIVESC"
+      },
+      {
+        "username": "READONLY"
+      },
+      {
+        "username": "REDPOSTURE"
+      },
+      {
+        "username": "REMOTE_SCHEDULER_AGENT"
+      },
+      {
+        "username": "SCOTT"
+      },
+      {
+        "username": "SYS"
+      },
+      {
+        "username": "SYS$UMF"
+      },
+      {
+        "username": "SYSBACKUP"
+      },
+      {
+        "username": "SYSDG"
+      },
+      {
+        "username": "SYSKM"
+      },
+      {
+        "username": "SYSRAC"
+      },
+      {
+        "username": "SYSTEM"
+      },
+      {
+        "username": "VECSYS"
+      },
+      {
+        "username": "XDB"
+      },
+      {
+        "username": "XS$NULL"
+      }
+    ],
+    "wallet_findings": []
+  }
+]

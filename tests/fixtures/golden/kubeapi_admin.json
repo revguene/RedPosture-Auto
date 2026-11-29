@@ -1,0 +1,121 @@
+[
+  {
+    "anonymous_access": "limited",
+    "auth_error": null,
+    "auth_mode": "token",
+    "auth_observed_identity": null,
+    "auth_required": true,
+    "auth_valid": true,
+    "auth_verification_method": "namespace_list",
+    "auth_verified_identity": null,
+    "can_exec_pod": null,
+    "can_list_namespaces": true,
+    "can_list_pods": true,
+    "can_list_secrets": true,
+    "configmaps": [],
+    "configmaps_error": null,
+    "configmaps_partial": false,
+    "credentials_source": "anonymous",
+    "detection_signals": [
+      "kubeapi.probe",
+      "kubeapi.product_fingerprint"
+    ],
+    "detection_status": "confirmed",
+    "error": null,
+    "exec_command": null,
+    "exec_pod": null,
+    "exec_result": null,
+    "host": "127.0.0.1",
+    "https": true,
+    "insecure_effective": true,
+    "is_kubeapi": true,
+    "module": "kubeapi",
+    "namespace_filters": [],
+    "namespaces": [],
+    "namespaces_error": null,
+    "namespaces_partial": false,
+    "pods": [],
+    "pods_access_error": null,
+    "pods_error": null,
+    "pods_partial": false,
+    "port": 16443,
+    "secrets": [
+      {
+        "data": {
+          "service_token": "finance-svc-token-2026",
+          "stripe_api_key": "sk_test_redposture_finance_2026"
+        },
+        "namespace": "finance",
+        "type": "Opaque"
+      },
+      {
+        "data": {
+          "hash": "<KUBE_SYSTEM_SECRET>"
+        },
+        "namespace": "kube-system",
+        "type": "Opaque"
+      },
+      {
+        "data": {
+          "tls.crt": "<KUBE_SYSTEM_SECRET>",
+          "tls.key": "<KUBE_SYSTEM_SECRET>"
+        },
+        "namespace": "kube-system",
+        "type": "kubernetes.io/tls"
+      },
+      {
+        "data": {
+          "datasource_dsn": "postgresql://postgres:postgres@postgres:5432/postgres?sslmode=disable",
+          "password": "admin",
+          "username": "admin"
+        },
+        "namespace": "observability",
+        "type": "Opaque"
+      },
+      {
+        "data": {
+          "api_key": "k8s-rp-demo-api-key-2026",
+          "db_password": "postgres",
+          "redis_uri": "redis://default:redis@redis:6379/0"
+        },
+        "namespace": "redposture-lab",
+        "type": "Opaque"
+      }
+    ],
+    "secrets_error": null,
+    "secrets_partial": false,
+    "service": "kubeapi",
+    "show_namespaces": false,
+    "show_pods": false,
+    "show_secrets": true,
+    "stages": [
+      {
+        "attempt": 1,
+        "error": null,
+        "result": "ok",
+        "stage_name": "detect_protocol"
+      },
+      {
+        "attempt": 1,
+        "error": null,
+        "result": "ok",
+        "stage_name": "auth_inference_credentials"
+      },
+      {
+        "attempt": 1,
+        "error": null,
+        "result": "ok",
+        "stage_name": "access_capabilities"
+      },
+      {
+        "attempt": 1,
+        "error": null,
+        "result": "ok",
+        "stage_name": "data"
+      }
+    ],
+    "status": "auth_valid",
+    "tls_auto_insecure": false,
+    "version": "v1.31.6+k3s1"
+  }
+]

@@ -1,0 +1,251 @@
+[
+  {
+    "auth_required": true,
+    "banner": "Oracle AI Database 26ai Free Release 23.26.3.0.0 - Develop, Learn, and Run for Free\nVersion 23.26.3.0.0",
+    "capabilities": {
+      "can_list_dblinks": null,
+      "can_list_tables": null,
+      "can_list_users": null,
+      "can_privesc_check": true,
+      "can_query": true,
+      "can_read_hashes": null
+    },
+    "capability_evidence": {
+      "can_list_dblinks": {
+        "complete": false,
+        "error": null,
+        "scope": null,
+        "state": "not_requested"
+      },
+      "can_list_tables": {
+        "complete": false,
+        "error": null,
+        "scope": null,
+        "state": "not_requested"
+      },
+      "can_list_users": {
+        "complete": false,
+        "error": null,
+        "scope": null,
+        "state": "not_requested"
+      },
+      "can_privesc_check": {
+        "complete": true,
+        "error": null,
+        "scope": "configured privilege-check SQL suite",
+        "state": "allowed"
+      },
+      "can_query": {
+        "complete": true,
+        "error": null,
+        "scope": "completed USERENV query from DUAL",
+        "state": "allowed"
+      },
+      "can_read_hashes": {
+        "complete": false,
+        "error": null,
+        "scope": null,
+        "state": "not_requested"
+      }
+    },
+    "cdb_name": "FREE",
+    "con_name": "FREEPDB1",
+    "connect_service": "FREEPDB1",
+    "connect_sid": null,
+    "credential_attempts": [
+      {
+        "credential_capabilities": {
+          "server_implementation": {
+            "evidence": "authenticated_database_banner",
+            "product": "Oracle Database",
+            "scope": "sql_backend"
+          }
+        },
+        "error": null,
+        "ok": true,
+        "password": "OracleLab!2026",
+        "source": "provided",
+        "token": null,
+        "username": "redposture"
+      }
+    ],
+    "db_links": [],
+    "defcreds_enabled": false,
+    "effective_username": "redposture",
+    "error": null,
+    "exec_result": null,
+    "file_results": [],
+    "hashes": [],
+    "host": "127.0.0.1",
+    "is_oracle": true,
+    "listener_dump": null,
+    "listener_password_protected": false,
+    "listener_restricted": false,
+    "listener_services": [
+      {
+        "auth_required": true,
+        "error": "invalid credentials",
+        "exists": true,
+        "protocol": "tcp",
+        "service": "FREEPDB1",
+        "sid": null,
+        "status": "available"
+      }
+    ],
+    "listener_sids": [],
+    "listener_targets": [
+      {
+        "auth_required": true,
+        "error": "invalid credentials",
+        "exists": true,
+        "protocol": "tcp",
+        "service": "FREEPDB1",
+        "sid": null,
+        "status": "available"
+      }
+    ],
+    "module": "oracle",
+    "nne_check": null,
+    "pdbs": [],
+    "port": 1521,
+    "privesc_chain": [],
+    "privesc_chain_executed": [],
+    "privesc_findings": [
+      {
+        "count": 0,
+        "error": null,
+        "result": false,
+        "severity": "CRITICAL",
+        "title": "DBA/SYSDBA capability"
+      },
+      {
+        "count": 0,
+        "error": null,
+        "result": false,
+        "severity": "CRITICAL",
+        "title": "DBA role granted"
+      },
+      {
+        "count": 0,
+        "error": null,
+        "result": false,
+        "severity": "HIGH",
+        "title": "CREATE ANY PROCEDURE privilege"
+      },
+      {
+        "count": 0,
+        "error": null,
+        "result": false,
+        "severity": "HIGH",
+        "title": "CREATE ANY TRIGGER privilege"
+      },
+      {
+        "count": 1,
+        "error": null,
+        "result": true,
+        "severity": "HIGH",
+        "title": "CREATE JOB / DBMS_SCHEDULER path"
+      },
+      {
+        "count": 0,
+        "error": null,
+        "result": false,
+        "severity": "HIGH",
+        "title": "Java execution privileges"
+      },
+      {
+        "count": 0,
+        "error": null,
+        "result": false,
+        "severity": "HIGH",
+        "title": "Directory read/write or external table path"
+      },
+      {
+        "count": 0,
+        "error": null,
+        "result": false,
+        "severity": "HIGH",
+        "title": "SELECT ANY DICTIONARY / catalog access"
+      },
+      {
+        "count": 1,
+        "error": null,
+        "result": true,
+        "severity": "MEDIUM",
+        "title": "DBMS_ADVISOR accessible"
+      },
+      {
+        "count": 0,
+        "error": null,
+        "result": false,
+        "severity": "MEDIUM",
+        "title": "CTXSYS objects accessible"
+      },
+      {
+        "count": 0,
+        "error": null,
+        "result": false,
+        "severity": "MEDIUM",
+        "title": "DBMS_CLOUD accessible"
+      },
+      {
+        "count": 1,
+        "error": null,
+        "result": true,
+        "severity": "MEDIUM",
+        "title": "Database links visible"
+      }
+    ],
+    "privileges": [],
+    "provided_credentials": true,
+    "provided_password": "OracleLab!2026",
+    "provided_username": "redposture",
+    "query_rows": [],
+    "roles": [],
+    "rows": [],
+    "schemas": [],
+    "sensitive_findings": [],
+    "service": "oracle",
+    "service_candidates": [
+      "FREEPDB1"
+    ],
+    "show_pdbs_limit": null,
+    "show_schemas_limit": null,
+    "show_tables_limit": null,
+    "show_users_limit": null,
+    "sid_candidates": [],
+    "stages": [
+      {
+        "attempt": 1,
+        "error": null,
+        "result": "ok",
+        "stage_name": "detect_protocol"
+      },
+      {
+        "attempt": 1,
+        "error": null,
+        "result": "ok",
+        "stage_name": "auth_inference_credentials"
+      },
+      {
+        "attempt": 1,
+        "error": null,
+        "result": "ok",
+        "stage_name": "access_capabilities"
+      },
+      {
+        "attempt": 1,
+        "error": null,
+        "result": "ok",
+        "stage_name": "data"
+      }
+    ],
+    "status": "valid_credentials",
+    "tables": [],
+    "tls_supported": false,
+    "transport": "tcp",
+    "transport_mode": "tcp",
+    "users": [],
+    "wallet_findings": []
+  }
+]

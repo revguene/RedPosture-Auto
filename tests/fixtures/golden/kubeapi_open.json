@@ -1,0 +1,222 @@
+[
+  {
+    "anonymous_access": "open",
+    "auth_error": null,
+    "auth_mode": "none",
+    "auth_required": false,
+    "auth_valid": null,
+    "auth_verification_method": null,
+    "auth_verified_identity": null,
+    "can_exec_pod": null,
+    "can_list_namespaces": true,
+    "can_list_pods": true,
+    "can_list_secrets": false,
+    "configmaps_error": "configmaps is forbidden: User \"system:anonymous\" cannot list resource \"configmaps\" in API group \"\" at the cluster scope",
+    "configmaps_partial": true,
+    "content_discovery": {
+      "bytes_inspected": 38,
+      "bytes_read": 57250,
+      "emitted_fingerprints": [],
+      "findings": [],
+      "live_emitted": false,
+      "partial_reasons": [
+        "secrets: access_denied: secrets is forbidden: User \"system:anonymous\" cannot list resource \"secrets\" in API group \"\" at the cluster scope",
+        "configmaps: access_denied: configmaps is forbidden: User \"system:anonymous\" cannot list resource \"configmaps\" in API group \"\" at the cluster scope",
+        "workload_env.replicationcontrollers: access_denied",
+        "workload_env.jobs: access_denied",
+        "workload_env.cronjobs: access_denied"
+      ],
+      "source": "anonymous",
+      "sources": [
+        {
+          "complete": false,
+          "denied": 1,
+          "id": "secrets",
+          "implemented": true,
+          "read": 0,
+          "requested": 1,
+          "scope": "all_accessible_namespaces",
+          "unsupported": false
+        },
+        {
+          "complete": false,
+          "denied": 1,
+          "id": "configmaps",
+          "implemented": true,
+          "read": 0,
+          "requested": 1,
+          "scope": "all_accessible_namespaces",
+          "unsupported": false
+        },
+        {
+          "complete": true,
+          "denied": 0,
+          "id": "workload_env.pods",
+          "implemented": true,
+          "read": 5,
+          "requested": 1,
+          "scope": "all_accessible_namespaces",
+          "unsupported": false
+        },
+        {
+          "complete": false,
+          "denied": 1,
+          "id": "workload_env.replicationcontrollers",
+          "implemented": true,
+          "read": 0,
+          "requested": 1,
+          "scope": "all_accessible_namespaces",
+          "unsupported": false
+        },
+        {
+          "complete": true,
+          "denied": 0,
+          "id": "workload_env.deployments",
+          "implemented": true,
+          "read": 2,
+          "requested": 1,
+          "scope": "all_accessible_namespaces",
+          "unsupported": false
+        },
+        {
+          "complete": true,
+          "denied": 0,
+          "id": "workload_env.replicasets",
+          "implemented": true,
+          "read": 2,
+          "requested": 1,
+          "scope": "all_accessible_namespaces",
+          "unsupported": false
+        },
+        {
+          "complete": true,
+          "denied": 0,
+          "id": "workload_env.statefulsets",
+          "implemented": true,
+          "read": 0,
+          "requested": 1,
+          "scope": "all_accessible_namespaces",
+          "unsupported": false
+        },
+        {
+          "complete": true,
+          "denied": 0,
+          "id": "workload_env.daemonsets",
+          "implemented": true,
+          "read": 0,
+          "requested": 1,
+          "scope": "all_accessible_namespaces",
+          "unsupported": false
+        },
+        {
+          "complete": false,
+          "denied": 1,
+          "id": "workload_env.jobs",
+          "implemented": true,
+          "read": 0,
+          "requested": 1,
+          "scope": "all_accessible_namespaces",
+          "unsupported": false
+        },
+        {
+          "complete": false,
+          "denied": 1,
+          "id": "workload_env.cronjobs",
+          "implemented": true,
+          "read": 0,
+          "requested": 1,
+          "scope": "all_accessible_namespaces",
+          "unsupported": false
+        }
+      ],
+      "status": "partial"
+    },
+    "detection_signals": [
+      "kubeapi.probe",
+      "kubeapi.product_fingerprint"
+    ],
+    "detection_status": "confirmed",
+    "error": null,
+    "exec_command": null,
+    "exec_pod": null,
+    "exec_result": null,
+    "host": "127.0.0.1",
+    "https": true,
+    "insecure_effective": true,
+    "is_kubeapi": true,
+    "module": "kubeapi",
+    "namespace_filters": [],
+    "namespaces": [
+      "default",
+      "finance",
+      "kube-node-lease",
+      "kube-public",
+      "kube-system",
+      "observability",
+      "redposture-lab"
+    ],
+    "namespaces_error": null,
+    "namespaces_partial": false,
+    "pods": [
+      {
+        "containers": 1,
+        "namespace": "default"
+      },
+      {
+        "containers": 1,
+        "namespace": "kube-system"
+      },
+      {
+        "containers": 1,
+        "namespace": "kube-system"
+      },
+      {
+        "containers": 1,
+        "namespace": "observability"
+      },
+      {
+        "containers": 1,
+        "namespace": "redposture-lab"
+      }
+    ],
+    "pods_access_error": null,
+    "pods_error": null,
+    "pods_partial": false,
+    "port": 26443,
+    "secrets_error": "secrets is forbidden: User \"system:anonymous\" cannot list resource \"secrets\" in API group \"\" at the cluster scope",
+    "secrets_partial": true,
+    "service": "kubeapi",
+    "show_namespaces": true,
+    "show_pods": true,
+    "show_secrets": false,
+    "stages": [
+      {
+        "attempt": 1,
+        "error": null,
+        "result": "ok",
+        "stage_name": "detect_protocol"
+      },
+      {
+        "attempt": 1,
+        "error": null,
+        "result": "ok",
+        "stage_name": "auth_inference_credentials"
+      },
+      {
+        "attempt": 1,
+        "error": null,
+        "result": "ok",
+        "stage_name": "access_capabilities"
+      },
+      {
+        "attempt": 1,
+        "error": null,
+        "result": "ok",
+        "stage_name": "data"
+      }
+    ],
+    "status": "open_no_auth",
+    "tls_auto_insecure": false,
+    "version": "v1.31.6+k3s1"
+  }
+]

@@ -1,0 +1,289 @@
+[
+  {
+    "admin": false,
+    "admin_evidence": {
+      "endpoint": "/api/users",
+      "error_detail": "HTTP 401; {\"error\":\"not_authorised\",\"reason\":\"Not administrator user\"}",
+      "http_status": 401,
+      "outcome": "denied"
+    },
+    "admin_status": "denied",
+    "anonymous": "denied",
+    "anonymous_endpoints": [],
+    "api_endpoint": "http://localhost:15672",
+    "attempted_credentials": [
+      {
+        "admin": false,
+        "admin_evidence": {
+          "endpoint": "/api/users",
+          "error_detail": "HTTP 401; {\"error\":\"not_authorised\",\"reason\":\"Not administrator user\"}",
+          "http_status": 401,
+          "outcome": "denied"
+        },
+        "admin_status": "denied",
+        "credential_control": {
+          "error_detail": "HTTP 401; {\"error\":\"not_authorized\",\"reason\":\"Not_Authorized\"}",
+          "http_status": 401,
+          "outcome": "denied"
+        },
+        "credential_error": null,
+        "credential_http_status": 200,
+        "credential_state": "valid",
+        "error": null,
+        "password": "admin",
+        "source": "default",
+        "status": "detected",
+        "tags": [
+          "management"
+        ],
+        "username": "admin"
+      },
+      {
+        "credential_error": null,
+        "credential_http_status": 401,
+        "credential_state": "rejected",
+        "error": null,
+        "password": "changeme",
+        "source": "default",
+        "status": "detected",
+        "username": "admin"
+      },
+      {
+        "credential_error": null,
+        "credential_http_status": 401,
+        "credential_state": "rejected",
+        "error": null,
+        "password": "password",
+        "source": "default",
+        "status": "detected",
+        "username": "admin"
+      },
+      {
+        "credential_error": null,
+        "credential_http_status": 401,
+        "credential_state": "rejected",
+        "error": null,
+        "password": "rabbitmq",
+        "source": "default",
+        "status": "detected",
+        "username": "admin"
+      },
+      {
+        "credential_error": null,
+        "credential_http_status": 401,
+        "credential_state": "rejected",
+        "error": null,
+        "password": "12345678",
+        "source": "default",
+        "status": "detected",
+        "username": "admin"
+      },
+      {
+        "admin": true,
+        "admin_evidence": {
+          "endpoint": "/api/users",
+          "error_detail": null,
+          "http_status": 200,
+          "outcome": "ok"
+        },
+        "admin_status": "confirmed",
+        "credential_control": {
+          "error_detail": "HTTP 401; {\"error\":\"not_authorized\",\"reason\":\"Not_Authorized\"}",
+          "http_status": 401,
+          "outcome": "denied"
+        },
+        "credential_error": null,
+        "credential_http_status": 200,
+        "credential_state": "valid",
+        "error": null,
+        "password": "guest",
+        "source": "default",
+        "status": "detected",
+        "tags": [
+          "administrator"
+        ],
+        "username": "guest"
+      },
+      {
+        "credential_error": null,
+        "credential_http_status": 401,
+        "credential_state": "rejected",
+        "error": null,
+        "password": "password",
+        "source": "default",
+        "status": "detected",
+        "username": "guest"
+      },
+      {
+        "credential_error": null,
+        "credential_http_status": 401,
+        "credential_state": "rejected",
+        "error": null,
+        "password": "admin",
+        "source": "default",
+        "status": "detected",
+        "username": "rabbitmq"
+      },
+      {
+        "credential_error": null,
+        "credential_http_status": 401,
+        "credential_state": "rejected",
+        "error": null,
+        "password": "password",
+        "source": "default",
+        "status": "detected",
+        "username": "rabbitmq"
+      },
+      {
+        "credential_error": null,
+        "credential_http_status": 401,
+        "credential_state": "rejected",
+        "error": null,
+        "password": "rabbitmq",
+        "source": "default",
+        "status": "detected",
+        "username": "rabbitmq"
+      },
+      {
+        "credential_error": null,
+        "credential_http_status": 401,
+        "credential_state": "rejected",
+        "error": null,
+        "password": "password",
+        "source": "default",
+        "status": "detected",
+        "username": "root"
+      },
+      {
+        "credential_error": null,
+        "credential_http_status": 401,
+        "credential_state": "rejected",
+        "error": null,
+        "password": "root",
+        "source": "default",
+        "status": "detected",
+        "username": "root"
+      },
+      {
+        "credential_error": null,
+        "credential_http_status": 401,
+        "credential_state": "rejected",
+        "error": null,
+        "password": "password",
+        "source": "default",
+        "status": "detected",
+        "username": "service"
+      },
+      {
+        "credential_error": null,
+        "credential_http_status": 401,
+        "credential_state": "rejected",
+        "error": null,
+        "password": "service",
+        "source": "default",
+        "status": "detected",
+        "username": "service"
+      },
+      {
+        "credential_error": null,
+        "credential_http_status": 401,
+        "credential_state": "rejected",
+        "error": null,
+        "password": "test",
+        "source": "default",
+        "status": "detected",
+        "username": "test"
+      },
+      {
+        "credential_error": null,
+        "credential_http_status": 401,
+        "credential_state": "rejected",
+        "error": null,
+        "password": "password",
+        "source": "default",
+        "status": "detected",
+        "username": "user"
+      },
+      {
+        "credential_error": null,
+        "credential_http_status": 401,
+        "credential_state": "rejected",
+        "error": null,
+        "password": "user",
+        "source": "default",
+        "status": "detected",
+        "username": "user"
+      }
+    ],
+    "auth_required": true,
+    "cluster_name": "redposture-commerce",
+    "credential_control": {
+      "error_detail": "HTTP 401; {\"error\":\"not_authorized\",\"reason\":\"Not_Authorized\"}",
+      "http_status": 401,
+      "outcome": "denied"
+    },
+    "credential_error": null,
+    "credential_http_status": 200,
+    "credential_password": "admin",
+    "credential_state": "valid",
+    "credential_type": "basic",
+    "credential_username": "admin",
+    "credential_verification_status": "available",
+    "default_credentials": true,
+    "detection": {
+      "overview_status": 401,
+      "rabbitmq_realm": true
+    },
+    "detection_signals": [
+      "rabbitmq.probe",
+      "rabbitmq.product_fingerprint"
+    ],
+    "detection_status": "confirmed",
+    "effective_username": "admin",
+    "host": "localhost",
+    "is_rabbitmq": true,
+    "module": "rabbitmq",
+    "permissions": [],
+    "permissions_error_detail": "HTTP 401; {\"error\":\"not_authorised\",\"reason\":\"Not administrator user\"}",
+    "permissions_status": "denied",
+    "permissions_truncated": false,
+    "port": 15672,
+    "provided_credentials_ok": true,
+    "service": "rabbitmq",
+    "stages": [
+      {
+        "attempt": 1,
+        "error": null,
+        "result": "ok",
+        "stage_name": "detect_protocol"
+      },
+      {
+        "attempt": 1,
+        "error": null,
+        "result": "ok",
+        "stage_name": "auth_inference_credentials"
+      },
+      {
+        "attempt": 1,
+        "error": null,
+        "result": "ok",
+        "stage_name": "access_capabilities"
+      },
+      {
+        "attempt": 1,
+        "error": null,
+        "result": "ok",
+        "stage_name": "data"
+      }
+    ],
+    "status": "detected",
+    "tags": [
+      "management"
+    ],
+    "topic_permissions": [],
+    "topic_permissions_error_detail": "HTTP 401; {\"error\":\"not_authorised\",\"reason\":\"Not administrator user\"}",
+    "topic_permissions_status": "denied",
+    "topic_permissions_truncated": false,
+    "version": "4.1.8"
+  }
+]

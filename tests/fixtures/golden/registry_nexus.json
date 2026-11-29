@@ -1,0 +1,201 @@
+[
+  {
+    "asset": "/artifacts/sbom/redposture-api-2.6.0.spdx.json",
+    "asset_error": null,
+    "assets": true,
+    "auth_required": false,
+    "data_transport_attempts": 1,
+    "debug": false,
+    "detection_signals": [
+      "nexus.probe",
+      "nexus.product_fingerprint"
+    ],
+    "detection_status": "confirmed",
+    "docker": false,
+    "download": false,
+    "download_result": null,
+    "error": null,
+    "gitlab": false,
+    "gitlab_error": null,
+    "gitlab_info": null,
+    "gitlab_repositories": null,
+    "gitlab_repository_details": null,
+    "harbor": false,
+    "harbor_artifacts": null,
+    "harbor_error": null,
+    "harbor_info": null,
+    "harbor_projects": null,
+    "harbor_repositories": null,
+    "host": "127.0.0.1",
+    "image": null,
+    "image_count": null,
+    "images": null,
+    "images_error": null,
+    "inspect": false,
+    "inspection_error": null,
+    "inspections": null,
+    "is_gitlab": false,
+    "is_harbor": false,
+    "is_nexus": true,
+    "is_registry": true,
+    "metadata": false,
+    "metadata_result": null,
+    "module": "nexus",
+    "nexus": true,
+    "nexus_assets": [
+      {
+        "checksums": {
+          "md5": "a8748ecb552842696627edbe92f3c627",
+          "sha1": "2ae9bad4c53898afe171838d6c134584f63640d8",
+          "sha256": "<DOCKER_ID>",
+          "sha512": "6a541be8210a0fc9365c528c2cb452a8bd3c5f92dc1fcaac75040b1d24c47a07ea23f5fac161706532b099be769d1c16f385390ac0ee832ca9ddfe1b2d6bbf9b"
+        },
+        "component_name": "/artifacts/sbom/redposture-api-2.6.0.spdx.json",
+        "component_version": null,
+        "download_url": "http://127.0.0.1:15004/repository/raw-security/artifacts/sbom/redposture-api-2.6.0.spdx.json"
+      }
+    ],
+    "nexus_error": null,
+    "nexus_info": {
+      "raw_version": "3.72.0-04",
+      "version": "3.72.0",
+      "version_source": "server_header"
+    },
+    "nexus_repositories": [
+      "docker-hosted (format=docker, type=hosted, url=http://127.0.0.1:15004/repository/docker-hosted)",
+      "maven-central (format=maven2, type=proxy, url=http://127.0.0.1:15004/repository/maven-central)",
+      "maven-public (format=maven2, type=group, url=http://127.0.0.1:15004/repository/maven-public)",
+      "maven-releases (format=maven2, type=hosted, url=http://127.0.0.1:15004/repository/maven-releases)",
+      "maven-snapshots (format=maven2, type=hosted, url=http://127.0.0.1:15004/repository/maven-snapshots)",
+      "nuget-group (format=nuget, type=group, url=http://127.0.0.1:15004/repository/nuget-group)",
+      "nuget-hosted (format=nuget, type=hosted, url=http://127.0.0.1:15004/repository/nuget-hosted)",
+      "nuget.org-proxy (format=nuget, type=proxy, url=http://127.0.0.1:15004/repository/nuget.org-proxy)",
+      "raw-internal (format=raw, type=hosted, url=http://127.0.0.1:15004/repository/raw-internal)",
+      "raw-observability (format=raw, type=hosted, url=http://127.0.0.1:15004/repository/raw-observability)",
+      "raw-security (format=raw, type=hosted, url=http://127.0.0.1:15004/repository/raw-security)"
+    ],
+    "nexus_repository_count": 11,
+    "nexus_repository_details": [
+      {
+        "components": 5,
+        "format": "docker",
+        "online": null,
+        "type": "hosted",
+        "url": "http://127.0.0.1:15004/repository/docker-hosted"
+      },
+      {
+        "components": 0,
+        "format": "maven2",
+        "online": null,
+        "type": "proxy",
+        "url": "http://127.0.0.1:15004/repository/maven-central"
+      },
+      {
+        "components": 0,
+        "format": "maven2",
+        "online": null,
+        "type": "group",
+        "url": "http://127.0.0.1:15004/repository/maven-public"
+      },
+      {
+        "components": 0,
+        "format": "maven2",
+        "online": null,
+        "type": "hosted",
+        "url": "http://127.0.0.1:15004/repository/maven-releases"
+      },
+      {
+        "components": 0,
+        "format": "maven2",
+        "online": null,
+        "type": "hosted",
+        "url": "http://127.0.0.1:15004/repository/maven-snapshots"
+      },
+      {
+        "components": 0,
+        "format": "nuget",
+        "online": null,
+        "type": "group",
+        "url": "http://127.0.0.1:15004/repository/nuget-group"
+      },
+      {
+        "components": 0,
+        "format": "nuget",
+        "online": null,
+        "type": "hosted",
+        "url": "http://127.0.0.1:15004/repository/nuget-hosted"
+      },
+      {
+        "components": 0,
+        "format": "nuget",
+        "online": null,
+        "type": "proxy",
+        "url": "http://127.0.0.1:15004/repository/nuget.org-proxy"
+      },
+      {
+        "components": 2,
+        "format": "raw",
+        "online": null,
+        "type": "hosted",
+        "url": "http://127.0.0.1:15004/repository/raw-internal"
+      },
+      {
+        "components": 2,
+        "format": "raw",
+        "online": null,
+        "type": "hosted",
+        "url": "http://127.0.0.1:15004/repository/raw-observability"
+      },
+      {
+        "components": 2,
+        "format": "raw",
+        "online": null,
+        "type": "hosted",
+        "url": "http://127.0.0.1:15004/repository/raw-security"
+      }
+    ],
+    "port": 15004,
+    "probe_status": 404,
+    "provided_credentials": false,
+    "provided_username": null,
+    "rce": null,
+    "rce_probe_performed": false,
+    "repository": null,
+    "repository_tag_errors": null,
+    "repository_tags": null,
+    "selected_repository_tags": null,
+    "service": "nexus",
+    "show_images": false,
+    "show_repositories": true,
+    "show_tags": false,
+    "stages": [
+      {
+        "attempt": 1,
+        "error": null,
+        "result": "ok",
+        "stage_name": "detect_protocol"
+      },
+      {
+        "attempt": 1,
+        "error": null,
+        "result": "open_no_auth",
+        "stage_name": "auth_inference_credentials"
+      },
+      {
+        "attempt": 1,
+        "error": null,
+        "result": "ok",
+        "stage_name": "access_capabilities"
+      },
+      {
+        "attempt": 1,
+        "error": null,
+        "result": "ok",
+        "stage_name": "data"
+      }
+    ],
+    "status": "open_no_auth",
+    "tag": null,
+    "token_provided": false
+  }
+]

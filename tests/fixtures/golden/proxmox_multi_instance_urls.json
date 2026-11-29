@@ -1,0 +1,557 @@
+[
+  {
+    "add_user": null,
+    "add_user_error": null,
+    "add_user_privileges_error": null,
+    "add_user_privileges_granted": null,
+    "add_user_privileges_role": null,
+    "added_user": null,
+    "auth_attempts": [],
+    "auth_method": "pveapitoken",
+    "auth_password": null,
+    "auth_required": true,
+    "auth_username": null,
+    "cap_adduser": false,
+    "cap_backup": false,
+    "cap_modify": false,
+    "cap_read": true,
+    "checked_endpoints": 5,
+    "credential_hits": 0,
+    "detection_signals": [
+      "proxmox.probe",
+      "proxmox.product_fingerprint"
+    ],
+    "detection_status": "confirmed",
+    "discover_bytes_scanned": 0,
+    "discover_creds": false,
+    "endpoint_results": [
+      {
+        "error": null,
+        "method": "GET",
+        "status": 200,
+        "truncated": false
+      },
+      {
+        "error": null,
+        "method": "GET",
+        "status": 200,
+        "truncated": false
+      },
+      {
+        "error": null,
+        "method": "GET",
+        "status": 200,
+        "truncated": false
+      },
+      {
+        "error": null,
+        "method": "GET",
+        "status": 200,
+        "truncated": false
+      },
+      {
+        "error": null,
+        "method": "GET",
+        "status": 200,
+        "truncated": false
+      }
+    ],
+    "error": null,
+    "findings": [],
+    "grant_path": null,
+    "grant_propagate": null,
+    "grant_role": null,
+    "host": "127.0.0.1",
+    "is_proxmox": true,
+    "module": "proxmox",
+    "nodes": [
+      "pve-edge-01",
+      "pve-core-02"
+    ],
+    "nodes_error": null,
+    "partial": false,
+    "partial_error": null,
+    "permissions_error": null,
+    "permissions_scope": "/",
+    "port": 18006,
+    "responses_truncated": 0,
+    "service": "proxmox",
+    "show_nodes": true,
+    "show_users": false,
+    "stages": [
+      {
+        "attempt": 1,
+        "error": null,
+        "result": "ok",
+        "stage_name": "detect_protocol"
+      },
+      {
+        "attempt": 1,
+        "error": null,
+        "result": "ok",
+        "stage_name": "auth_inference_credentials"
+      },
+      {
+        "attempt": 1,
+        "error": null,
+        "result": "ok",
+        "stage_name": "access_capabilities"
+      },
+      {
+        "attempt": 1,
+        "error": null,
+        "result": "ok",
+        "stage_name": "data"
+      }
+    ],
+    "status": "token_ok",
+    "successful_endpoints": 5,
+    "use_https": true,
+    "users": null,
+    "users_error": null
+  },
+  {
+    "add_user": null,
+    "add_user_error": null,
+    "add_user_privileges_error": null,
+    "add_user_privileges_granted": null,
+    "add_user_privileges_role": null,
+    "added_user": null,
+    "auth_attempts": [],
+    "auth_method": "pveapitoken",
+    "auth_password": null,
+    "auth_required": true,
+    "auth_username": null,
+    "cap_adduser": false,
+    "cap_backup": false,
+    "cap_modify": false,
+    "cap_read": true,
+    "checked_endpoints": 5,
+    "credential_hits": 0,
+    "detection_signals": [
+      "proxmox.probe",
+      "proxmox.product_fingerprint"
+    ],
+    "detection_status": "confirmed",
+    "discover_bytes_scanned": 0,
+    "discover_creds": false,
+    "endpoint_results": [
+      {
+        "error": null,
+        "method": "GET",
+        "status": 200,
+        "truncated": false
+      },
+      {
+        "error": null,
+        "method": "GET",
+        "status": 200,
+        "truncated": false
+      },
+      {
+        "error": null,
+        "method": "GET",
+        "status": 200,
+        "truncated": false
+      },
+      {
+        "error": null,
+        "method": "GET",
+        "status": 200,
+        "truncated": false
+      },
+      {
+        "error": null,
+        "method": "GET",
+        "status": 200,
+        "truncated": false
+      }
+    ],
+    "error": null,
+    "findings": [],
+    "grant_path": null,
+    "grant_propagate": null,
+    "grant_role": null,
+    "host": "127.0.0.1",
+    "is_proxmox": true,
+    "module": "proxmox",
+    "nodes": [
+      "pve-edge-01",
+      "pve-core-02"
+    ],
+    "nodes_error": null,
+    "partial": false,
+    "partial_error": null,
+    "permissions_error": null,
+    "permissions_scope": "/",
+    "port": 18061,
+    "responses_truncated": 0,
+    "service": "proxmox",
+    "show_nodes": true,
+    "show_users": false,
+    "stages": [
+      {
+        "attempt": 1,
+        "error": null,
+        "result": "ok",
+        "stage_name": "detect_protocol"
+      },
+      {
+        "attempt": 1,
+        "error": null,
+        "result": "ok",
+        "stage_name": "auth_inference_credentials"
+      },
+      {
+        "attempt": 1,
+        "error": null,
+        "result": "ok",
+        "stage_name": "access_capabilities"
+      },
+      {
+        "attempt": 1,
+        "error": null,
+        "result": "ok",
+        "stage_name": "data"
+      }
+    ],
+    "status": "token_ok",
+    "successful_endpoints": 5,
+    "use_https": true,
+    "users": null,
+    "users_error": null
+  },
+  {
+    "add_user": null,
+    "add_user_error": null,
+    "add_user_privileges_error": null,
+    "add_user_privileges_granted": null,
+    "add_user_privileges_role": null,
+    "added_user": null,
+    "auth_attempts": [],
+    "auth_method": "pveapitoken",
+    "auth_password": null,
+    "auth_required": true,
+    "auth_username": null,
+    "cap_adduser": false,
+    "cap_backup": false,
+    "cap_modify": false,
+    "cap_read": true,
+    "checked_endpoints": 5,
+    "credential_hits": 0,
+    "detection_signals": [
+      "proxmox.probe",
+      "proxmox.product_fingerprint"
+    ],
+    "detection_status": "confirmed",
+    "discover_bytes_scanned": 0,
+    "discover_creds": false,
+    "endpoint_results": [
+      {
+        "error": null,
+        "method": "GET",
+        "status": 200,
+        "truncated": false
+      },
+      {
+        "error": null,
+        "method": "GET",
+        "status": 200,
+        "truncated": false
+      },
+      {
+        "error": null,
+        "method": "GET",
+        "status": 200,
+        "truncated": false
+      },
+      {
+        "error": null,
+        "method": "GET",
+        "status": 200,
+        "truncated": false
+      },
+      {
+        "error": null,
+        "method": "GET",
+        "status": 200,
+        "truncated": false
+      }
+    ],
+    "error": null,
+    "findings": [],
+    "grant_path": null,
+    "grant_propagate": null,
+    "grant_role": null,
+    "host": "127.0.0.1",
+    "is_proxmox": true,
+    "module": "proxmox",
+    "nodes": [
+      "pve-edge-01",
+      "pve-core-02"
+    ],
+    "nodes_error": null,
+    "partial": false,
+    "partial_error": null,
+    "permissions_error": null,
+    "permissions_scope": "/",
+    "port": 18062,
+    "responses_truncated": 0,
+    "service": "proxmox",
+    "show_nodes": true,
+    "show_users": false,
+    "stages": [
+      {
+        "attempt": 1,
+        "error": null,
+        "result": "ok",
+        "stage_name": "detect_protocol"
+      },
+      {
+        "attempt": 1,
+        "error": null,
+        "result": "ok",
+        "stage_name": "auth_inference_credentials"
+      },
+      {
+        "attempt": 1,
+        "error": null,
+        "result": "ok",
+        "stage_name": "access_capabilities"
+      },
+      {
+        "attempt": 1,
+        "error": null,
+        "result": "ok",
+        "stage_name": "data"
+      }
+    ],
+    "status": "token_ok",
+    "successful_endpoints": 5,
+    "use_https": true,
+    "users": null,
+    "users_error": null
+  },
+  {
+    "add_user": null,
+    "add_user_error": null,
+    "add_user_privileges_error": null,
+    "add_user_privileges_granted": null,
+    "add_user_privileges_role": null,
+    "added_user": null,
+    "auth_attempts": [],
+    "auth_method": "pveapitoken",
+    "auth_password": null,
+    "auth_required": true,
+    "auth_username": null,
+    "cap_adduser": false,
+    "cap_backup": false,
+    "cap_modify": false,
+    "cap_read": true,
+    "checked_endpoints": 5,
+    "credential_hits": 0,
+    "detection_signals": [
+      "proxmox.probe",
+      "proxmox.product_fingerprint"
+    ],
+    "detection_status": "confirmed",
+    "discover_bytes_scanned": 0,
+    "discover_creds": false,
+    "endpoint_results": [
+      {
+        "error": null,
+        "method": "GET",
+        "status": 200,
+        "truncated": false
+      },
+      {
+        "error": null,
+        "method": "GET",
+        "status": 200,
+        "truncated": false
+      },
+      {
+        "error": null,
+        "method": "GET",
+        "status": 200,
+        "truncated": false
+      },
+      {
+        "error": null,
+        "method": "GET",
+        "status": 200,
+        "truncated": false
+      },
+      {
+        "error": null,
+        "method": "GET",
+        "status": 200,
+        "truncated": false
+      }
+    ],
+    "error": null,
+    "findings": [],
+    "grant_path": null,
+    "grant_propagate": null,
+    "grant_role": null,
+    "host": "127.0.0.1",
+    "is_proxmox": true,
+    "module": "proxmox",
+    "nodes": [
+      "pve-edge-01",
+      "pve-core-02"
+    ],
+    "nodes_error": null,
+    "partial": false,
+    "partial_error": null,
+    "permissions_error": null,
+    "permissions_scope": "/",
+    "port": 18063,
+    "responses_truncated": 0,
+    "service": "proxmox",
+    "show_nodes": true,
+    "show_users": false,
+    "stages": [
+      {
+        "attempt": 1,
+        "error": null,
+        "result": "ok",
+        "stage_name": "detect_protocol"
+      },
+      {
+        "attempt": 1,
+        "error": null,
+        "result": "ok",
+        "stage_name": "auth_inference_credentials"
+      },
+      {
+        "attempt": 1,
+        "error": null,
+        "result": "ok",
+        "stage_name": "access_capabilities"
+      },
+      {
+        "attempt": 1,
+        "error": null,
+        "result": "ok",
+        "stage_name": "data"
+      }
+    ],
+    "status": "token_ok",
+    "successful_endpoints": 5,
+    "use_https": true,
+    "users": null,
+    "users_error": null
+  },
+  {
+    "add_user": null,
+    "add_user_error": null,
+    "add_user_privileges_error": null,
+    "add_user_privileges_granted": null,
+    "add_user_privileges_role": null,
+    "added_user": null,
+    "auth_attempts": [],
+    "auth_method": "pveapitoken",
+    "auth_password": null,
+    "auth_required": true,
+    "auth_username": null,
+    "cap_adduser": false,
+    "cap_backup": false,
+    "cap_modify": false,
+    "cap_read": true,
+    "checked_endpoints": 5,
+    "credential_hits": 0,
+    "detection_signals": [
+      "proxmox.probe",
+      "proxmox.product_fingerprint"
+    ],
+    "detection_status": "confirmed",
+    "discover_bytes_scanned": 0,
+    "discover_creds": false,
+    "endpoint_results": [
+      {
+        "error": null,
+        "method": "GET",
+        "status": 200,
+        "truncated": false
+      },
+      {
+        "error": null,
+        "method": "GET",
+        "status": 200,
+        "truncated": false
+      },
+      {
+        "error": null,
+        "method": "GET",
+        "status": 200,
+        "truncated": false
+      },
+      {
+        "error": null,
+        "method": "GET",
+        "status": 200,
+        "truncated": false
+      },
+      {
+        "error": null,
+        "method": "GET",
+        "status": 200,
+        "truncated": false
+      }
+    ],
+    "error": null,
+    "findings": [],
+    "grant_path": null,
+    "grant_propagate": null,
+    "grant_role": null,
+    "host": "127.0.0.1",
+    "is_proxmox": true,
+    "module": "proxmox",
+    "nodes": [
+      "pve-edge-01",
+      "pve-core-02"
+    ],
+    "nodes_error": null,
+    "partial": false,
+    "partial_error": null,
+    "permissions_error": null,
+    "permissions_scope": "/",
+    "port": 18064,
+    "responses_truncated": 0,
+    "service": "proxmox",
+    "show_nodes": true,
+    "show_users": false,
+    "stages": [
+      {
+        "attempt": 1,
+        "error": null,
+        "result": "ok",
+        "stage_name": "detect_protocol"
+      },
+      {
+        "attempt": 1,
+        "error": null,
+        "result": "ok",
+        "stage_name": "auth_inference_credentials"
+      },
+      {
+        "attempt": 1,
+        "error": null,
+        "result": "ok",
+        "stage_name": "access_capabilities"
+      },
+      {
+        "attempt": 1,
+        "error": null,
+        "result": "ok",
+        "stage_name": "data"
+      }
+    ],
+    "status": "token_ok",
+    "successful_endpoints": 5,
+    "use_https": true,
+    "users": null,
+    "users_error": null
+  }
+]

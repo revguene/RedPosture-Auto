@@ -1,0 +1,868 @@
+[
+  {
+    "auth_required": true,
+    "banner": "Oracle AI Database 26ai Free Release 23.26.3.0.0 - Develop, Learn, and Run for Free\nVersion 23.26.3.0.0",
+    "capabilities": {
+      "can_list_dblinks": null,
+      "can_list_tables": true,
+      "can_list_users": true,
+      "can_privesc_check": null,
+      "can_query": true,
+      "can_read_hashes": null
+    },
+    "capability_evidence": {
+      "can_list_dblinks": {
+        "complete": false,
+        "error": null,
+        "scope": null,
+        "state": "not_requested"
+      },
+      "can_list_tables": {
+        "complete": true,
+        "error": null,
+        "observed_count": 184,
+        "scope": "ALL_TABLES in selected schema",
+        "state": "allowed"
+      },
+      "can_list_users": {
+        "complete": true,
+        "error": null,
+        "result_scope": "DBA_USERS",
+        "scope": "DBA_USERS",
+        "state": "allowed"
+      },
+      "can_privesc_check": {
+        "complete": false,
+        "error": null,
+        "scope": null,
+        "state": "not_requested"
+      },
+      "can_query": {
+        "complete": true,
+        "error": null,
+        "scope": "completed USERENV query from DUAL",
+        "state": "allowed"
+      },
+      "can_read_hashes": {
+        "complete": false,
+        "error": null,
+        "scope": null,
+        "state": "not_requested"
+      }
+    },
+    "cdb_name": "FREE",
+    "con_name": "FREEPDB1",
+    "connect_service": "FREEPDB1",
+    "connect_sid": null,
+    "content_discovery": {
+      "bytes_inspected": 3721198,
+      "bytes_read": 5917939,
+      "emitted_fingerprints": [],
+      "findings": [
+        {
+          "confidence": "high",
+          "detectors": [
+            "sensitive_field",
+            "plausible_value"
+          ],
+          "fingerprint": "<DOCKER_ID>",
+          "locations": [
+            {
+              "object": "table.REDPOSTURE.ACCOUNTS",
+              "object_path": "$.table.REDPOSTURE.ACCOUNTS.password",
+              "source": "authenticated",
+              "source_kind": "content"
+            }
+          ],
+          "object_path": "$.table.REDPOSTURE.ACCOUNTS.password",
+          "occurrence_count": 1,
+          "source": "authenticated",
+          "type": "password",
+          "value": "BillingOracle!2026"
+        },
+        {
+          "confidence": "high",
+          "detectors": [
+            "sensitive_field",
+            "plausible_value"
+          ],
+          "fingerprint": "<DOCKER_ID>",
+          "locations": [
+            {
+              "object": "table.REDPOSTURE.ACCOUNTS",
+              "object_path": "$.table.REDPOSTURE.ACCOUNTS.password",
+              "source": "authenticated",
+              "source_kind": "content"
+            }
+          ],
+          "object_path": "$.table.REDPOSTURE.ACCOUNTS.password",
+          "occurrence_count": 1,
+          "source": "authenticated",
+          "type": "password",
+          "value": "OracleAdmin!2026"
+        },
+        {
+          "confidence": "high",
+          "detectors": [
+            "sensitive_field",
+            "plausible_value"
+          ],
+          "fingerprint": "<DOCKER_ID>",
+          "locations": [
+            {
+              "object": "table.REDPOSTURE.ACCOUNTS",
+              "object_path": "$.table.REDPOSTURE.ACCOUNTS.password",
+              "source": "authenticated",
+              "source_kind": "content"
+            }
+          ],
+          "object_path": "$.table.REDPOSTURE.ACCOUNTS.password",
+          "occurrence_count": 1,
+          "source": "authenticated",
+          "type": "password",
+          "value": "ReadOnlyOracle!2026"
+        },
+        {
+          "confidence": "low",
+          "detectors": [
+            "entropy_candidate"
+          ],
+          "fingerprint": "<DOCKER_ID>",
+          "locations": [
+            {
+              "catalogue": "SYS.ALL_SOURCE",
+              "column": "TEXT",
+              "database": "FREEPDB1",
+              "first_line": 1,
+              "last_line": 374,
+              "literal_end_char": 8774,
+              "literal_kind": "comment",
+              "literal_start_char": 8712,
+              "object": "SYS.ALL_SOURCE",
+              "object_name": "DBMS_SQLQ",
+              "object_path": "$.catalog.FREEPDB1[\"SYS.ALL_SOURCE\"].SYS.DBMS_SQLQ.PACKAGE.origin_con_id=1.text",
+              "object_type": "PACKAGE",
+              "origin_con_id": 1,
+              "owner": "SYS",
+              "source": "authenticated",
+              "source_kind": "stored_program_sources"
+            },
+            {
+              "catalogue": "SYS.ALL_SOURCE",
+              "column": "TEXT",
+              "database": "FREEPDB1",
+              "first_line": 1,
+              "last_line": 374,
+              "literal_end_char": 8961,
+              "literal_kind": "comment",
+              "literal_start_char": 8899,
+              "object": "SYS.ALL_SOURCE",
+              "object_name": "DBMS_SQLQ",
+              "object_path": "$.catalog.FREEPDB1[\"SYS.ALL_SOURCE\"].SYS.DBMS_SQLQ.PACKAGE.origin_con_id=1.text",
+              "object_type": "PACKAGE",
+              "origin_con_id": 1,
+              "owner": "SYS",
+              "source": "authenticated",
+              "source_kind": "stored_program_sources"
+            },
+            {
+              "catalogue": "SYS.ALL_SOURCE",
+              "column": "TEXT",
+              "database": "FREEPDB1",
+              "first_line": 1,
+              "last_line": 374,
+              "literal_end_char": 9156,
+              "literal_kind": "comment",
+              "literal_start_char": 9094,
+              "object": "SYS.ALL_SOURCE",
+              "object_name": "DBMS_SQLQ",
+              "object_path": "$.catalog.FREEPDB1[\"SYS.ALL_SOURCE\"].SYS.DBMS_SQLQ.PACKAGE.origin_con_id=1.text",
+              "object_type": "PACKAGE",
+              "origin_con_id": 1,
+              "owner": "SYS",
+              "source": "authenticated",
+              "source_kind": "stored_program_sources"
+            }
+          ],
+          "object_path": "$.catalog.FREEPDB1[\"SYS.ALL_SOURCE\"].SYS.DBMS_SQLQ.PACKAGE.origin_con_id=1.text",
+          "occurrence_count": 3,
+          "source": "authenticated",
+          "type": "high_entropy",
+          "value": "SQL_QUARANTINE_3z0mwuq3aqsm8cfe7a0e4"
+        },
+        {
+          "confidence": "low",
+          "detectors": [
+            "entropy_candidate"
+          ],
+          "fingerprint": "<DOCKER_ID>",
+          "locations": [
+            {
+              "catalogue": "SYS.ALL_SOURCE",
+              "column": "TEXT",
+              "database": "FREEPDB1",
+              "first_line": 1,
+              "last_line": 374,
+              "literal_end_char": 9647,
+              "literal_kind": "comment",
+              "literal_start_char": 9581,
+              "object": "SYS.ALL_SOURCE",
+              "object_name": "DBMS_SQLQ",
+              "object_path": "$.catalog.FREEPDB1[\"SYS.ALL_SOURCE\"].SYS.DBMS_SQLQ.PACKAGE.origin_con_id=1.text",
+              "object_type": "PACKAGE",
+              "origin_con_id": 1,
+              "owner": "SYS",
+              "source": "authenticated",
+              "source_kind": "stored_program_sources"
+            }
+          ],
+          "object_path": "$.catalog.FREEPDB1[\"SYS.ALL_SOURCE\"].SYS.DBMS_SQLQ.PACKAGE.origin_con_id=1.text",
+          "occurrence_count": 1,
+          "source": "authenticated",
+          "type": "high_entropy",
+          "value": "SQL_QUARANTINE_3z0mwuq3aqsm8"
+        },
+        {
+          "confidence": "low",
+          "detectors": [
+            "entropy_candidate"
+          ],
+          "fingerprint": "<DOCKER_ID>",
+          "locations": [
+            {
+              "object": "table.XDB.XDB$H_INDEX",
+              "object_path": "$.table.XDB.XDB$H_INDEX.children",
+              "source": "authenticated",
+              "source_kind": "content"
+            }
+          ],
+          "object_path": "$.table.XDB.XDB$H_INDEX.children",
+          "occurrence_count": 1,
+          "source": "authenticated",
+          "type": "high_entropy",
+          "value": "OLAP_XS_ADMIN562039e330f7516e06317bf6b642ea1_acl"
+        },
+        {
+          "confidence": "low",
+          "detectors": [
+            "entropy_candidate"
+          ],
+          "fingerprint": "<DOCKER_ID>",
+          "locations": [
+            {
+              "object": "table.XDB.XDB$H_INDEX",
+              "object_path": "$.table.XDB.XDB$H_INDEX.children",
+              "source": "authenticated",
+              "source_kind": "content"
+            }
+          ],
+          "object_path": "$.table.XDB.XDB$H_INDEX.children",
+          "occurrence_count": 1,
+          "source": "authenticated",
+          "type": "high_entropy",
+          "value": "OLAP_XS_ADMIN562039e330fd516e06317bf6b642ea1_acl"
+        },
+        {
+          "confidence": "low",
+          "detectors": [
+            "entropy_candidate"
+          ],
+          "fingerprint": "<DOCKER_ID>",
+          "locations": [
+            {
+              "object": "table.XDB.XDB$H_INDEX",
+              "object_path": "$.table.XDB.XDB$H_INDEX.children",
+              "source": "authenticated",
+              "source_kind": "content"
+            }
+          ],
+          "object_path": "$.table.XDB.XDB$H_INDEX.children",
+          "occurrence_count": 1,
+          "source": "authenticated",
+          "type": "high_entropy",
+          "value": "OLAP_XS_ADMIN562039e3311516e06317bf6b642ea1_acl"
+        },
+        {
+          "confidence": "low",
+          "detectors": [
+            "entropy_candidate"
+          ],
+          "fingerprint": "<DOCKER_ID>",
+          "locations": [
+            {
+              "object": "table.XDB.XDB$H_INDEX",
+              "object_path": "$.table.XDB.XDB$H_INDEX.children",
+              "source": "authenticated",
+              "source_kind": "content"
+            }
+          ],
+          "object_path": "$.table.XDB.XDB$H_INDEX.children",
+          "occurrence_count": 1,
+          "source": "authenticated",
+          "type": "high_entropy",
+          "value": "OLAP_XS_ADMIN562039e3315516e06317bf6b642ea1_acl"
+        },
+        {
+          "confidence": "low",
+          "detectors": [
+            "entropy_candidate"
+          ],
+          "fingerprint": "<DOCKER_ID>",
+          "locations": [
+            {
+              "object": "table.XDB.XDB$H_INDEX",
+              "object_path": "$.table.XDB.XDB$H_INDEX.children",
+              "source": "authenticated",
+              "source_kind": "content"
+            }
+          ],
+          "object_path": "$.table.XDB.XDB$H_INDEX.children",
+          "occurrence_count": 1,
+          "source": "authenticated",
+          "type": "high_entropy",
+          "value": "OLAP_XS_ADMIN562039e3319516e06317bf6b642ea1_acl"
+        },
+        {
+          "confidence": "medium",
+          "detectors": [
+            "sensitive_field",
+            "plausible_value"
+          ],
+          "fingerprint": "<DOCKER_ID>",
+          "locations": [
+            {
+              "object": "table.REDPOSTURE.ACCOUNTS",
+              "object_path": "$.table.REDPOSTURE.ACCOUNTS.api_key",
+              "source": "authenticated",
+              "source_kind": "content"
+            }
+          ],
+          "object_path": "$.table.REDPOSTURE.ACCOUNTS.api_key",
+          "occurrence_count": 1,
+          "source": "authenticated",
+          "type": "api_key",
+          "value": "ora-api-key-prod-2026"
+        },
+        {
+          "confidence": "medium",
+          "detectors": [
+            "sensitive_field",
+            "plausible_value"
+          ],
+          "fingerprint": "<DOCKER_ID>",
+          "locations": [
+            {
+              "object": "table.REDPOSTURE.ACCOUNTS",
+              "object_path": "$.table.REDPOSTURE.ACCOUNTS.api_key",
+              "source": "authenticated",
+              "source_kind": "content"
+            }
+          ],
+          "object_path": "$.table.REDPOSTURE.ACCOUNTS.api_key",
+          "occurrence_count": 1,
+          "source": "authenticated",
+          "type": "api_key",
+          "value": "ora-billing-key-2026"
+        },
+        {
+          "confidence": "medium",
+          "detectors": [
+            "sensitive_field",
+            "plausible_value"
+          ],
+          "fingerprint": "<DOCKER_ID>",
+          "locations": [
+            {
+              "object": "table.REDPOSTURE.SERVICE_TOKENS",
+              "object_path": "$.table.REDPOSTURE.SERVICE_TOKENS.token_value",
+              "source": "authenticated",
+              "source_kind": "content"
+            }
+          ],
+          "object_path": "$.table.REDPOSTURE.SERVICE_TOKENS.token_value",
+          "occurrence_count": 1,
+          "source": "authenticated",
+          "type": "generic_secret",
+          "value": "RemoteLink!2026"
+        },
+        {
+          "confidence": "medium",
+          "detectors": [
+            "sensitive_field",
+            "plausible_value"
+          ],
+          "fingerprint": "<DOCKER_ID>",
+          "locations": [
+            {
+              "object": "table.REDPOSTURE.SERVICE_TOKENS",
+              "object_path": "$.table.REDPOSTURE.SERVICE_TOKENS.token_value",
+              "source": "authenticated",
+              "source_kind": "content"
+            }
+          ],
+          "object_path": "$.table.REDPOSTURE.SERVICE_TOKENS.token_value",
+          "occurrence_count": 1,
+          "source": "authenticated",
+          "type": "generic_secret",
+          "value": "oracle-jwt-secret-lab-2026"
+        },
+        {
+          "confidence": "medium",
+          "detectors": [
+            "sensitive_field"
+          ],
+          "fingerprint": "<DOCKER_ID>",
+          "locations": [
+            {
+              "object": "table.REDPOSTURE.ACCOUNTS",
+              "object_path": "$.table.REDPOSTURE.ACCOUNTS.api_key",
+              "source": "authenticated",
+              "source_kind": "content"
+            }
+          ],
+          "object_path": "$.table.REDPOSTURE.ACCOUNTS.api_key",
+          "occurrence_count": 1,
+          "source": "authenticated",
+          "type": "api_key",
+          "value": "ora-read-key-2026"
+        },
+        {
+          "confidence": "medium",
+          "detectors": [
+            "sensitive_field"
+          ],
+          "fingerprint": "<DOCKER_ID>",
+          "locations": [
+            {
+              "object": "table.REDPOSTURE.SERVICE_TOKENS",
+              "object_path": "$.table.REDPOSTURE.SERVICE_TOKENS.token_value",
+              "source": "authenticated",
+              "source_kind": "content"
+            }
+          ],
+          "object_path": "$.table.REDPOSTURE.SERVICE_TOKENS.token_value",
+          "occurrence_count": 1,
+          "source": "authenticated",
+          "type": "generic_secret",
+          "value": "WalletPass!2026"
+        }
+      ],
+      "live_emitted": false,
+      "partial_reasons": [
+        "oracle: SYS.COMMIT_SCN_LOG$: read failed",
+        "oracle: SYS.FINALHIST$: read failed",
+        "table.SYSTEM.HELP: invalid_json",
+        "oracle: XDB.XDB$COLUMN_INFO: read failed"
+      ],
+      "source": "authenticated",
+      "sources": [
+        {
+          "complete": true,
+          "denied": 0,
+          "id": "oracle.table_catalog",
+          "implemented": true,
+          "read": 1,
+          "requested": 1,
+          "scope": "visible_tables_in_selected_schema",
+          "unsupported": false
+        },
+        {
+          "complete": false,
+          "denied": 0,
+          "id": "oracle.table_rows",
+          "implemented": true,
+          "read": 180,
+          "requested": 184,
+          "scope": "complete_selected_table_row_streams",
+          "unsupported": false
+        },
+        {
+          "complete": false,
+          "denied": 0,
+          "id": "oracle.query_rows",
+          "implemented": true,
+          "read": 0,
+          "requested": 0,
+          "unsupported": false
+        },
+        {
+          "complete": true,
+          "denied": 0,
+          "id": "oracle.stored_program_sources",
+          "implemented": true,
+          "read": 1701,
+          "requested": 1,
+          "scope": "visible_returned_objects_on_selected_database_and_owner",
+          "unsupported": false
+        },
+        {
+          "complete": true,
+          "denied": 0,
+          "id": "oracle.scheduler_job_definitions",
+          "implemented": true,
+          "read": 0,
+          "requested": 1,
+          "scope": "visible_returned_objects_on_selected_database_and_owner",
+          "unsupported": false
+        },
+        {
+          "complete": true,
+          "denied": 0,
+          "id": "oracle.scheduler_job_arguments",
+          "implemented": true,
+          "read": 0,
+          "requested": 1,
+          "scope": "visible_returned_objects_on_selected_database_and_owner",
+          "unsupported": false
+        },
+        {
+          "complete": true,
+          "denied": 0,
+          "id": "oracle.legacy_job_definitions",
+          "implemented": true,
+          "read": 0,
+          "requested": 1,
+          "scope": "visible_returned_objects_on_selected_database_and_owner",
+          "unsupported": false
+        }
+      ],
+      "status": "partial"
+    },
+    "credential_attempts": [
+      {
+        "credential_capabilities": {
+          "server_implementation": {
+            "evidence": "authenticated_database_banner",
+            "product": "Oracle Database",
+            "scope": "sql_backend"
+          }
+        },
+        "error": null,
+        "ok": true,
+        "password": "OracleLab!2026",
+        "source": "provided",
+        "token": null,
+        "username": "redposture"
+      }
+    ],
+    "db_links": [],
+    "defcreds_enabled": false,
+    "discover_partial": true,
+    "discover_reasons": [
+      "SYS.COMMIT_SCN_LOG$: read failed",
+      "SYS.FINALHIST$: read failed",
+      "XDB.XDB$COLUMN_INFO: read failed"
+    ],
+    "effective_username": "redposture",
+    "error": null,
+    "exec_result": null,
+    "file_results": [],
+    "hashes": [],
+    "host": "127.0.0.1",
+    "is_oracle": true,
+    "listener_dump": null,
+    "listener_password_protected": false,
+    "listener_restricted": false,
+    "listener_services": [
+      {
+        "auth_required": true,
+        "error": "invalid credentials",
+        "exists": true,
+        "protocol": "tcp",
+        "service": "FREEPDB1",
+        "sid": null,
+        "status": "available"
+      }
+    ],
+    "listener_sids": [],
+    "listener_targets": [
+      {
+        "auth_required": true,
+        "error": "invalid credentials",
+        "exists": true,
+        "protocol": "tcp",
+        "service": "FREEPDB1",
+        "sid": null,
+        "status": "available"
+      }
+    ],
+    "module": "oracle",
+    "nne_check": null,
+    "pdbs": [
+      {
+        "open_mode": "READ WRITE",
+        "restricted": "NO"
+      }
+    ],
+    "port": 1521,
+    "privesc_chain": [],
+    "privesc_chain_executed": [],
+    "privesc_findings": [],
+    "privileges": [],
+    "provided_credentials": true,
+    "provided_password": "OracleLab!2026",
+    "provided_username": "redposture",
+    "query_rows": [],
+    "roles": [],
+    "schemas": [],
+    "sensitive_findings": [],
+    "service": "oracle",
+    "service_candidates": [
+      "FREEPDB1"
+    ],
+    "show_pdbs_limit": null,
+    "show_schemas_limit": null,
+    "show_tables_limit": null,
+    "show_users_limit": null,
+    "sid_candidates": [],
+    "stages": [
+      {
+        "attempt": 1,
+        "error": null,
+        "result": "ok",
+        "stage_name": "detect_protocol"
+      },
+      {
+        "attempt": 1,
+        "error": null,
+        "result": "ok",
+        "stage_name": "auth_inference_credentials"
+      },
+      {
+        "attempt": 1,
+        "error": null,
+        "result": "ok",
+        "stage_name": "access_capabilities"
+      },
+      {
+        "attempt": 1,
+        "error": null,
+        "result": "ok",
+        "stage_name": "data"
+      }
+    ],
+    "status": "valid_credentials",
+    "tls_supported": false,
+    "transport": "tcp",
+    "transport_mode": "tcp",
+    "users": [
+      {
+        "account_status": "LOCKED",
+        "default_tablespace": "SYSAUX",
+        "profile": "DEFAULT",
+        "username": "ANONYMOUS"
+      },
+      {
+        "account_status": "LOCKED",
+        "default_tablespace": "SYSAUX",
+        "profile": "DEFAULT",
+        "username": "APPQOSSYS"
+      },
+      {
+        "account_status": "LOCKED",
+        "default_tablespace": "SYSAUX",
+        "profile": "DEFAULT",
+        "username": "AUDSYS"
+      },
+      {
+        "account_status": "LOCKED",
+        "default_tablespace": "SYSAUX",
+        "profile": "DEFAULT",
+        "username": "BAASSYS"
+      },
+      {
+        "account_status": "LOCKED",
+        "default_tablespace": "SYSAUX",
+        "profile": "DEFAULT",
+        "username": "DBSFWUSER"
+      },
+      {
+        "account_status": "LOCKED",
+        "default_tablespace": "SYSAUX",
+        "profile": "DEFAULT",
+        "username": "DBSNMP"
+      },
+      {
+        "account_status": "LOCKED",
+        "default_tablespace": "USERS",
+        "profile": "DEFAULT",
+        "username": "DGPDB_INT"
+      },
+      {
+        "account_status": "LOCKED",
+        "default_tablespace": "USERS",
+        "profile": "DEFAULT",
+        "username": "DIP"
+      },
+      {
+        "account_status": "LOCKED",
+        "default_tablespace": "SYSAUX",
+        "profile": "DEFAULT",
+        "username": "DVF"
+      },
+      {
+        "account_status": "LOCKED",
+        "default_tablespace": "SYSAUX",
+        "profile": "DEFAULT",
+        "username": "DVSYS"
+      },
+      {
+        "account_status": "EXPIRED",
+        "default_tablespace": "USERS",
+        "profile": "DEFAULT",
+        "username": "EXPIRED_USER"
+      },
+      {
+        "account_status": "LOCKED",
+        "default_tablespace": "SYSAUX",
+        "profile": "DEFAULT",
+        "username": "GGSHAREDCAP"
+      },
+      {
+        "account_status": "LOCKED",
+        "default_tablespace": "SYSAUX",
+        "profile": "DEFAULT",
+        "username": "GGSYS"
+      },
+      {
+        "account_status": "LOCKED",
+        "default_tablespace": "SYSAUX",
+        "profile": "DEFAULT",
+        "username": "GSMADMIN_INTERNAL"
+      },
+      {
+        "account_status": "LOCKED",
+        "default_tablespace": "USERS",
+        "profile": "DEFAULT",
+        "username": "GSMCATUSER"
+      },
+      {
+        "account_status": "LOCKED",
+        "default_tablespace": "USERS",
+        "profile": "DEFAULT",
+        "username": "GSMUSER"
+      },
+      {
+        "account_status": "LOCKED",
+        "default_tablespace": "SYSTEM",
+        "profile": "DEFAULT",
+        "username": "LBACSYS"
+      },
+      {
+        "account_status": "OPEN",
+        "default_tablespace": "USERS",
+        "profile": "DEFAULT",
+        "username": "LIMITED"
+      },
+      {
+        "account_status": "LOCKED",
+        "default_tablespace": "USERS",
+        "profile": "DEFAULT",
+        "username": "LOCKED_USER"
+      },
+      {
+        "account_status": "LOCKED",
+        "default_tablespace": "SYSTEM",
+        "profile": "DEFAULT",
+        "username": "OUTLN"
+      },
+      {
+        "account_status": "OPEN",
+        "default_tablespace": "USERS",
+        "profile": "DEFAULT",
+        "username": "PDBADMIN"
+      },
+      {
+        "account_status": "OPEN",
+        "default_tablespace": "USERS",
+        "profile": "DEFAULT",
+        "username": "PRIVESC"
+      },
+      {
+        "account_status": "OPEN",
+        "default_tablespace": "USERS",
+        "profile": "DEFAULT",
+        "username": "READONLY"
+      },
+      {
+        "account_status": "OPEN",
+        "default_tablespace": "USERS",
+        "profile": "DEFAULT",
+        "username": "REDPOSTURE"
+      },
+      {
+        "account_status": "LOCKED",
+        "default_tablespace": "USERS",
+        "profile": "DEFAULT",
+        "username": "REMOTE_SCHEDULER_AGENT"
+      },
+      {
+        "account_status": "OPEN",
+        "default_tablespace": "USERS",
+        "profile": "DEFAULT",
+        "username": "SCOTT"
+      },
+      {
+        "account_status": "OPEN",
+        "default_tablespace": "SYSTEM",
+        "profile": "DEFAULT",
+        "username": "SYS"
+      },
+      {
+        "account_status": "LOCKED",
+        "default_tablespace": "USERS",
+        "profile": "DEFAULT",
+        "username": "SYS$UMF"
+      },
+      {
+        "account_status": "LOCKED",
+        "default_tablespace": "USERS",
+        "profile": "DEFAULT",
+        "username": "SYSBACKUP"
+      },
+      {
+        "account_status": "LOCKED",
+        "default_tablespace": "USERS",
+        "profile": "DEFAULT",
+        "username": "SYSDG"
+      },
+      {
+        "account_status": "LOCKED",
+        "default_tablespace": "USERS",
+        "profile": "DEFAULT",
+        "username": "SYSKM"
+      },
+      {
+        "account_status": "OPEN",
+        "default_tablespace": "USERS",
+        "profile": "DEFAULT",
+        "username": "SYSRAC"
+      },
+      {
+        "account_status": "OPEN",
+        "default_tablespace": "SYSTEM",
+        "profile": "DEFAULT",
+        "username": "SYSTEM"
+      },
+      {
+        "account_status": "LOCKED",
+        "default_tablespace": "SYSAUX",
+        "profile": "DEFAULT",
+        "username": "VECSYS"
+      },
+      {
+        "account_status": "LOCKED",
+        "default_tablespace": "SYSAUX",
+        "profile": "DEFAULT",
+        "username": "XDB"
+      },
+      {
+        "account_status": "LOCKED",
+        "default_tablespace": "SYSTEM",
+        "profile": "DEFAULT",
+        "username": "XS$NULL"
+      }
+    ],
+    "wallet_findings": []
+  }
+]

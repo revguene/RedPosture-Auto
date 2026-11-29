@@ -1,0 +1,271 @@
+[
+  {
+    "add_user": null,
+    "add_user_error": null,
+    "add_user_privileges_error": null,
+    "add_user_privileges_granted": null,
+    "add_user_privileges_role": null,
+    "added_user": null,
+    "attempted_credentials": [
+      {
+        "auth_method": "password",
+        "error": "pve credential rejected: permission denied",
+        "password": "admin",
+        "source": "default",
+        "status": "auth_failed",
+        "username": "admin@pam"
+      },
+      {
+        "auth_method": "password",
+        "error": "pve credential rejected: permission denied",
+        "password": "admin",
+        "source": "default",
+        "status": "auth_failed",
+        "username": "admin@pve"
+      },
+      {
+        "auth_method": "password",
+        "error": "pve credential rejected: permission denied",
+        "password": "password",
+        "source": "default",
+        "status": "auth_failed",
+        "username": "admin@pve"
+      },
+      {
+        "auth_method": "password",
+        "error": "pve credential rejected: permission denied",
+        "password": "12345678",
+        "source": "default",
+        "status": "auth_failed",
+        "username": "root@pam"
+      },
+      {
+        "auth_method": "password",
+        "error": null,
+        "password": "admin",
+        "source": "default",
+        "status": "weak_default_creds",
+        "username": "root@pam"
+      },
+      {
+        "auth_method": "password",
+        "error": "pve credential rejected: permission denied",
+        "password": "changeme",
+        "source": "default",
+        "status": "auth_failed",
+        "username": "root@pam"
+      },
+      {
+        "auth_method": "password",
+        "error": "pve credential rejected: permission denied",
+        "password": "password",
+        "source": "default",
+        "status": "auth_failed",
+        "username": "root@pam"
+      },
+      {
+        "auth_method": "password",
+        "error": "pve credential rejected: permission denied",
+        "password": "proxmox",
+        "source": "default",
+        "status": "auth_failed",
+        "username": "root@pam"
+      },
+      {
+        "auth_method": "password",
+        "error": "pve credential rejected: permission denied",
+        "password": "Proxmox123",
+        "source": "default",
+        "status": "auth_failed",
+        "username": "root@pam"
+      },
+      {
+        "auth_method": "password",
+        "error": "pve credential rejected: permission denied",
+        "password": "root",
+        "source": "default",
+        "status": "auth_failed",
+        "username": "root@pam"
+      },
+      {
+        "auth_method": "password",
+        "error": "pve credential rejected: permission denied",
+        "password": "toor",
+        "source": "default",
+        "status": "auth_failed",
+        "username": "root@pam"
+      }
+    ],
+    "auth_attempts": [
+      {
+        "ok": "False",
+        "password": "admin",
+        "source": "defcreds",
+        "username": "admin@pam"
+      },
+      {
+        "ok": "False",
+        "password": "admin",
+        "source": "defcreds",
+        "username": "admin@pve"
+      },
+      {
+        "ok": "False",
+        "password": "password",
+        "source": "defcreds",
+        "username": "admin@pve"
+      },
+      {
+        "ok": "False",
+        "password": "12345678",
+        "source": "defcreds",
+        "username": "root@pam"
+      },
+      {
+        "ok": "True",
+        "password": "admin",
+        "source": "defcreds",
+        "username": "root@pam"
+      },
+      {
+        "ok": "False",
+        "password": "changeme",
+        "source": "defcreds",
+        "username": "root@pam"
+      },
+      {
+        "ok": "False",
+        "password": "password",
+        "source": "defcreds",
+        "username": "root@pam"
+      },
+      {
+        "ok": "False",
+        "password": "proxmox",
+        "source": "defcreds",
+        "username": "root@pam"
+      },
+      {
+        "ok": "False",
+        "password": "Proxmox123",
+        "source": "defcreds",
+        "username": "root@pam"
+      },
+      {
+        "ok": "False",
+        "password": "root",
+        "source": "defcreds",
+        "username": "root@pam"
+      },
+      {
+        "ok": "False",
+        "password": "toor",
+        "source": "defcreds",
+        "username": "root@pam"
+      }
+    ],
+    "auth_method": "password",
+    "auth_password": "admin",
+    "auth_required": true,
+    "auth_username": "root@pam",
+    "cap_adduser": true,
+    "cap_backup": true,
+    "cap_modify": true,
+    "cap_read": true,
+    "checked_endpoints": 5,
+    "credential_hits": 0,
+    "defcreds_enabled": true,
+    "detection_signals": [
+      "proxmox.probe",
+      "proxmox.product_fingerprint"
+    ],
+    "detection_status": "confirmed",
+    "discover_bytes_scanned": 0,
+    "discover_creds": false,
+    "endpoint_results": [
+      {
+        "error": null,
+        "method": "GET",
+        "status": 200,
+        "truncated": false
+      },
+      {
+        "error": null,
+        "method": "GET",
+        "status": 200,
+        "truncated": false
+      },
+      {
+        "error": null,
+        "method": "GET",
+        "status": 200,
+        "truncated": false
+      },
+      {
+        "error": null,
+        "method": "GET",
+        "status": 200,
+        "truncated": false
+      },
+      {
+        "error": null,
+        "method": "GET",
+        "status": 200,
+        "truncated": false
+      }
+    ],
+    "error": null,
+    "findings": [],
+    "grant_path": null,
+    "grant_propagate": null,
+    "grant_role": null,
+    "host": "127.0.0.1",
+    "is_proxmox": true,
+    "module": "proxmox",
+    "nodes": [
+      "pve-edge-01",
+      "pve-core-02"
+    ],
+    "nodes_error": null,
+    "partial": false,
+    "partial_error": null,
+    "permissions_error": null,
+    "permissions_scope": "/",
+    "port": 18006,
+    "responses_truncated": 0,
+    "service": "proxmox",
+    "show_nodes": true,
+    "show_users": false,
+    "stages": [
+      {
+        "attempt": 1,
+        "error": null,
+        "result": "ok",
+        "stage_name": "detect_protocol"
+      },
+      {
+        "attempt": 1,
+        "error": null,
+        "result": "ok",
+        "stage_name": "auth_inference_credentials"
+      },
+      {
+        "attempt": 1,
+        "error": null,
+        "result": "ok",
+        "stage_name": "access_capabilities"
+      },
+      {
+        "attempt": 1,
+        "error": null,
+        "result": "ok",
+        "stage_name": "data"
+      }
+    ],
+    "status": "weak_default_creds",
+    "successful_endpoints": 5,
+    "use_https": true,
+    "users": null,
+    "users_error": null
+  }
+]

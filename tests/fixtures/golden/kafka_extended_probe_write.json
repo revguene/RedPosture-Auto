@@ -1,0 +1,122 @@
+[
+  {
+    "auth_flow": "sasl_handshake",
+    "auth_required": true,
+    "cluster_permissions": {
+      "create": true,
+      "delete": true
+    },
+    "credential_attempts": [
+      {
+        "error": null,
+        "ok": true,
+        "password": "admin",
+        "token": null,
+        "username": "admin"
+      }
+    ],
+    "credential_capabilities": {
+      "topic_count": 4,
+      "topic_lifecycle": {
+        "cleanup_complete": true,
+        "create": true,
+        "delete": true,
+        "errors": [],
+        "topic": "__redposture_probe_<ID>"
+      }
+    },
+    "defcreds_enabled": false,
+    "dump": false,
+    "dump_coverage": null,
+    "dump_error": null,
+    "dump_errors": null,
+    "dump_partial": false,
+    "dump_results": null,
+    "dump_topics": null,
+    "effective_username": "admin",
+    "error": null,
+    "host": "127.0.0.1",
+    "is_kafka": true,
+    "max_messages": null,
+    "max_messages_explicit": false,
+    "module": "kafka",
+    "partial": false,
+    "port": 29092,
+    "probe_write": true,
+    "provided_credentials": true,
+    "provided_credentials_ok": true,
+    "provided_password": "admin",
+    "provided_username": "admin",
+    "query_topic": null,
+    "query_topic_value": null,
+    "rce": false,
+    "rce_probe_performed": true,
+    "service": "kafka",
+    "show_topics": true,
+    "show_topics_limit": null,
+    "stages": [
+      {
+        "attempt": 1,
+        "error": null,
+        "result": "ok",
+        "stage_name": "detect_protocol"
+      },
+      {
+        "attempt": 1,
+        "error": null,
+        "result": "ok",
+        "stage_name": "auth_inference_credentials"
+      },
+      {
+        "attempt": 1,
+        "error": null,
+        "result": "ok",
+        "stage_name": "access_capabilities"
+      },
+      {
+        "attempt": 1,
+        "error": null,
+        "result": "ok",
+        "stage_name": "data"
+      }
+    ],
+    "status": "valid_credentials",
+    "topic_count": 4,
+    "topic_lifecycle": {
+      "cleanup_complete": true,
+      "create": true,
+      "delete": true,
+      "errors": [],
+      "topic": "__redposture_probe_<ID>"
+    },
+    "topic_messages": null,
+    "topic_permissions": {
+      "secure.audit": {
+        "read": true,
+        "write": true
+      },
+      "secure.metrics": {
+        "read": true,
+        "write": true
+      },
+      "secure.orders": {
+        "read": true,
+        "write": true
+      },
+      "secure.pipeline": {
+        "read": true,
+        "write": true
+      }
+    },
+    "topic_read_error": null,
+    "topics": [
+      "secure.audit",
+      "secure.metrics",
+      "secure.orders",
+      "secure.pipeline"
+    ],
+    "transport": "plaintext",
+    "transport_mode": "plaintext",
+    "write_result": null
+  }
+]

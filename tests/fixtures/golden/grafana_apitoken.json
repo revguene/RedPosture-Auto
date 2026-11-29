@@ -1,0 +1,96 @@
+[
+  {
+    "attempted_credentials": [
+      {
+        "error": "invalid api token",
+        "ok": false,
+        "password": null,
+        "source": "provided",
+        "token": "glsa-fake-token-2026",
+        "username": null
+      }
+    ],
+    "attempted_credentials_count": 1,
+    "auth_attempts": [
+      {
+        "error": "invalid api token",
+        "ok": false,
+        "password": null,
+        "source": "provided",
+        "token": "glsa-fake-token-2026",
+        "username": null
+      }
+    ],
+    "auth_error_detail": null,
+    "auth_http_status": null,
+    "auth_method": null,
+    "auth_required": true,
+    "check_results": null,
+    "check_urls": [],
+    "credential_attempts": [
+      {
+        "error": "invalid api token",
+        "ok": false,
+        "password": null,
+        "source": "provided",
+        "token": "glsa-fake-token-2026",
+        "username": null
+      }
+    ],
+    "credential_capabilities": {},
+    "credential_verification_status": "available",
+    "credentials_source": null,
+    "datasource_count": null,
+    "datasources": null,
+    "default_credentials": false,
+    "defcreds_enabled": false,
+    "detection_signals": [
+      "grafana.probe",
+      "grafana.product_fingerprint"
+    ],
+    "detection_status": "confirmed",
+    "effective_password": null,
+    "effective_username": null,
+    "error": "invalid api token",
+    "host": "127.0.0.1",
+    "is_grafana": true,
+    "module": "grafana",
+    "port": 3000,
+    "provided_credentials": true,
+    "provided_credentials_ok": false,
+    "provided_username": null,
+    "renderer_plugin_version": null,
+    "service": "grafana",
+    "show_datasources": true,
+    "sso_evidence": [],
+    "sso_protocol": null,
+    "sso_provider": null,
+    "stages": [
+      {
+        "attempt": 1,
+        "error": null,
+        "result": "ok",
+        "stage_name": "detect_protocol"
+      },
+      {
+        "attempt": 1,
+        "error": null,
+        "result": "ok",
+        "stage_name": "auth_inference_credentials"
+      },
+      {
+        "attempt": 1,
+        "error": "deep checks disabled",
+        "result": "skip",
+        "stage_name": "access_capabilities"
+      },
+      {
+        "attempt": 1,
+        "error": "deep checks disabled",
+        "result": "skip",
+        "stage_name": "data"
+      }
+    ],
+    "status": "auth_required"
+  }
+]

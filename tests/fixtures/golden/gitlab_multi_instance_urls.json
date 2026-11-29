@@ -1,0 +1,397 @@
+[
+  {
+    "auth_method": null,
+    "auth_required": null,
+    "clone_dir": null,
+    "clone_requested": false,
+    "clone_results": [],
+    "clone_scope": null,
+    "container_registry": null,
+    "credentials_source": "anonymous",
+    "detection_signals": [
+      "gitlab.probe",
+      "gitlab.product_fingerprint"
+    ],
+    "detection_status": "confirmed",
+    "error": null,
+    "gitlab_surface": "web",
+    "host": "127.0.0.1",
+    "https": false,
+    "is_gitlab": true,
+    "login_page": true,
+    "module": "gitlab",
+    "open_endpoints": [
+      {
+        "status": 200
+      },
+      {
+        "status": 200
+      },
+      {
+        "status": 200
+      }
+    ],
+    "port": 18080,
+    "project_filters": [],
+    "provided_credentials_ok": null,
+    "provided_username": null,
+    "public_projects": null,
+    "public_projects_count": 4,
+    "public_projects_error": null,
+    "service": "gitlab",
+    "sso_evidence": [],
+    "sso_protocol": null,
+    "sso_provider": null,
+    "stages": [
+      {
+        "attempt": 1,
+        "error": null,
+        "result": "ok",
+        "stage_name": "detect_protocol"
+      },
+      {
+        "attempt": 1,
+        "error": null,
+        "result": "ok",
+        "stage_name": "auth_inference_credentials"
+      },
+      {
+        "attempt": 1,
+        "error": null,
+        "result": "ok",
+        "stage_name": "access_capabilities"
+      },
+      {
+        "attempt": 1,
+        "error": null,
+        "result": "ok",
+        "stage_name": "data"
+      }
+    ],
+    "status": "detected",
+    "token_access": null,
+    "token_projects": null,
+    "token_projects_count": 0,
+    "token_projects_error": null,
+    "token_provided": false,
+    "token_user": null,
+    "token_valid": null,
+    "version": null
+  },
+  {
+    "auth_method": null,
+    "auth_required": null,
+    "clone_dir": null,
+    "clone_requested": false,
+    "clone_results": [],
+    "clone_scope": null,
+    "container_registry": null,
+    "credentials_source": "anonymous",
+    "detection_signals": [
+      "gitlab.probe",
+      "gitlab.product_fingerprint"
+    ],
+    "detection_status": "confirmed",
+    "error": null,
+    "gitlab_surface": "web",
+    "host": "127.0.0.1",
+    "https": false,
+    "is_gitlab": true,
+    "login_page": true,
+    "module": "gitlab",
+    "open_endpoints": [
+      {
+        "status": 200
+      },
+      {
+        "status": 200
+      },
+      {
+        "status": 200
+      }
+    ],
+    "port": 18081,
+    "project_filters": [],
+    "provided_credentials_ok": null,
+    "provided_username": null,
+    "public_projects": null,
+    "public_projects_count": 4,
+    "public_projects_error": null,
+    "service": "gitlab",
+    "sso_evidence": [],
+    "sso_protocol": null,
+    "sso_provider": null,
+    "stages": [
+      {
+        "attempt": 1,
+        "error": null,
+        "result": "ok",
+        "stage_name": "detect_protocol"
+      },
+      {
+        "attempt": 1,
+        "error": null,
+        "result": "ok",
+        "stage_name": "auth_inference_credentials"
+      },
+      {
+        "attempt": 1,
+        "error": null,
+        "result": "ok",
+        "stage_name": "access_capabilities"
+      },
+      {
+        "attempt": 1,
+        "error": null,
+        "result": "ok",
+        "stage_name": "data"
+      }
+    ],
+    "status": "detected",
+    "token_access": null,
+    "token_projects": null,
+    "token_projects_count": 0,
+    "token_projects_error": null,
+    "token_provided": false,
+    "token_user": null,
+    "token_valid": null,
+    "version": null
+  },
+  {
+    "auth_method": null,
+    "auth_required": null,
+    "clone_dir": null,
+    "clone_requested": false,
+    "clone_results": [],
+    "clone_scope": null,
+    "container_registry": null,
+    "credentials_source": "anonymous",
+    "detection_signals": [
+      "gitlab.probe",
+      "gitlab.product_fingerprint"
+    ],
+    "detection_status": "confirmed",
+    "error": null,
+    "gitlab_surface": "web",
+    "host": "127.0.0.1",
+    "https": false,
+    "is_gitlab": true,
+    "login_page": true,
+    "module": "gitlab",
+    "open_endpoints": [
+      {
+        "status": 200
+      },
+      {
+        "status": 200
+      },
+      {
+        "status": 200
+      }
+    ],
+    "port": 18082,
+    "project_filters": [],
+    "provided_credentials_ok": null,
+    "provided_username": null,
+    "public_projects": null,
+    "public_projects_count": 4,
+    "public_projects_error": null,
+    "service": "gitlab",
+    "sso_evidence": [],
+    "sso_protocol": null,
+    "sso_provider": null,
+    "stages": [
+      {
+        "attempt": 1,
+        "error": null,
+        "result": "ok",
+        "stage_name": "detect_protocol"
+      },
+      {
+        "attempt": 1,
+        "error": null,
+        "result": "ok",
+        "stage_name": "auth_inference_credentials"
+      },
+      {
+        "attempt": 1,
+        "error": null,
+        "result": "ok",
+        "stage_name": "access_capabilities"
+      },
+      {
+        "attempt": 1,
+        "error": null,
+        "result": "ok",
+        "stage_name": "data"
+      }
+    ],
+    "status": "detected",
+    "token_access": null,
+    "token_projects": null,
+    "token_projects_count": 0,
+    "token_projects_error": null,
+    "token_provided": false,
+    "token_user": null,
+    "token_valid": null,
+    "version": null
+  },
+  {
+    "auth_method": null,
+    "auth_required": null,
+    "clone_dir": null,
+    "clone_requested": false,
+    "clone_results": [],
+    "clone_scope": null,
+    "container_registry": null,
+    "credentials_source": "anonymous",
+    "detection_signals": [
+      "gitlab.probe",
+      "gitlab.product_fingerprint"
+    ],
+    "detection_status": "confirmed",
+    "error": null,
+    "gitlab_surface": "web",
+    "host": "127.0.0.1",
+    "https": false,
+    "is_gitlab": true,
+    "login_page": true,
+    "module": "gitlab",
+    "open_endpoints": [
+      {
+        "status": 200
+      },
+      {
+        "status": 200
+      },
+      {
+        "status": 200
+      }
+    ],
+    "port": 18083,
+    "project_filters": [],
+    "provided_credentials_ok": null,
+    "provided_username": null,
+    "public_projects": null,
+    "public_projects_count": 4,
+    "public_projects_error": null,
+    "service": "gitlab",
+    "sso_evidence": [],
+    "sso_protocol": null,
+    "sso_provider": null,
+    "stages": [
+      {
+        "attempt": 1,
+        "error": null,
+        "result": "ok",
+        "stage_name": "detect_protocol"
+      },
+      {
+        "attempt": 1,
+        "error": null,
+        "result": "ok",
+        "stage_name": "auth_inference_credentials"
+      },
+      {
+        "attempt": 1,
+        "error": null,
+        "result": "ok",
+        "stage_name": "access_capabilities"
+      },
+      {
+        "attempt": 1,
+        "error": null,
+        "result": "ok",
+        "stage_name": "data"
+      }
+    ],
+    "status": "detected",
+    "token_access": null,
+    "token_projects": null,
+    "token_projects_count": 0,
+    "token_projects_error": null,
+    "token_provided": false,
+    "token_user": null,
+    "token_valid": null,
+    "version": null
+  },
+  {
+    "auth_method": null,
+    "auth_required": null,
+    "clone_dir": null,
+    "clone_requested": false,
+    "clone_results": [],
+    "clone_scope": null,
+    "container_registry": null,
+    "credentials_source": "anonymous",
+    "detection_signals": [
+      "gitlab.probe",
+      "gitlab.product_fingerprint"
+    ],
+    "detection_status": "confirmed",
+    "error": null,
+    "gitlab_surface": "web",
+    "host": "127.0.0.1",
+    "https": false,
+    "is_gitlab": true,
+    "login_page": true,
+    "module": "gitlab",
+    "open_endpoints": [
+      {
+        "status": 200
+      },
+      {
+        "status": 200
+      },
+      {
+        "status": 200
+      }
+    ],
+    "port": 18084,
+    "project_filters": [],
+    "provided_credentials_ok": null,
+    "provided_username": null,
+    "public_projects": null,
+    "public_projects_count": 4,
+    "public_projects_error": null,
+    "service": "gitlab",
+    "sso_evidence": [],
+    "sso_protocol": null,
+    "sso_provider": null,
+    "stages": [
+      {
+        "attempt": 1,
+        "error": null,
+        "result": "ok",
+        "stage_name": "detect_protocol"
+      },
+      {
+        "attempt": 1,
+        "error": null,
+        "result": "ok",
+        "stage_name": "auth_inference_credentials"
+      },
+      {
+        "attempt": 1,
+        "error": null,
+        "result": "ok",
+        "stage_name": "access_capabilities"
+      },
+      {
+        "attempt": 1,
+        "error": null,
+        "result": "ok",
+        "stage_name": "data"
+      }
+    ],
+    "status": "detected",
+    "token_access": null,
+    "token_projects": null,
+    "token_projects_count": 0,
+    "token_projects_error": null,
+    "token_provided": false,
+    "token_user": null,
+    "token_valid": null,
+    "version": null
+  }
+]

@@ -1,0 +1,406 @@
+[
+  {
+    "_zookeeper_discovery_streamed": true,
+    "anonymous_auth_probe_results": {
+      "/": "ok"
+    },
+    "auth_error": null,
+    "auth_inference_source": "root_ok",
+    "auth_mechanism": "digest",
+    "auth_probe_trace": [
+      "/:ok"
+    ],
+    "auth_required": false,
+    "can_create_znode": null,
+    "can_delete_znode": null,
+    "connect_error": null,
+    "content_discovery": {
+      "bytes_inspected": 709,
+      "bytes_read": 665,
+      "emitted_fingerprints": [],
+      "findings": [
+        {
+          "confidence": "high",
+          "detectors": [
+            "credential_pair",
+            "sensitive_field"
+          ],
+          "fingerprint": "<DOCKER_ID>",
+          "locations": [
+            {
+              "object": "znode./config/services/grafana",
+              "object_path": "$.znode./config/services/grafana",
+              "source": "anonymous",
+              "source_kind": "content"
+            }
+          ],
+          "object_path": "$.znode./config/services/grafana",
+          "occurrence_count": 1,
+          "source": "anonymous",
+          "type": "password",
+          "value": "admin"
+        },
+        {
+          "confidence": "high",
+          "detectors": [
+            "credential_pair",
+            "sensitive_field"
+          ],
+          "fingerprint": "<DOCKER_ID>",
+          "locations": [
+            {
+              "object": "znode./config/services/kafka",
+              "object_path": "$.znode./config/services/kafka",
+              "source": "anonymous",
+              "source_kind": "content"
+            }
+          ],
+          "object_path": "$.znode./config/services/kafka",
+          "occurrence_count": 1,
+          "source": "anonymous",
+          "type": "password",
+          "value": "metricspass"
+        },
+        {
+          "confidence": "high",
+          "detectors": [
+            "credential_uri"
+          ],
+          "fingerprint": "<DOCKER_ID>",
+          "locations": [
+            {
+              "object": "znode./config/services/postgres",
+              "object_path": "$.znode./config/services/postgres",
+              "source": "anonymous",
+              "source_kind": "content"
+            }
+          ],
+          "object_path": "$.znode./config/services/postgres",
+          "occurrence_count": 1,
+          "source": "anonymous",
+          "type": "connection_string",
+          "value": "postgresql://postgres:postgres@postgres:5432/postgres?sslmode=disable"
+        },
+        {
+          "confidence": "high",
+          "detectors": [
+            "credential_uri"
+          ],
+          "fingerprint": "<DOCKER_ID>",
+          "locations": [
+            {
+              "object": "znode./observability/remote_write_url",
+              "object_path": "$.znode./observability/remote_write_url",
+              "source": "anonymous",
+              "source_kind": "content"
+            }
+          ],
+          "object_path": "$.znode./observability/remote_write_url",
+          "occurrence_count": 1,
+          "source": "anonymous",
+          "type": "connection_string",
+          "value": "https://prom_rw:PromRW-2026@prometheus.internal/api/v1/write"
+        },
+        {
+          "confidence": "high",
+          "detectors": [
+            "credential_uri"
+          ],
+          "fingerprint": "<DOCKER_ID>",
+          "locations": [
+            {
+              "object": "znode./redposture/cache/redis_uri",
+              "object_path": "$.znode./redposture/cache/redis_uri",
+              "source": "anonymous",
+              "source_kind": "content"
+            }
+          ],
+          "object_path": "$.znode./redposture/cache/redis_uri",
+          "occurrence_count": 1,
+          "source": "anonymous",
+          "type": "connection_string",
+          "value": "redis://default:redis@redis:6379/0"
+        },
+        {
+          "confidence": "high",
+          "detectors": [
+            "sensitive_field",
+            "plausible_value"
+          ],
+          "fingerprint": "<DOCKER_ID>",
+          "locations": [
+            {
+              "object": "znode./redposture/app/oidc_client_secret",
+              "object_path": "$.znode./redposture/app/oidc_client_secret",
+              "source": "anonymous",
+              "source_kind": "content"
+            }
+          ],
+          "object_path": "$.znode./redposture/app/oidc_client_secret",
+          "occurrence_count": 1,
+          "source": "anonymous",
+          "type": "client_secret",
+          "value": "oidc-client-secret-lab"
+        },
+        {
+          "confidence": "high",
+          "detectors": [
+            "sensitive_field"
+          ],
+          "fingerprint": "<DOCKER_ID>",
+          "locations": [
+            {
+              "object": "znode./redposture/db/password",
+              "object_path": "$.znode./redposture/db/password",
+              "source": "anonymous",
+              "source_kind": "content"
+            }
+          ],
+          "object_path": "$.znode./redposture/db/password",
+          "occurrence_count": 1,
+          "source": "anonymous",
+          "type": "password",
+          "value": "postgres"
+        },
+        {
+          "confidence": "medium",
+          "detectors": [
+            "sensitive_field"
+          ],
+          "fingerprint": "<DOCKER_ID>",
+          "locations": [
+            {
+              "object": "znode./redposture/app/api_key",
+              "object_path": "$.znode./redposture/app/api_key",
+              "source": "anonymous",
+              "source_kind": "content"
+            }
+          ],
+          "object_path": "$.znode./redposture/app/api_key",
+          "occurrence_count": 1,
+          "source": "anonymous",
+          "type": "api_key",
+          "value": "rp-zk-key-2026"
+        },
+        {
+          "confidence": "medium",
+          "detectors": [
+            "sensitive_field"
+          ],
+          "fingerprint": "<DOCKER_ID>",
+          "locations": [
+            {
+              "object": "znode./redposture/app/jwt_secret",
+              "object_path": "$.znode./redposture/app/jwt_secret",
+              "source": "anonymous",
+              "source_kind": "content"
+            }
+          ],
+          "object_path": "$.znode./redposture/app/jwt_secret",
+          "occurrence_count": 1,
+          "source": "anonymous",
+          "type": "generic_secret",
+          "value": "rp-jwt-lab-2026"
+        }
+      ],
+      "live_emitted": false,
+      "partial_reasons": [],
+      "source": "anonymous",
+      "sources": [
+        {
+          "complete": true,
+          "denied": 0,
+          "id": "zookeeper.znode_data",
+          "implemented": true,
+          "read": 26,
+          "requested": 26,
+          "scope": "selected_or_reachable_znodes",
+          "unsupported": false
+        },
+        {
+          "complete": true,
+          "denied": 0,
+          "id": "zookeeper.znode_children",
+          "implemented": true,
+          "read": 26,
+          "requested": 26,
+          "scope": "reachable_parent_children_responses",
+          "unsupported": false
+        }
+      ],
+      "status": "complete"
+    },
+    "credential_auth_probe_results": {},
+    "credential_verdict": null,
+    "credential_verification_path": null,
+    "credential_verification_reason": null,
+    "credential_verification_requested": false,
+    "credential_verification_status": "not_requested",
+    "defcreds_enabled": false,
+    "dump": true,
+    "dump_error": null,
+    "dump_limit": null,
+    "enum_error": null,
+    "error": null,
+    "expected_implementation": "apache-zookeeper",
+    "fingerprint_confidence": "rejected",
+    "fingerprint_errors": {},
+    "host": "127.0.0.1",
+    "implementation": "apache-zookeeper",
+    "implementation_confidence": "confirmed",
+    "implementation_evidence": "four_letter_word",
+    "is_keeper": false,
+    "is_zookeeper": true,
+    "is_zookeeper_compatible": true,
+    "keeper_virtual_probe": null,
+    "max_znodes": null,
+    "module": "zookeeper",
+    "port": 2181,
+    "probe_write_requested": false,
+    "protocol": "zookeeper",
+    "provided_credentials": false,
+    "provided_credentials_ok": null,
+    "provided_password": null,
+    "provided_username": null,
+    "query_error": null,
+    "query_znode": null,
+    "query_znode_dump": null,
+    "query_znode_dump_error": null,
+    "query_znode_value": null,
+    "quorum_status": "unknown",
+    "raft": {
+      "commit_lag": null,
+      "first_log_idx": null,
+      "first_log_term": null,
+      "followers": null,
+      "last_committed_idx": null,
+      "last_log_idx": null,
+      "last_log_term": null,
+      "last_snapshot_idx": null,
+      "leader_committed_log_idx": null,
+      "log_dir_size": null,
+      "peer_state": null,
+      "pending_syncs": null,
+      "snapshot_dir_size": null,
+      "synced_followers": null,
+      "target_committed_log_idx": null
+    },
+    "read_only": null,
+    "server_state": "standalone",
+    "service": "zookeeper",
+    "show_znodes": true,
+    "stage2_error": null,
+    "stages": [
+      {
+        "attempt": 1,
+        "error": null,
+        "result": "ok",
+        "stage_name": "detect_protocol"
+      },
+      {
+        "attempt": 1,
+        "error": null,
+        "result": "ok",
+        "stage_name": "auth_inference_credentials"
+      },
+      {
+        "attempt": 1,
+        "error": null,
+        "result": "ok",
+        "stage_name": "access_capabilities"
+      },
+      {
+        "attempt": 1,
+        "error": null,
+        "result": "ok",
+        "stage_name": "data"
+      }
+    ],
+    "status": "open_no_auth",
+    "transport": "plaintext",
+    "vendor": "apache",
+    "verification_capability": "not_requested",
+    "version": "3.9.5",
+    "znode_capability_error": null,
+    "znode_capability_identity": null,
+    "znode_capability_scope": null,
+    "znode_count": 25,
+    "znode_count_attempt_timeouts": [],
+    "znode_count_partial": false,
+    "znode_count_unknown": false,
+    "znode_details": null,
+    "znode_truncated_reason": null,
+    "znode_values": null,
+    "znodes": null,
+    "znodes_truncated": false
+  },
+  {
+    "host": "127.0.0.1",
+    "port": 2181,
+    "service": "zookeeper",
+    "type": "znodes_dump",
+    "znode_count": 25,
+    "znode_values": [
+      "/:<empty>",
+      "/brokers:cluster=kafka-open",
+      "/zookeeper:<empty>",
+      "/config:profile=lab,reload_interval=30s",
+      "/observability:stack=prometheus-grafana,team=sre",
+      "/redposture:env=lab,owner=platform",
+      "/brokers/ids:source=seed",
+      "/zookeeper/config:<empty>",
+      "/zookeeper/quota:<empty>",
+      "/config/services:count=4",
+      "/observability/scrape_interval:15s",
+      "/observability/remote_write_url:https://prom_rw:PromRW-2026@prometheus.internal/api/v1/write",
+      "/redposture/app:service=redposture-api,namespace=observability",
+      "/redposture/cache:backend=redis,host=redis,port=6379",
+      "/redposture/env:lab",
+      "/redposture/db:engine=postgres,host=postgres,port=5432",
+      "/brokers/ids/1:host=kafka-open,port=9092",
+      "/config/services/grafana:url=http://grafana:3000,admin_user=admin,admin_password=admin",
+      "/config/services/postgres:dsn=postgresql://postgres:postgres@postgres:5432/postgres?sslmode=disable",
+      "/config/services/redposture:mode=lab,metrics=true",
+      "/config/services/kafka:open=kafka-open:9092,auth=kafka-auth:9092,sasl_user=metrics,sasl_password=metricspass",
+      "/redposture/app/oidc_client_secret:oidc-client-secret-lab",
+      "/redposture/app/jwt_secret:rp-jwt-lab-2026",
+      "/redposture/app/api_key:rp-zk-key-2026",
+      "/redposture/cache/redis_uri:redis://default:redis@redis:6379/0",
+      "/redposture/db/password:postgres"
+    ]
+  },
+  {
+    "host": "127.0.0.1",
+    "port": 2181,
+    "service": "zookeeper",
+    "type": "znodes_list",
+    "znode_count": 25,
+    "znodes": [
+      "/brokers",
+      "/zookeeper",
+      "/config",
+      "/observability",
+      "/redposture",
+      "/brokers/ids",
+      "/zookeeper/config",
+      "/zookeeper/quota",
+      "/config/services",
+      "/observability/scrape_interval",
+      "/observability/remote_write_url",
+      "/redposture/app",
+      "/redposture/cache",
+      "/redposture/env",
+      "/redposture/db",
+      "/brokers/ids/1",
+      "/config/services/grafana",
+      "/config/services/postgres",
+      "/config/services/redposture",
+      "/config/services/kafka",
+      "/redposture/app/oidc_client_secret",
+      "/redposture/app/jwt_secret",
+      "/redposture/app/api_key",
+      "/redposture/cache/redis_uri",
+      "/redposture/db/password"
+    ]
+  }
+]

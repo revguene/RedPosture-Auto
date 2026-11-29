@@ -1,0 +1,1987 @@
+[
+  {
+    "attempted_credentials": [
+      {
+        "credential_capabilities": {},
+        "error": "invalid credentials",
+        "password": "12345678",
+        "source": "default",
+        "status": "auth_required",
+        "username": "admin"
+      },
+      {
+        "credential_capabilities": {
+          "datasource_count": 11,
+          "datasource_error": null,
+          "datasource_http_status": 200
+        },
+        "error": null,
+        "password": "admin",
+        "source": "default",
+        "status": "weak_default_creds",
+        "username": "admin"
+      },
+      {
+        "credential_capabilities": {},
+        "error": "invalid credentials",
+        "password": "changeme",
+        "source": "default",
+        "status": "auth_required",
+        "username": "admin"
+      },
+      {
+        "credential_capabilities": {},
+        "error": "invalid credentials",
+        "password": "grafana",
+        "source": "default",
+        "status": "auth_required",
+        "username": "admin"
+      },
+      {
+        "credential_capabilities": {},
+        "error": "invalid credentials",
+        "password": "password",
+        "source": "default",
+        "status": "auth_required",
+        "username": "admin"
+      },
+      {
+        "credential_capabilities": {},
+        "error": "invalid credentials",
+        "password": "grafana",
+        "source": "default",
+        "status": "auth_required",
+        "username": "grafana"
+      },
+      {
+        "credential_capabilities": {},
+        "error": "invalid credentials",
+        "password": "password",
+        "source": "default",
+        "status": "auth_required",
+        "username": "grafana"
+      },
+      {
+        "credential_capabilities": {},
+        "error": "invalid credentials",
+        "password": "password",
+        "source": "default",
+        "status": "auth_required",
+        "username": "root"
+      },
+      {
+        "credential_capabilities": {},
+        "error": "invalid credentials",
+        "password": "root",
+        "source": "default",
+        "status": "auth_required",
+        "username": "root"
+      },
+      {
+        "credential_capabilities": {},
+        "error": "invalid credentials",
+        "password": "password",
+        "source": "default",
+        "status": "auth_required",
+        "username": "user"
+      },
+      {
+        "credential_capabilities": {},
+        "error": "invalid credentials",
+        "password": "user",
+        "source": "default",
+        "status": "auth_required",
+        "username": "user"
+      }
+    ],
+    "attempted_credentials_count": 11,
+    "auth_attempts": [
+      {
+        "error": "invalid credentials",
+        "ok": false,
+        "password": "12345678",
+        "source": "default",
+        "username": "admin"
+      },
+      {
+        "credential_capabilities": {
+          "datasource_count": 11,
+          "datasource_error": null,
+          "datasource_http_status": 200
+        },
+        "error": "",
+        "ok": true,
+        "password": "admin",
+        "source": "default",
+        "username": "admin"
+      },
+      {
+        "error": "invalid credentials",
+        "ok": false,
+        "password": "changeme",
+        "source": "default",
+        "username": "admin"
+      },
+      {
+        "error": "invalid credentials",
+        "ok": false,
+        "password": "grafana",
+        "source": "default",
+        "username": "admin"
+      },
+      {
+        "error": "invalid credentials",
+        "ok": false,
+        "password": "password",
+        "source": "default",
+        "username": "admin"
+      },
+      {
+        "error": "invalid credentials",
+        "ok": false,
+        "password": "grafana",
+        "source": "default",
+        "username": "grafana"
+      },
+      {
+        "error": "invalid credentials",
+        "ok": false,
+        "password": "password",
+        "source": "default",
+        "username": "grafana"
+      },
+      {
+        "error": "invalid credentials",
+        "ok": false,
+        "password": "password",
+        "source": "default",
+        "username": "root"
+      },
+      {
+        "error": "invalid credentials",
+        "ok": false,
+        "password": "root",
+        "source": "default",
+        "username": "root"
+      },
+      {
+        "error": "invalid credentials",
+        "ok": false,
+        "password": "password",
+        "source": "default",
+        "username": "user"
+      },
+      {
+        "error": "invalid credentials",
+        "ok": false,
+        "password": "user",
+        "source": "default",
+        "username": "user"
+      }
+    ],
+    "auth_error_detail": null,
+    "auth_http_status": null,
+    "auth_method": null,
+    "auth_required": true,
+    "check_results": [],
+    "check_urls": [],
+    "credential_attempts": [
+      {
+        "error": "invalid credentials",
+        "ok": false,
+        "password": "12345678",
+        "source": "default",
+        "token": null,
+        "username": "admin"
+      },
+      {
+        "credential_capabilities": {
+          "datasource_count": 11,
+          "datasource_error": null,
+          "datasource_http_status": 200
+        },
+        "error": null,
+        "ok": true,
+        "password": "admin",
+        "source": "default",
+        "token": null,
+        "username": "admin"
+      },
+      {
+        "error": "invalid credentials",
+        "ok": false,
+        "password": "changeme",
+        "source": "default",
+        "token": null,
+        "username": "admin"
+      },
+      {
+        "error": "invalid credentials",
+        "ok": false,
+        "password": "grafana",
+        "source": "default",
+        "token": null,
+        "username": "admin"
+      },
+      {
+        "error": "invalid credentials",
+        "ok": false,
+        "password": "password",
+        "source": "default",
+        "token": null,
+        "username": "admin"
+      },
+      {
+        "error": "invalid credentials",
+        "ok": false,
+        "password": "grafana",
+        "source": "default",
+        "token": null,
+        "username": "grafana"
+      },
+      {
+        "error": "invalid credentials",
+        "ok": false,
+        "password": "password",
+        "source": "default",
+        "token": null,
+        "username": "grafana"
+      },
+      {
+        "error": "invalid credentials",
+        "ok": false,
+        "password": "password",
+        "source": "default",
+        "token": null,
+        "username": "root"
+      },
+      {
+        "error": "invalid credentials",
+        "ok": false,
+        "password": "root",
+        "source": "default",
+        "token": null,
+        "username": "root"
+      },
+      {
+        "error": "invalid credentials",
+        "ok": false,
+        "password": "password",
+        "source": "default",
+        "token": null,
+        "username": "user"
+      },
+      {
+        "error": "invalid credentials",
+        "ok": false,
+        "password": "user",
+        "source": "default",
+        "token": null,
+        "username": "user"
+      }
+    ],
+    "credential_capabilities": {
+      "datasource_count": 11,
+      "datasource_error": null,
+      "datasource_http_status": 200
+    },
+    "credential_verification_status": "available",
+    "credentials_source": "default",
+    "datasource_count": 11,
+    "datasources": [
+      {
+        "access": "proxy",
+        "type": "prometheus",
+        "url": "http://blackbox-exporter:9115"
+      },
+      {
+        "access": "proxy",
+        "type": "prometheus",
+        "url": "http://exporter-lab:9116"
+      },
+      {
+        "access": "proxy",
+        "type": "elasticsearch",
+        "url": "https://elasticsearch.internal:9200"
+      },
+      {
+        "access": "proxy",
+        "type": "prometheus",
+        "url": "http://kafka-exporter:9308"
+      },
+      {
+        "access": "proxy",
+        "type": "loki",
+        "url": "http://loki.internal:3100"
+      },
+      {
+        "access": "proxy",
+        "type": "prometheus",
+        "url": "http://node-exporter:9100"
+      },
+      {
+        "access": "proxy",
+        "type": "prometheus",
+        "url": "http://postgres-exporter:9187"
+      },
+      {
+        "access": "proxy",
+        "type": "prometheus",
+        "url": "https://prometheus-prod.internal"
+      },
+      {
+        "access": "proxy",
+        "type": "prometheus",
+        "url": "http://proxmox-exporter:9221"
+      },
+      {
+        "access": "proxy",
+        "type": "prometheus",
+        "url": "http://redis-exporter:9121"
+      },
+      {
+        "access": "proxy",
+        "type": "tempo",
+        "url": "http://tempo.internal:3200"
+      }
+    ],
+    "default_credentials": true,
+    "defcreds_enabled": true,
+    "detection_signals": [
+      "grafana.probe",
+      "grafana.product_fingerprint"
+    ],
+    "detection_status": "confirmed",
+    "effective_password": "admin",
+    "effective_username": "admin",
+    "error": null,
+    "host": "127.0.0.1",
+    "is_grafana": true,
+    "module": "grafana",
+    "port": 13001,
+    "provided_credentials": false,
+    "provided_credentials_ok": null,
+    "provided_username": "admin",
+    "renderer_plugin_version": null,
+    "service": "grafana",
+    "show_datasources": false,
+    "sso_evidence": [],
+    "sso_protocol": null,
+    "sso_provider": null,
+    "stages": [
+      {
+        "attempt": 1,
+        "error": null,
+        "result": "ok",
+        "stage_name": "detect_protocol"
+      },
+      {
+        "attempt": 1,
+        "error": null,
+        "result": "ok",
+        "stage_name": "auth_inference_credentials"
+      },
+      {
+        "attempt": 1,
+        "error": null,
+        "result": "ok",
+        "stage_name": "access_capabilities"
+      },
+      {
+        "attempt": 1,
+        "error": null,
+        "result": "ok",
+        "stage_name": "data"
+      }
+    ],
+    "status": "weak_default_creds"
+  },
+  {
+    "attempted_credentials": [
+      {
+        "credential_capabilities": {},
+        "error": "invalid credentials",
+        "password": "12345678",
+        "source": "default",
+        "status": "auth_required",
+        "username": "admin"
+      },
+      {
+        "credential_capabilities": {
+          "datasource_count": 11,
+          "datasource_error": null,
+          "datasource_http_status": 200
+        },
+        "error": null,
+        "password": "admin",
+        "source": "default",
+        "status": "weak_default_creds",
+        "username": "admin"
+      },
+      {
+        "credential_capabilities": {},
+        "error": "invalid credentials",
+        "password": "changeme",
+        "source": "default",
+        "status": "auth_required",
+        "username": "admin"
+      },
+      {
+        "credential_capabilities": {},
+        "error": "invalid credentials",
+        "password": "grafana",
+        "source": "default",
+        "status": "auth_required",
+        "username": "admin"
+      },
+      {
+        "credential_capabilities": {},
+        "error": "invalid credentials",
+        "password": "password",
+        "source": "default",
+        "status": "auth_required",
+        "username": "admin"
+      },
+      {
+        "credential_capabilities": {},
+        "error": "invalid credentials",
+        "password": "grafana",
+        "source": "default",
+        "status": "auth_required",
+        "username": "grafana"
+      },
+      {
+        "credential_capabilities": {},
+        "error": "invalid credentials",
+        "password": "password",
+        "source": "default",
+        "status": "auth_required",
+        "username": "grafana"
+      },
+      {
+        "credential_capabilities": {},
+        "error": "invalid credentials",
+        "password": "password",
+        "source": "default",
+        "status": "auth_required",
+        "username": "root"
+      },
+      {
+        "credential_capabilities": {},
+        "error": "invalid credentials",
+        "password": "root",
+        "source": "default",
+        "status": "auth_required",
+        "username": "root"
+      },
+      {
+        "credential_capabilities": {},
+        "error": "invalid credentials",
+        "password": "password",
+        "source": "default",
+        "status": "auth_required",
+        "username": "user"
+      },
+      {
+        "credential_capabilities": {},
+        "error": "invalid credentials",
+        "password": "user",
+        "source": "default",
+        "status": "auth_required",
+        "username": "user"
+      }
+    ],
+    "attempted_credentials_count": 11,
+    "auth_attempts": [
+      {
+        "error": "invalid credentials",
+        "ok": false,
+        "password": "12345678",
+        "source": "default",
+        "username": "admin"
+      },
+      {
+        "credential_capabilities": {
+          "datasource_count": 11,
+          "datasource_error": null,
+          "datasource_http_status": 200
+        },
+        "error": "",
+        "ok": true,
+        "password": "admin",
+        "source": "default",
+        "username": "admin"
+      },
+      {
+        "error": "invalid credentials",
+        "ok": false,
+        "password": "changeme",
+        "source": "default",
+        "username": "admin"
+      },
+      {
+        "error": "invalid credentials",
+        "ok": false,
+        "password": "grafana",
+        "source": "default",
+        "username": "admin"
+      },
+      {
+        "error": "invalid credentials",
+        "ok": false,
+        "password": "password",
+        "source": "default",
+        "username": "admin"
+      },
+      {
+        "error": "invalid credentials",
+        "ok": false,
+        "password": "grafana",
+        "source": "default",
+        "username": "grafana"
+      },
+      {
+        "error": "invalid credentials",
+        "ok": false,
+        "password": "password",
+        "source": "default",
+        "username": "grafana"
+      },
+      {
+        "error": "invalid credentials",
+        "ok": false,
+        "password": "password",
+        "source": "default",
+        "username": "root"
+      },
+      {
+        "error": "invalid credentials",
+        "ok": false,
+        "password": "root",
+        "source": "default",
+        "username": "root"
+      },
+      {
+        "error": "invalid credentials",
+        "ok": false,
+        "password": "password",
+        "source": "default",
+        "username": "user"
+      },
+      {
+        "error": "invalid credentials",
+        "ok": false,
+        "password": "user",
+        "source": "default",
+        "username": "user"
+      }
+    ],
+    "auth_error_detail": null,
+    "auth_http_status": null,
+    "auth_method": null,
+    "auth_required": true,
+    "check_results": [],
+    "check_urls": [],
+    "credential_attempts": [
+      {
+        "error": "invalid credentials",
+        "ok": false,
+        "password": "12345678",
+        "source": "default",
+        "token": null,
+        "username": "admin"
+      },
+      {
+        "credential_capabilities": {
+          "datasource_count": 11,
+          "datasource_error": null,
+          "datasource_http_status": 200
+        },
+        "error": null,
+        "ok": true,
+        "password": "admin",
+        "source": "default",
+        "token": null,
+        "username": "admin"
+      },
+      {
+        "error": "invalid credentials",
+        "ok": false,
+        "password": "changeme",
+        "source": "default",
+        "token": null,
+        "username": "admin"
+      },
+      {
+        "error": "invalid credentials",
+        "ok": false,
+        "password": "grafana",
+        "source": "default",
+        "token": null,
+        "username": "admin"
+      },
+      {
+        "error": "invalid credentials",
+        "ok": false,
+        "password": "password",
+        "source": "default",
+        "token": null,
+        "username": "admin"
+      },
+      {
+        "error": "invalid credentials",
+        "ok": false,
+        "password": "grafana",
+        "source": "default",
+        "token": null,
+        "username": "grafana"
+      },
+      {
+        "error": "invalid credentials",
+        "ok": false,
+        "password": "password",
+        "source": "default",
+        "token": null,
+        "username": "grafana"
+      },
+      {
+        "error": "invalid credentials",
+        "ok": false,
+        "password": "password",
+        "source": "default",
+        "token": null,
+        "username": "root"
+      },
+      {
+        "error": "invalid credentials",
+        "ok": false,
+        "password": "root",
+        "source": "default",
+        "token": null,
+        "username": "root"
+      },
+      {
+        "error": "invalid credentials",
+        "ok": false,
+        "password": "password",
+        "source": "default",
+        "token": null,
+        "username": "user"
+      },
+      {
+        "error": "invalid credentials",
+        "ok": false,
+        "password": "user",
+        "source": "default",
+        "token": null,
+        "username": "user"
+      }
+    ],
+    "credential_capabilities": {
+      "datasource_count": 11,
+      "datasource_error": null,
+      "datasource_http_status": 200
+    },
+    "credential_verification_status": "available",
+    "credentials_source": "default",
+    "datasource_count": 11,
+    "datasources": [
+      {
+        "access": "proxy",
+        "type": "prometheus",
+        "url": "http://blackbox-exporter:9115"
+      },
+      {
+        "access": "proxy",
+        "type": "prometheus",
+        "url": "http://exporter-lab:9116"
+      },
+      {
+        "access": "proxy",
+        "type": "elasticsearch",
+        "url": "https://elasticsearch.internal:9200"
+      },
+      {
+        "access": "proxy",
+        "type": "prometheus",
+        "url": "http://kafka-exporter:9308"
+      },
+      {
+        "access": "proxy",
+        "type": "loki",
+        "url": "http://loki.internal:3100"
+      },
+      {
+        "access": "proxy",
+        "type": "prometheus",
+        "url": "http://node-exporter:9100"
+      },
+      {
+        "access": "proxy",
+        "type": "prometheus",
+        "url": "http://postgres-exporter:9187"
+      },
+      {
+        "access": "proxy",
+        "type": "prometheus",
+        "url": "https://prometheus-prod.internal"
+      },
+      {
+        "access": "proxy",
+        "type": "prometheus",
+        "url": "http://proxmox-exporter:9221"
+      },
+      {
+        "access": "proxy",
+        "type": "prometheus",
+        "url": "http://redis-exporter:9121"
+      },
+      {
+        "access": "proxy",
+        "type": "tempo",
+        "url": "http://tempo.internal:3200"
+      }
+    ],
+    "default_credentials": true,
+    "defcreds_enabled": true,
+    "detection_signals": [
+      "grafana.probe",
+      "grafana.product_fingerprint"
+    ],
+    "detection_status": "confirmed",
+    "effective_password": "admin",
+    "effective_username": "admin",
+    "error": null,
+    "host": "127.0.0.1",
+    "is_grafana": true,
+    "module": "grafana",
+    "port": 13002,
+    "provided_credentials": false,
+    "provided_credentials_ok": null,
+    "provided_username": "admin",
+    "renderer_plugin_version": null,
+    "service": "grafana",
+    "show_datasources": false,
+    "sso_evidence": [],
+    "sso_protocol": null,
+    "sso_provider": null,
+    "stages": [
+      {
+        "attempt": 1,
+        "error": null,
+        "result": "ok",
+        "stage_name": "detect_protocol"
+      },
+      {
+        "attempt": 1,
+        "error": null,
+        "result": "ok",
+        "stage_name": "auth_inference_credentials"
+      },
+      {
+        "attempt": 1,
+        "error": null,
+        "result": "ok",
+        "stage_name": "access_capabilities"
+      },
+      {
+        "attempt": 1,
+        "error": null,
+        "result": "ok",
+        "stage_name": "data"
+      }
+    ],
+    "status": "weak_default_creds"
+  },
+  {
+    "attempted_credentials": [
+      {
+        "credential_capabilities": {},
+        "error": "invalid credentials",
+        "password": "12345678",
+        "source": "default",
+        "status": "auth_required",
+        "username": "admin"
+      },
+      {
+        "credential_capabilities": {
+          "datasource_count": 11,
+          "datasource_error": null,
+          "datasource_http_status": 200
+        },
+        "error": null,
+        "password": "admin",
+        "source": "default",
+        "status": "weak_default_creds",
+        "username": "admin"
+      },
+      {
+        "credential_capabilities": {},
+        "error": "invalid credentials",
+        "password": "changeme",
+        "source": "default",
+        "status": "auth_required",
+        "username": "admin"
+      },
+      {
+        "credential_capabilities": {},
+        "error": "invalid credentials",
+        "password": "grafana",
+        "source": "default",
+        "status": "auth_required",
+        "username": "admin"
+      },
+      {
+        "credential_capabilities": {},
+        "error": "invalid credentials",
+        "password": "password",
+        "source": "default",
+        "status": "auth_required",
+        "username": "admin"
+      },
+      {
+        "credential_capabilities": {},
+        "error": "invalid credentials",
+        "password": "grafana",
+        "source": "default",
+        "status": "auth_required",
+        "username": "grafana"
+      },
+      {
+        "credential_capabilities": {},
+        "error": "invalid credentials",
+        "password": "password",
+        "source": "default",
+        "status": "auth_required",
+        "username": "grafana"
+      },
+      {
+        "credential_capabilities": {},
+        "error": "invalid credentials",
+        "password": "password",
+        "source": "default",
+        "status": "auth_required",
+        "username": "root"
+      },
+      {
+        "credential_capabilities": {},
+        "error": "invalid credentials",
+        "password": "root",
+        "source": "default",
+        "status": "auth_required",
+        "username": "root"
+      },
+      {
+        "credential_capabilities": {},
+        "error": "invalid credentials",
+        "password": "password",
+        "source": "default",
+        "status": "auth_required",
+        "username": "user"
+      },
+      {
+        "credential_capabilities": {},
+        "error": "invalid credentials",
+        "password": "user",
+        "source": "default",
+        "status": "auth_required",
+        "username": "user"
+      }
+    ],
+    "attempted_credentials_count": 11,
+    "auth_attempts": [
+      {
+        "error": "invalid credentials",
+        "ok": false,
+        "password": "12345678",
+        "source": "default",
+        "username": "admin"
+      },
+      {
+        "credential_capabilities": {
+          "datasource_count": 11,
+          "datasource_error": null,
+          "datasource_http_status": 200
+        },
+        "error": "",
+        "ok": true,
+        "password": "admin",
+        "source": "default",
+        "username": "admin"
+      },
+      {
+        "error": "invalid credentials",
+        "ok": false,
+        "password": "changeme",
+        "source": "default",
+        "username": "admin"
+      },
+      {
+        "error": "invalid credentials",
+        "ok": false,
+        "password": "grafana",
+        "source": "default",
+        "username": "admin"
+      },
+      {
+        "error": "invalid credentials",
+        "ok": false,
+        "password": "password",
+        "source": "default",
+        "username": "admin"
+      },
+      {
+        "error": "invalid credentials",
+        "ok": false,
+        "password": "grafana",
+        "source": "default",
+        "username": "grafana"
+      },
+      {
+        "error": "invalid credentials",
+        "ok": false,
+        "password": "password",
+        "source": "default",
+        "username": "grafana"
+      },
+      {
+        "error": "invalid credentials",
+        "ok": false,
+        "password": "password",
+        "source": "default",
+        "username": "root"
+      },
+      {
+        "error": "invalid credentials",
+        "ok": false,
+        "password": "root",
+        "source": "default",
+        "username": "root"
+      },
+      {
+        "error": "invalid credentials",
+        "ok": false,
+        "password": "password",
+        "source": "default",
+        "username": "user"
+      },
+      {
+        "error": "invalid credentials",
+        "ok": false,
+        "password": "user",
+        "source": "default",
+        "username": "user"
+      }
+    ],
+    "auth_error_detail": null,
+    "auth_http_status": null,
+    "auth_method": null,
+    "auth_required": true,
+    "check_results": [],
+    "check_urls": [],
+    "credential_attempts": [
+      {
+        "error": "invalid credentials",
+        "ok": false,
+        "password": "12345678",
+        "source": "default",
+        "token": null,
+        "username": "admin"
+      },
+      {
+        "credential_capabilities": {
+          "datasource_count": 11,
+          "datasource_error": null,
+          "datasource_http_status": 200
+        },
+        "error": null,
+        "ok": true,
+        "password": "admin",
+        "source": "default",
+        "token": null,
+        "username": "admin"
+      },
+      {
+        "error": "invalid credentials",
+        "ok": false,
+        "password": "changeme",
+        "source": "default",
+        "token": null,
+        "username": "admin"
+      },
+      {
+        "error": "invalid credentials",
+        "ok": false,
+        "password": "grafana",
+        "source": "default",
+        "token": null,
+        "username": "admin"
+      },
+      {
+        "error": "invalid credentials",
+        "ok": false,
+        "password": "password",
+        "source": "default",
+        "token": null,
+        "username": "admin"
+      },
+      {
+        "error": "invalid credentials",
+        "ok": false,
+        "password": "grafana",
+        "source": "default",
+        "token": null,
+        "username": "grafana"
+      },
+      {
+        "error": "invalid credentials",
+        "ok": false,
+        "password": "password",
+        "source": "default",
+        "token": null,
+        "username": "grafana"
+      },
+      {
+        "error": "invalid credentials",
+        "ok": false,
+        "password": "password",
+        "source": "default",
+        "token": null,
+        "username": "root"
+      },
+      {
+        "error": "invalid credentials",
+        "ok": false,
+        "password": "root",
+        "source": "default",
+        "token": null,
+        "username": "root"
+      },
+      {
+        "error": "invalid credentials",
+        "ok": false,
+        "password": "password",
+        "source": "default",
+        "token": null,
+        "username": "user"
+      },
+      {
+        "error": "invalid credentials",
+        "ok": false,
+        "password": "user",
+        "source": "default",
+        "token": null,
+        "username": "user"
+      }
+    ],
+    "credential_capabilities": {
+      "datasource_count": 11,
+      "datasource_error": null,
+      "datasource_http_status": 200
+    },
+    "credential_verification_status": "available",
+    "credentials_source": "default",
+    "datasource_count": 11,
+    "datasources": [
+      {
+        "access": "proxy",
+        "type": "prometheus",
+        "url": "http://blackbox-exporter:9115"
+      },
+      {
+        "access": "proxy",
+        "type": "prometheus",
+        "url": "http://exporter-lab:9116"
+      },
+      {
+        "access": "proxy",
+        "type": "elasticsearch",
+        "url": "https://elasticsearch.internal:9200"
+      },
+      {
+        "access": "proxy",
+        "type": "prometheus",
+        "url": "http://kafka-exporter:9308"
+      },
+      {
+        "access": "proxy",
+        "type": "loki",
+        "url": "http://loki.internal:3100"
+      },
+      {
+        "access": "proxy",
+        "type": "prometheus",
+        "url": "http://node-exporter:9100"
+      },
+      {
+        "access": "proxy",
+        "type": "prometheus",
+        "url": "http://postgres-exporter:9187"
+      },
+      {
+        "access": "proxy",
+        "type": "prometheus",
+        "url": "https://prometheus-prod.internal"
+      },
+      {
+        "access": "proxy",
+        "type": "prometheus",
+        "url": "http://proxmox-exporter:9221"
+      },
+      {
+        "access": "proxy",
+        "type": "prometheus",
+        "url": "http://redis-exporter:9121"
+      },
+      {
+        "access": "proxy",
+        "type": "tempo",
+        "url": "http://tempo.internal:3200"
+      }
+    ],
+    "default_credentials": true,
+    "defcreds_enabled": true,
+    "detection_signals": [
+      "grafana.probe",
+      "grafana.product_fingerprint"
+    ],
+    "detection_status": "confirmed",
+    "effective_password": "admin",
+    "effective_username": "admin",
+    "error": null,
+    "host": "127.0.0.1",
+    "is_grafana": true,
+    "module": "grafana",
+    "port": 13003,
+    "provided_credentials": false,
+    "provided_credentials_ok": null,
+    "provided_username": "admin",
+    "renderer_plugin_version": null,
+    "service": "grafana",
+    "show_datasources": false,
+    "sso_evidence": [],
+    "sso_protocol": null,
+    "sso_provider": null,
+    "stages": [
+      {
+        "attempt": 1,
+        "error": null,
+        "result": "ok",
+        "stage_name": "detect_protocol"
+      },
+      {
+        "attempt": 1,
+        "error": null,
+        "result": "ok",
+        "stage_name": "auth_inference_credentials"
+      },
+      {
+        "attempt": 1,
+        "error": null,
+        "result": "ok",
+        "stage_name": "access_capabilities"
+      },
+      {
+        "attempt": 1,
+        "error": null,
+        "result": "ok",
+        "stage_name": "data"
+      }
+    ],
+    "status": "weak_default_creds"
+  },
+  {
+    "attempted_credentials": [
+      {
+        "credential_capabilities": {},
+        "error": "invalid credentials",
+        "password": "12345678",
+        "source": "default",
+        "status": "auth_required",
+        "username": "admin"
+      },
+      {
+        "credential_capabilities": {
+          "datasource_count": 11,
+          "datasource_error": null,
+          "datasource_http_status": 200
+        },
+        "error": null,
+        "password": "admin",
+        "source": "default",
+        "status": "weak_default_creds",
+        "username": "admin"
+      },
+      {
+        "credential_capabilities": {},
+        "error": "invalid credentials",
+        "password": "changeme",
+        "source": "default",
+        "status": "auth_required",
+        "username": "admin"
+      },
+      {
+        "credential_capabilities": {},
+        "error": "invalid credentials",
+        "password": "grafana",
+        "source": "default",
+        "status": "auth_required",
+        "username": "admin"
+      },
+      {
+        "credential_capabilities": {},
+        "error": "invalid credentials",
+        "password": "password",
+        "source": "default",
+        "status": "auth_required",
+        "username": "admin"
+      },
+      {
+        "credential_capabilities": {},
+        "error": "invalid credentials",
+        "password": "grafana",
+        "source": "default",
+        "status": "auth_required",
+        "username": "grafana"
+      },
+      {
+        "credential_capabilities": {},
+        "error": "invalid credentials",
+        "password": "password",
+        "source": "default",
+        "status": "auth_required",
+        "username": "grafana"
+      },
+      {
+        "credential_capabilities": {},
+        "error": "invalid credentials",
+        "password": "password",
+        "source": "default",
+        "status": "auth_required",
+        "username": "root"
+      },
+      {
+        "credential_capabilities": {},
+        "error": "invalid credentials",
+        "password": "root",
+        "source": "default",
+        "status": "auth_required",
+        "username": "root"
+      },
+      {
+        "credential_capabilities": {},
+        "error": "invalid credentials",
+        "password": "password",
+        "source": "default",
+        "status": "auth_required",
+        "username": "user"
+      },
+      {
+        "credential_capabilities": {},
+        "error": "invalid credentials",
+        "password": "user",
+        "source": "default",
+        "status": "auth_required",
+        "username": "user"
+      }
+    ],
+    "attempted_credentials_count": 11,
+    "auth_attempts": [
+      {
+        "error": "invalid credentials",
+        "ok": false,
+        "password": "12345678",
+        "source": "default",
+        "username": "admin"
+      },
+      {
+        "credential_capabilities": {
+          "datasource_count": 11,
+          "datasource_error": null,
+          "datasource_http_status": 200
+        },
+        "error": "",
+        "ok": true,
+        "password": "admin",
+        "source": "default",
+        "username": "admin"
+      },
+      {
+        "error": "invalid credentials",
+        "ok": false,
+        "password": "changeme",
+        "source": "default",
+        "username": "admin"
+      },
+      {
+        "error": "invalid credentials",
+        "ok": false,
+        "password": "grafana",
+        "source": "default",
+        "username": "admin"
+      },
+      {
+        "error": "invalid credentials",
+        "ok": false,
+        "password": "password",
+        "source": "default",
+        "username": "admin"
+      },
+      {
+        "error": "invalid credentials",
+        "ok": false,
+        "password": "grafana",
+        "source": "default",
+        "username": "grafana"
+      },
+      {
+        "error": "invalid credentials",
+        "ok": false,
+        "password": "password",
+        "source": "default",
+        "username": "grafana"
+      },
+      {
+        "error": "invalid credentials",
+        "ok": false,
+        "password": "password",
+        "source": "default",
+        "username": "root"
+      },
+      {
+        "error": "invalid credentials",
+        "ok": false,
+        "password": "root",
+        "source": "default",
+        "username": "root"
+      },
+      {
+        "error": "invalid credentials",
+        "ok": false,
+        "password": "password",
+        "source": "default",
+        "username": "user"
+      },
+      {
+        "error": "invalid credentials",
+        "ok": false,
+        "password": "user",
+        "source": "default",
+        "username": "user"
+      }
+    ],
+    "auth_error_detail": null,
+    "auth_http_status": null,
+    "auth_method": null,
+    "auth_required": true,
+    "check_results": [],
+    "check_urls": [],
+    "credential_attempts": [
+      {
+        "error": "invalid credentials",
+        "ok": false,
+        "password": "12345678",
+        "source": "default",
+        "token": null,
+        "username": "admin"
+      },
+      {
+        "credential_capabilities": {
+          "datasource_count": 11,
+          "datasource_error": null,
+          "datasource_http_status": 200
+        },
+        "error": null,
+        "ok": true,
+        "password": "admin",
+        "source": "default",
+        "token": null,
+        "username": "admin"
+      },
+      {
+        "error": "invalid credentials",
+        "ok": false,
+        "password": "changeme",
+        "source": "default",
+        "token": null,
+        "username": "admin"
+      },
+      {
+        "error": "invalid credentials",
+        "ok": false,
+        "password": "grafana",
+        "source": "default",
+        "token": null,
+        "username": "admin"
+      },
+      {
+        "error": "invalid credentials",
+        "ok": false,
+        "password": "password",
+        "source": "default",
+        "token": null,
+        "username": "admin"
+      },
+      {
+        "error": "invalid credentials",
+        "ok": false,
+        "password": "grafana",
+        "source": "default",
+        "token": null,
+        "username": "grafana"
+      },
+      {
+        "error": "invalid credentials",
+        "ok": false,
+        "password": "password",
+        "source": "default",
+        "token": null,
+        "username": "grafana"
+      },
+      {
+        "error": "invalid credentials",
+        "ok": false,
+        "password": "password",
+        "source": "default",
+        "token": null,
+        "username": "root"
+      },
+      {
+        "error": "invalid credentials",
+        "ok": false,
+        "password": "root",
+        "source": "default",
+        "token": null,
+        "username": "root"
+      },
+      {
+        "error": "invalid credentials",
+        "ok": false,
+        "password": "password",
+        "source": "default",
+        "token": null,
+        "username": "user"
+      },
+      {
+        "error": "invalid credentials",
+        "ok": false,
+        "password": "user",
+        "source": "default",
+        "token": null,
+        "username": "user"
+      }
+    ],
+    "credential_capabilities": {
+      "datasource_count": 11,
+      "datasource_error": null,
+      "datasource_http_status": 200
+    },
+    "credential_verification_status": "available",
+    "credentials_source": "default",
+    "datasource_count": 11,
+    "datasources": [
+      {
+        "access": "proxy",
+        "type": "prometheus",
+        "url": "http://blackbox-exporter:9115"
+      },
+      {
+        "access": "proxy",
+        "type": "prometheus",
+        "url": "http://exporter-lab:9116"
+      },
+      {
+        "access": "proxy",
+        "type": "elasticsearch",
+        "url": "https://elasticsearch.internal:9200"
+      },
+      {
+        "access": "proxy",
+        "type": "prometheus",
+        "url": "http://kafka-exporter:9308"
+      },
+      {
+        "access": "proxy",
+        "type": "loki",
+        "url": "http://loki.internal:3100"
+      },
+      {
+        "access": "proxy",
+        "type": "prometheus",
+        "url": "http://node-exporter:9100"
+      },
+      {
+        "access": "proxy",
+        "type": "prometheus",
+        "url": "http://postgres-exporter:9187"
+      },
+      {
+        "access": "proxy",
+        "type": "prometheus",
+        "url": "https://prometheus-prod.internal"
+      },
+      {
+        "access": "proxy",
+        "type": "prometheus",
+        "url": "http://proxmox-exporter:9221"
+      },
+      {
+        "access": "proxy",
+        "type": "prometheus",
+        "url": "http://redis-exporter:9121"
+      },
+      {
+        "access": "proxy",
+        "type": "tempo",
+        "url": "http://tempo.internal:3200"
+      }
+    ],
+    "default_credentials": true,
+    "defcreds_enabled": true,
+    "detection_signals": [
+      "grafana.probe",
+      "grafana.product_fingerprint"
+    ],
+    "detection_status": "confirmed",
+    "effective_password": "admin",
+    "effective_username": "admin",
+    "error": null,
+    "host": "127.0.0.1",
+    "is_grafana": true,
+    "module": "grafana",
+    "port": 13004,
+    "provided_credentials": false,
+    "provided_credentials_ok": null,
+    "provided_username": "admin",
+    "renderer_plugin_version": null,
+    "service": "grafana",
+    "show_datasources": false,
+    "sso_evidence": [],
+    "sso_protocol": null,
+    "sso_provider": null,
+    "stages": [
+      {
+        "attempt": 1,
+        "error": null,
+        "result": "ok",
+        "stage_name": "detect_protocol"
+      },
+      {
+        "attempt": 1,
+        "error": null,
+        "result": "ok",
+        "stage_name": "auth_inference_credentials"
+      },
+      {
+        "attempt": 1,
+        "error": null,
+        "result": "ok",
+        "stage_name": "access_capabilities"
+      },
+      {
+        "attempt": 1,
+        "error": null,
+        "result": "ok",
+        "stage_name": "data"
+      }
+    ],
+    "status": "weak_default_creds"
+  },
+  {
+    "attempted_credentials": [
+      {
+        "credential_capabilities": {},
+        "error": "invalid credentials",
+        "password": "12345678",
+        "source": "default",
+        "status": "auth_required",
+        "username": "admin"
+      },
+      {
+        "credential_capabilities": {
+          "datasource_count": 11,
+          "datasource_error": null,
+          "datasource_http_status": 200
+        },
+        "error": null,
+        "password": "admin",
+        "source": "default",
+        "status": "weak_default_creds",
+        "username": "admin"
+      },
+      {
+        "credential_capabilities": {},
+        "error": "invalid credentials",
+        "password": "changeme",
+        "source": "default",
+        "status": "auth_required",
+        "username": "admin"
+      },
+      {
+        "credential_capabilities": {},
+        "error": "invalid credentials",
+        "password": "grafana",
+        "source": "default",
+        "status": "auth_required",
+        "username": "admin"
+      },
+      {
+        "credential_capabilities": {},
+        "error": "invalid credentials",
+        "password": "password",
+        "source": "default",
+        "status": "auth_required",
+        "username": "admin"
+      },
+      {
+        "credential_capabilities": {},
+        "error": "invalid credentials",
+        "password": "grafana",
+        "source": "default",
+        "status": "auth_required",
+        "username": "grafana"
+      },
+      {
+        "credential_capabilities": {},
+        "error": "invalid credentials",
+        "password": "password",
+        "source": "default",
+        "status": "auth_required",
+        "username": "grafana"
+      },
+      {
+        "credential_capabilities": {},
+        "error": "invalid credentials",
+        "password": "password",
+        "source": "default",
+        "status": "auth_required",
+        "username": "root"
+      },
+      {
+        "credential_capabilities": {},
+        "error": "invalid credentials",
+        "password": "root",
+        "source": "default",
+        "status": "auth_required",
+        "username": "root"
+      },
+      {
+        "credential_capabilities": {},
+        "error": "invalid credentials",
+        "password": "password",
+        "source": "default",
+        "status": "auth_required",
+        "username": "user"
+      },
+      {
+        "credential_capabilities": {},
+        "error": "invalid credentials",
+        "password": "user",
+        "source": "default",
+        "status": "auth_required",
+        "username": "user"
+      }
+    ],
+    "attempted_credentials_count": 11,
+    "auth_attempts": [
+      {
+        "error": "invalid credentials",
+        "ok": false,
+        "password": "12345678",
+        "source": "default",
+        "username": "admin"
+      },
+      {
+        "credential_capabilities": {
+          "datasource_count": 11,
+          "datasource_error": null,
+          "datasource_http_status": 200
+        },
+        "error": "",
+        "ok": true,
+        "password": "admin",
+        "source": "default",
+        "username": "admin"
+      },
+      {
+        "error": "invalid credentials",
+        "ok": false,
+        "password": "changeme",
+        "source": "default",
+        "username": "admin"
+      },
+      {
+        "error": "invalid credentials",
+        "ok": false,
+        "password": "grafana",
+        "source": "default",
+        "username": "admin"
+      },
+      {
+        "error": "invalid credentials",
+        "ok": false,
+        "password": "password",
+        "source": "default",
+        "username": "admin"
+      },
+      {
+        "error": "invalid credentials",
+        "ok": false,
+        "password": "grafana",
+        "source": "default",
+        "username": "grafana"
+      },
+      {
+        "error": "invalid credentials",
+        "ok": false,
+        "password": "password",
+        "source": "default",
+        "username": "grafana"
+      },
+      {
+        "error": "invalid credentials",
+        "ok": false,
+        "password": "password",
+        "source": "default",
+        "username": "root"
+      },
+      {
+        "error": "invalid credentials",
+        "ok": false,
+        "password": "root",
+        "source": "default",
+        "username": "root"
+      },
+      {
+        "error": "invalid credentials",
+        "ok": false,
+        "password": "password",
+        "source": "default",
+        "username": "user"
+      },
+      {
+        "error": "invalid credentials",
+        "ok": false,
+        "password": "user",
+        "source": "default",
+        "username": "user"
+      }
+    ],
+    "auth_error_detail": null,
+    "auth_http_status": null,
+    "auth_method": null,
+    "auth_required": true,
+    "check_results": [],
+    "check_urls": [],
+    "credential_attempts": [
+      {
+        "error": "invalid credentials",
+        "ok": false,
+        "password": "12345678",
+        "source": "default",
+        "token": null,
+        "username": "admin"
+      },
+      {
+        "credential_capabilities": {
+          "datasource_count": 11,
+          "datasource_error": null,
+          "datasource_http_status": 200
+        },
+        "error": null,
+        "ok": true,
+        "password": "admin",
+        "source": "default",
+        "token": null,
+        "username": "admin"
+      },
+      {
+        "error": "invalid credentials",
+        "ok": false,
+        "password": "changeme",
+        "source": "default",
+        "token": null,
+        "username": "admin"
+      },
+      {
+        "error": "invalid credentials",
+        "ok": false,
+        "password": "grafana",
+        "source": "default",
+        "token": null,
+        "username": "admin"
+      },
+      {
+        "error": "invalid credentials",
+        "ok": false,
+        "password": "password",
+        "source": "default",
+        "token": null,
+        "username": "admin"
+      },
+      {
+        "error": "invalid credentials",
+        "ok": false,
+        "password": "grafana",
+        "source": "default",
+        "token": null,
+        "username": "grafana"
+      },
+      {
+        "error": "invalid credentials",
+        "ok": false,
+        "password": "password",
+        "source": "default",
+        "token": null,
+        "username": "grafana"
+      },
+      {
+        "error": "invalid credentials",
+        "ok": false,
+        "password": "password",
+        "source": "default",
+        "token": null,
+        "username": "root"
+      },
+      {
+        "error": "invalid credentials",
+        "ok": false,
+        "password": "root",
+        "source": "default",
+        "token": null,
+        "username": "root"
+      },
+      {
+        "error": "invalid credentials",
+        "ok": false,
+        "password": "password",
+        "source": "default",
+        "token": null,
+        "username": "user"
+      },
+      {
+        "error": "invalid credentials",
+        "ok": false,
+        "password": "user",
+        "source": "default",
+        "token": null,
+        "username": "user"
+      }
+    ],
+    "credential_capabilities": {
+      "datasource_count": 11,
+      "datasource_error": null,
+      "datasource_http_status": 200
+    },
+    "credential_verification_status": "available",
+    "credentials_source": "default",
+    "datasource_count": 11,
+    "datasources": [
+      {
+        "access": "proxy",
+        "type": "prometheus",
+        "url": "http://blackbox-exporter:9115"
+      },
+      {
+        "access": "proxy",
+        "type": "prometheus",
+        "url": "http://exporter-lab:9116"
+      },
+      {
+        "access": "proxy",
+        "type": "elasticsearch",
+        "url": "https://elasticsearch.internal:9200"
+      },
+      {
+        "access": "proxy",
+        "type": "prometheus",
+        "url": "http://kafka-exporter:9308"
+      },
+      {
+        "access": "proxy",
+        "type": "loki",
+        "url": "http://loki.internal:3100"
+      },
+      {
+        "access": "proxy",
+        "type": "prometheus",
+        "url": "http://node-exporter:9100"
+      },
+      {
+        "access": "proxy",
+        "type": "prometheus",
+        "url": "http://postgres-exporter:9187"
+      },
+      {
+        "access": "proxy",
+        "type": "prometheus",
+        "url": "https://prometheus-prod.internal"
+      },
+      {
+        "access": "proxy",
+        "type": "prometheus",
+        "url": "http://proxmox-exporter:9221"
+      },
+      {
+        "access": "proxy",
+        "type": "prometheus",
+        "url": "http://redis-exporter:9121"
+      },
+      {
+        "access": "proxy",
+        "type": "tempo",
+        "url": "http://tempo.internal:3200"
+      }
+    ],
+    "default_credentials": true,
+    "defcreds_enabled": true,
+    "detection_signals": [
+      "grafana.probe",
+      "grafana.product_fingerprint"
+    ],
+    "detection_status": "confirmed",
+    "effective_password": "admin",
+    "effective_username": "admin",
+    "error": null,
+    "host": "127.0.0.1",
+    "is_grafana": true,
+    "module": "grafana",
+    "port": 3000,
+    "provided_credentials": false,
+    "provided_credentials_ok": null,
+    "provided_username": "admin",
+    "renderer_plugin_version": null,
+    "service": "grafana",
+    "show_datasources": false,
+    "sso_evidence": [],
+    "sso_protocol": null,
+    "sso_provider": null,
+    "stages": [
+      {
+        "attempt": 1,
+        "error": null,
+        "result": "ok",
+        "stage_name": "detect_protocol"
+      },
+      {
+        "attempt": 1,
+        "error": null,
+        "result": "ok",
+        "stage_name": "auth_inference_credentials"
+      },
+      {
+        "attempt": 1,
+        "error": null,
+        "result": "ok",
+        "stage_name": "access_capabilities"
+      },
+      {
+        "attempt": 1,
+        "error": null,
+        "result": "ok",
+        "stage_name": "data"
+      }
+    ],
+    "status": "weak_default_creds"
+  }
+]

@@ -1,0 +1,467 @@
+[
+  {
+    "_discover_auth_before_data": true,
+    "admin_capability": "partial",
+    "admin_evidence": {
+      "accountinfo": "ok",
+      "diagnostics": {
+        "list_users": {
+          "final_url": "http://127.0.0.1:19000/minio/admin/v3/list-users",
+          "http_status": 200,
+          "reason": "Unsupported or unrecognized Admin API response: expected list_users JSON object; encrypted native MinIO list-users responses are unsupported by this reader",
+          "truncated": false
+        }
+      },
+      "list_canned_policies": "ok",
+      "list_users": "unknown"
+    },
+    "anonymous": "authentication_required",
+    "anonymous_buckets": [],
+    "api_endpoint": "http://127.0.0.1:19000",
+    "auth_required": true,
+    "buckets": [
+      {
+        "creation_date": "<ISO>"
+      },
+      {
+        "creation_date": "<ISO>"
+      },
+      {
+        "creation_date": "<ISO>"
+      },
+      {
+        "creation_date": "<ISO>"
+      },
+      {
+        "creation_date": "<ISO>"
+      },
+      {
+        "creation_date": "<ISO>"
+      },
+      {
+        "creation_date": "<ISO>"
+      }
+    ],
+    "console_endpoint": null,
+    "credential_capabilities": {
+      "admin_capability": "partial",
+      "admin_evidence": {
+        "accountinfo": "ok",
+        "diagnostics": {
+          "list_users": {
+            "final_url": "http://127.0.0.1:19000/minio/admin/v3/list-users",
+            "http_status": 200,
+            "reason": "Unsupported or unrecognized Admin API response: expected list_users JSON object; encrypted native MinIO list-users responses are unsupported by this reader",
+            "truncated": false
+          }
+        },
+        "list_canned_policies": "ok",
+        "list_users": "unknown"
+      },
+      "bucket_count": 7,
+      "identity_kind": "delegated_admin",
+      "objects_count": 10
+    },
+    "credential_results": [
+      {
+        "access_key": "minioadmin",
+        "error_code": null,
+        "state": "valid"
+      }
+    ],
+    "credential_state": "valid",
+    "credential_type": "access-key",
+    "credential_verification_status": "available",
+    "default_credentials": false,
+    "detection": {
+      "admin_plane": true,
+      "admin_s3_shape": true,
+      "health_live": true,
+      "root_status": 403,
+      "s3_shape": true,
+      "server_minio": true
+    },
+    "detection_signals": [
+      "minio.probe",
+      "minio.product_fingerprint"
+    ],
+    "detection_status": "confirmed",
+    "discover_bytes_read": 20976170,
+    "discover_candidates_count": 10,
+    "discover_coverage": "partial",
+    "discover_coverage_percent": 100.0,
+    "discover_findings_count": 6,
+    "discover_objects_scanned": 10,
+    "discover_partial_reasons": [
+      "binary_or_unsupported_encoding"
+    ],
+    "discover_requested": true,
+    "discover_sources": [
+      {
+        "complete": false,
+        "denied": 0,
+        "id": "minio.object_contents",
+        "implemented": true,
+        "read": 10,
+        "requested": 10,
+        "scope": "selected_objects_complete_body_reads",
+        "unsupported": false
+      },
+      {
+        "complete": true,
+        "denied": 0,
+        "id": "minio.object_catalog",
+        "implemented": true,
+        "read": 10,
+        "requested": 1,
+        "scope": "selected_object_metadata_iterator",
+        "unsupported": false
+      },
+      {
+        "complete": false,
+        "denied": 0,
+        "id": "minio.admin_configuration",
+        "implemented": true,
+        "read": 0,
+        "requested": 0,
+        "unsupported": false
+      },
+      {
+        "complete": true,
+        "denied": 0,
+        "id": "minio.bucket_catalog",
+        "implemented": true,
+        "read": 1,
+        "requested": 1,
+        "scope": "existing_bucket_listing",
+        "unsupported": false
+      }
+    ],
+    "host": "127.0.0.1",
+    "identity_kind": "delegated_admin",
+    "is_minio": true,
+    "module": "minio",
+    "objects_count": 10,
+    "objects_streamed": true,
+    "permissions": {
+      "admin_plane": "ok",
+      "delete_objects": "unknown",
+      "list_buckets": "ok",
+      "list_objects": "unknown",
+      "read_objects": "unknown",
+      "write_objects": "unknown"
+    },
+    "port": 19000,
+    "provided_credentials_ok": true,
+    "secret_candidates": [
+      {
+        "bucket": "secrets-corpus",
+        "key": "app/.env",
+        "reason": "suffix:.env"
+      },
+      {
+        "bucket": "secrets-corpus",
+        "key": "app/config.json",
+        "reason": "suffix:.json"
+      },
+      {
+        "bucket": "secrets-corpus",
+        "key": "app/config.yaml",
+        "reason": "suffix:.yaml"
+      },
+      {
+        "bucket": "secrets-corpus",
+        "key": "dup/copy.env",
+        "reason": "suffix:.env"
+      },
+      {
+        "bucket": "secrets-corpus",
+        "key": "infra/terraform.tfstate",
+        "reason": "suffix:.tfstate"
+      },
+      {
+        "bucket": "secrets-corpus",
+        "key": "keys/id_rsa",
+        "reason": "name:id_rsa"
+      },
+      {
+        "bucket": "secrets-corpus",
+        "key": "misc/blob.bin",
+        "reason": "content:unclassified"
+      },
+      {
+        "bucket": "secrets-corpus",
+        "key": "misc/harmless-name-with-secret.log",
+        "reason": "suffix:.log"
+      },
+      {
+        "bucket": "secrets-corpus",
+        "key": "misc/huge.env",
+        "reason": "suffix:.env"
+      },
+      {
+        "bucket": "secrets-corpus",
+        "key": "misc/notes.txt",
+        "reason": "suffix:.txt"
+      }
+    ],
+    "secret_findings": [
+      {
+        "bucket": "secrets-corpus",
+        "confidence": "high",
+        "detectors": [
+          "credential_pair",
+          "sensitive_field"
+        ],
+        "fingerprint": "<DOCKER_ID>",
+        "key": "app/.env",
+        "locations": [
+          {
+            "bucket": "secrets-corpus",
+            "key": "app/.env",
+            "object_path": "$",
+            "source_kind": "object"
+          },
+          {
+            "bucket": "secrets-corpus",
+            "key": "dup/copy.env",
+            "object_path": "$",
+            "source_kind": "object"
+          }
+        ],
+        "object_path": "$",
+        "occurrence_count": 2,
+        "type": "generic_secret",
+        "value": "wJalrXUtnFEMI/K7MDENG/bPxRfiCYEXAMPLEKEY"
+      },
+      {
+        "bucket": "secrets-corpus",
+        "confidence": "high",
+        "detectors": [
+          "credential_uri"
+        ],
+        "document_ordinal": 0,
+        "fingerprint": "<DOCKER_ID>",
+        "key": "app/config.json",
+        "locations": [
+          {
+            "bucket": "secrets-corpus",
+            "document_ordinal": 0,
+            "key": "app/config.json",
+            "object_path": "$.db",
+            "source_kind": "object"
+          }
+        ],
+        "object_path": "$.db",
+        "occurrence_count": 1,
+        "type": "connection_string",
+        "value": "postgresql://reporter:lab-password@db.internal:5432/warehouse"
+      },
+      {
+        "bucket": "secrets-corpus",
+        "confidence": "high",
+        "detectors": [
+          "gitlab_token_format",
+          "credential_pair",
+          "sensitive_field"
+        ],
+        "fingerprint": "<DOCKER_ID>",
+        "key": "app/config.yaml",
+        "locations": [
+          {
+            "bucket": "secrets-corpus",
+            "key": "app/config.yaml",
+            "object_path": "$",
+            "source_kind": "object"
+          }
+        ],
+        "object_path": "$",
+        "occurrence_count": 1,
+        "type": "gitlab_token",
+        "value": "glpat-abcdefghijklmnopqrstuv"
+      },
+      {
+        "bucket": "secrets-corpus",
+        "confidence": "high",
+        "detectors": [
+          "credential_pair",
+          "sensitive_field"
+        ],
+        "fingerprint": "<DOCKER_ID>",
+        "key": "app/config.yaml",
+        "locations": [
+          {
+            "bucket": "secrets-corpus",
+            "key": "app/config.yaml",
+            "object_path": "$",
+            "source_kind": "object"
+          }
+        ],
+        "object_path": "$",
+        "occurrence_count": 1,
+        "type": "password",
+        "value": "backup-lab-password"
+      },
+      {
+        "bucket": "secrets-corpus",
+        "confidence": "high",
+        "detectors": [
+          "sensitive_field"
+        ],
+        "document_ordinal": 0,
+        "fingerprint": "<DOCKER_ID>",
+        "key": "infra/terraform.tfstate",
+        "locations": [
+          {
+            "bucket": "secrets-corpus",
+            "document_ordinal": 0,
+            "key": "infra/terraform.tfstate",
+            "object_path": "$.resources[0].instances[0].attributes.secret",
+            "source_kind": "object"
+          }
+        ],
+        "object_path": "$.resources[0].instances[0].attributes.secret",
+        "occurrence_count": 1,
+        "type": "generic_secret",
+        "value": "tf-lab-secret-8f99"
+      },
+      {
+        "bucket": "secrets-corpus",
+        "confidence": "high",
+        "detectors": [
+          "private_key_pem"
+        ],
+        "fingerprint": "<DOCKER_ID>",
+        "key": "keys/id_rsa",
+        "locations": [
+          {
+            "bucket": "secrets-corpus",
+            "key": "keys/id_rsa",
+            "object_path": "$",
+            "source_kind": "object"
+          }
+        ],
+        "object_path": "$",
+        "occurrence_count": 1,
+        "type": "private_key",
+        "value": "-----BEGIN PRIVATE KEY-----\nTEFCUFJJVkFURUtFWURBVEE=\n-----END PRIVATE KEY-----"
+      }
+    ],
+    "service": "minio",
+    "stages": [
+      {
+        "attempt": 1,
+        "error": null,
+        "result": "ok",
+        "stage_name": "detect_protocol"
+      },
+      {
+        "attempt": 1,
+        "error": null,
+        "result": "ok",
+        "stage_name": "auth_inference_credentials"
+      },
+      {
+        "attempt": 1,
+        "error": null,
+        "result": "ok",
+        "stage_name": "access_capabilities"
+      },
+      {
+        "attempt": 1,
+        "error": null,
+        "result": "ok",
+        "stage_name": "data"
+      }
+    ],
+    "status": "detected",
+    "version": "<ISO>",
+    "write_probe": {
+      "secrets-corpus": {
+        "cleanup": "ok",
+        "write": true
+      }
+    },
+    "write_probe_leftovers": []
+  },
+  {
+    "bucket": "secrets-corpus",
+    "host": "127.0.0.1",
+    "key": "app/.env",
+    "port": 19000,
+    "size": 102,
+    "type": "object"
+  },
+  {
+    "bucket": "secrets-corpus",
+    "host": "127.0.0.1",
+    "key": "app/config.json",
+    "port": 19000,
+    "size": 70,
+    "type": "object"
+  },
+  {
+    "bucket": "secrets-corpus",
+    "host": "127.0.0.1",
+    "key": "app/config.yaml",
+    "port": 19000,
+    "size": 66,
+    "type": "object"
+  },
+  {
+    "bucket": "secrets-corpus",
+    "host": "127.0.0.1",
+    "key": "dup/copy.env",
+    "port": 19000,
+    "size": 102,
+    "type": "object"
+  },
+  {
+    "bucket": "secrets-corpus",
+    "host": "127.0.0.1",
+    "key": "infra/terraform.tfstate",
+    "port": 19000,
+    "size": 90,
+    "type": "object"
+  },
+  {
+    "bucket": "secrets-corpus",
+    "host": "127.0.0.1",
+    "key": "keys/id_rsa",
+    "port": 19000,
+    "size": 79,
+    "type": "object"
+  },
+  {
+    "bucket": "secrets-corpus",
+    "host": "127.0.0.1",
+    "key": "misc/blob.bin",
+    "port": 19000,
+    "size": 4096,
+    "type": "object"
+  },
+  {
+    "bucket": "secrets-corpus",
+    "host": "127.0.0.1",
+    "key": "misc/harmless-name-with-secret.log",
+    "port": 19000,
+    "size": 21,
+    "type": "object"
+  },
+  {
+    "bucket": "secrets-corpus",
+    "host": "127.0.0.1",
+    "key": "misc/huge.env",
+    "port": 19000,
+    "size": 20971520,
+    "type": "object"
+  },
+  {
+    "bucket": "secrets-corpus",
+    "host": "127.0.0.1",
+    "key": "misc/notes.txt",
+    "port": 19000,
+    "size": 24,
+    "type": "object"
+  }
+]

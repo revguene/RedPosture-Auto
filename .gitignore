@@ -1,0 +1,67 @@
+# Python
+__pycache__/
+*.py[cod]
+*.so
+
+# Virtualenvs
+.venv/
+venv/
+env/
+
+# Tooling caches
+.playwright-mcp/
+.pytest_cache/
+.hypothesis/
+.mypy_cache/
+.ruff_cache/
+.tox/
+.nox/
+.ci-venvs/
+.coverage
+.coverage.*
+coverage.json
+htmlcov/
+
+# Editors/OS
+.vscode/
+.idea/
+.DS_Store
+
+# Build artifacts
+build/
+dist/
+*.egg-info/
+
+# Local outputs
+.redposture/
+checklist.md
+checks.md
+# Local integration labs and opt-in suites are never versioned.
+lab/
+qa_tests/
+lab_tests/
+/docker/
+# Runtime modules must remain addable even with a local "docker/" exclude.
+!redposture_core/modules/docker/
+!redposture_core/modules/docker/*.py
+# Local design notes / bug catalog — not versioned.
+docs/
+*.jsonl
+*.log
+result
+collect_results*.txt
+scan_results*.txt
+scan.txt
+trigger_events*.txt
+*_audit.txt
+*_discover.txt
+*_lab.txt
+collect_raw/
+registry_downloads/
+gitlab_clones/
+cert.pem
+key.pem
+server.crt
+server.key
+tls.crt
+tls.key

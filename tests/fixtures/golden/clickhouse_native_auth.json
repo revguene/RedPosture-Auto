@@ -1,0 +1,284 @@
+[
+  {
+    "_clickhouse_disk_live_emitted": false,
+    "_discover_findings_streamed": false,
+    "action_statuses": {
+      "columns": "not_requested",
+      "databases": "ok",
+      "discover": "not_requested",
+      "dump": "ok",
+      "execute": "not_requested",
+      "sql": "not_requested",
+      "tables": "ok"
+    },
+    "admin_capability": false,
+    "auth_required": true,
+    "auth_status": "valid",
+    "auth_transport_attempts": 1,
+    "credential_attempt_count": 1,
+    "credential_attempts": [
+      {
+        "credential_capabilities": {
+          "admin_capability": false,
+          "capability_error": null,
+          "database_count": 7,
+          "execute_capability": true,
+          "execute_capability_reason": "active capability probe complete",
+          "read_capability": true,
+          "server_implementation": {
+            "evidence": "authenticated_version_and_build_name",
+            "product": "ClickHouse",
+            "scope": "sql_backend"
+          }
+        },
+        "error": null,
+        "ok": true,
+        "password": "default",
+        "source": "provided",
+        "token": null,
+        "username": "default"
+      }
+    ],
+    "credential_capabilities": {
+      "admin_capability": false,
+      "capability_error": null,
+      "database_count": 7,
+      "execute_capability": true,
+      "execute_capability_reason": "active capability probe complete",
+      "read_capability": true,
+      "server_implementation": {
+        "evidence": "authenticated_version_and_build_name",
+        "product": "ClickHouse",
+        "scope": "sql_backend"
+      }
+    },
+    "credentials_source": "provided",
+    "database": "default",
+    "database_count": 7,
+    "database_fallback": false,
+    "database_names": [
+      "INFORMATION_SCHEMA",
+      "billing",
+      "default",
+      "information_schema",
+      "secure",
+      "system",
+      "warehouse"
+    ],
+    "default_credentials": false,
+    "defcreds_enabled": false,
+    "detection_error_kind": "auth",
+    "detection_signals": [
+      "clickhouse.probe",
+      "clickhouse.product_fingerprint"
+    ],
+    "detection_status": "confirmed",
+    "discover_report": null,
+    "discover_requested": false,
+    "effective_database": "default",
+    "effective_password": "default",
+    "effective_username": "default",
+    "error": null,
+    "execute_attempted": false,
+    "execute_capability": true,
+    "execute_command": null,
+    "execute_error": null,
+    "execute_ok": null,
+    "execute_output": null,
+    "host": "127.0.0.1",
+    "is_clickhouse": true,
+    "module": "clickhouse",
+    "operational_failure": false,
+    "partial": false,
+    "partial_reasons": [],
+    "port": 19000,
+    "protocol": "native",
+    "provided_credentials": true,
+    "provided_credentials_ok": true,
+    "provided_password": "default",
+    "provided_username": "default",
+    "read_capability": true,
+    "requested_database": "default",
+    "requested_operation_failure": false,
+    "service": "clickhouse",
+    "show_columns": false,
+    "show_columns_limit": null,
+    "show_databases": true,
+    "show_databases_limit": null,
+    "show_tables": true,
+    "show_tables_limit": null,
+    "sql_attempted": false,
+    "sql_command": null,
+    "sql_error": null,
+    "sql_ok": null,
+    "sql_output": null,
+    "stages": [
+      {
+        "attempt": 1,
+        "error": null,
+        "result": "ok",
+        "stage_name": "detect_protocol"
+      },
+      {
+        "attempt": 1,
+        "error": null,
+        "result": "ok",
+        "stage_name": "auth_inference_credentials"
+      },
+      {
+        "attempt": 1,
+        "error": null,
+        "result": "ok",
+        "stage_name": "access_capabilities"
+      },
+      {
+        "attempt": 1,
+        "error": null,
+        "result": "ok",
+        "stage_name": "data"
+      }
+    ],
+    "status": "valid_credentials",
+    "table_access": [
+      {
+        "readable": true,
+        "table": "billing.invoices"
+      },
+      {
+        "readable": true,
+        "table": "billing.payment_attempts"
+      },
+      {
+        "readable": true,
+        "table": "secure.audit_log"
+      },
+      {
+        "readable": true,
+        "table": "secure.secrets_inventory"
+      },
+      {
+        "readable": true,
+        "table": "warehouse.replication_jobs"
+      }
+    ],
+    "table_columns": [],
+    "table_columns_info": [],
+    "table_dump_enabled": true,
+    "table_dump_limit": null,
+    "table_dumps": [
+      {
+        "columns": [
+          "invoice_id",
+          "customer",
+          "amount",
+          "currency",
+          "issued_at",
+          "due_at",
+          "paid_at",
+          "status",
+          "payment_method",
+          "external_ref"
+        ],
+        "error": null,
+        "rows": [
+          "[1001, \"Acme Corp\", \"912.35\", \"EUR\", \"<ISO>\", \"<ISO>\", \"<ISO>\", \"paid\", \"wire\", \"inv_acme_2026_001\"]",
+          "[1002, \"Globex\", \"122.1\", \"EUR\", \"<ISO>\", \"<ISO>\", null, \"pending\", \"card\", \"inv_globex_2026_002\"]",
+          "[1003, \"Initech\", \"4400\", \"USD\", \"<ISO>\", \"<ISO>\", \"<ISO>\", \"paid\", \"ach\", \"inv_initech_2026_003\"]",
+          "[1004, \"Umbrella\", \"89.99\", \"USD\", \"<ISO>\", \"<ISO>\", null, \"overdue\", null, \"inv_umbrella_2026_004\"]"
+        ],
+        "table": "billing.invoices"
+      },
+      {
+        "columns": [
+          "attempt_id",
+          "invoice_id",
+          "provider",
+          "status",
+          "attempted_at",
+          "gateway_response",
+          "card_fingerprint"
+        ],
+        "error": null,
+        "rows": [
+          "[\"pay_1002_01\", 1002, \"stripe\", \"declined\", \"<ISO>\", \"insufficient_funds\", \"fp_7d2ae11\"]",
+          "[\"pay_1002_02\", 1002, \"stripe\", \"pending\", \"<ISO>\", \"processing\", \"fp_7d2ae11\"]",
+          "[\"pay_1004_01\", 1004, \"adyen\", \"error\", \"<ISO>\", \"3ds_required\", null]"
+        ],
+        "table": "billing.payment_attempts"
+      },
+      {
+        "columns": [
+          "ts",
+          "actor",
+          "source_ip",
+          "action",
+          "target_object",
+          "result",
+          "reason",
+          "secret_hint"
+        ],
+        "error": null,
+        "rows": [
+          "[\"<ISO>\", \"dba-oncall\", \"10.2.3.8\", \"grant_access\", \"user:etl_readonly\", \"ok\", null, \"role=readonly\"]",
+          "[\"<ISO>\", \"secops-bot\", \"10.2.8.77\", \"scan_config\", \"/etc/clickhouse-server/users.xml\", \"ok\", null, \"default_user=default\"]",
+          "[\"<ISO>\", \"svc-billing\", \"10.2.5.22\", \"sync_payments\", \"billing.gateway\", \"warn\", \"retry scheduled\", \"billing-api-key-2026\"]",
+          "[\"<ISO>\", \"svc-reporting\", \"10.2.1.15\", \"rotate_credentials\", \"kv/prod/reporting/clickhouse\", \"ok\", null, \"vault://prod/clickhouse/reporting\"]"
+        ],
+        "table": "secure.audit_log"
+      },
+      {
+        "columns": [
+          "secret_name",
+          "owner",
+          "env",
+          "backend",
+          "value_hint",
+          "last_rotated",
+          "expires_at"
+        ],
+        "error": null,
+        "rows": [
+          "[\"billing/gateway/api_key\", \"svc-billing\", \"prod\", \"vault\", \"billing-api-key-2026\", \"<ISO>\", \"<ISO>\"]",
+          "[\"clickhouse/reporting/password\", \"svc-reporting\", \"prod\", \"vault\", \"vault://prod/clickhouse/reporting#password\", \"<ISO>\", \"<ISO>\"]",
+          "[\"etl/s3/access_key\", \"svc-etl\", \"stage\", \"aws-secrets-manager\", \"AKIA...REDACTED\", \"<ISO>\", \"<ISO>\"]"
+        ],
+        "table": "secure.secrets_inventory"
+      },
+      {
+        "columns": [
+          "job_id",
+          "src_cluster",
+          "dst_cluster",
+          "table_name",
+          "rows_copied",
+          "duration_ms",
+          "status",
+          "started_at",
+          "finished_at",
+          "run_by"
+        ],
+        "error": null,
+        "rows": [
+          "[\"repl_audit_20260311_03\", \"secure-ch\", \"dr-secure-ch\", \"secure.audit_log\", 8831, 23110, \"warn\", \"<ISO>\", \"<ISO>\", \"svc-secops\"]",
+          "[\"repl_orders_20260311_01\", \"eu-1-ch\", \"dr-eu-1-ch\", \"analytics.orders\", 12034, 14820, \"ok\", \"<ISO>\", \"<ISO>\", \"svc-etl\"]",
+          "[\"repl_sessions_20260311_02\", \"eu-1-ch\", \"dr-eu-1-ch\", \"analytics.sessions\", 984221, 90755, \"ok\", \"<ISO>\", \"<ISO>\", \"svc-etl\"]"
+        ],
+        "table": "warehouse.replication_jobs"
+      }
+    ],
+    "table_names": [
+      "billing.invoices",
+      "billing.payment_attempts",
+      "secure.audit_log",
+      "secure.secrets_inventory",
+      "warehouse.replication_jobs"
+    ],
+    "table_targets": [
+      "billing.invoices",
+      "billing.payment_attempts",
+      "secure.audit_log",
+      "secure.secrets_inventory",
+      "warehouse.replication_jobs"
+    ]
+  }
+]

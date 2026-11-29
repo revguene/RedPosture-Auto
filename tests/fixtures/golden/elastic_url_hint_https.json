@@ -1,0 +1,421 @@
+[
+  {
+    "access_level": "more_than_read",
+    "anonymous_root_status": 401,
+    "api_key_probe_error": null,
+    "api_key_probe_status": "not_run",
+    "attempted_credentials": [
+      {
+        "auth_error_detail": null,
+        "auth_probe_endpoint": "/_security/_authenticate",
+        "auth_probe_http_status": 200,
+        "auth_probe_status": "verified",
+        "credential_cluster_access": "allowed",
+        "credential_delete_access": "allowed",
+        "credential_documents_access": "allowed",
+        "credential_documents_scope": {
+          "catalogue_known": true,
+          "exhaustive_visible": true,
+          "global_access_inferred": false,
+          "indices": [
+            ".security-7",
+            "finance-transactions-2026.05",
+            "redposture-discover-corpus-v2",
+            "redposture-logs-2026.05",
+            "redposture-secrets-2026.05"
+          ],
+          "kind": "visible_indices"
+        },
+        "credential_indices_access": "allowed",
+        "credential_indices_count": 5,
+        "credential_nodes_access": "allowed",
+        "credential_nodes_count": 1,
+        "credential_probe_cleanup": "complete",
+        "credential_probe_index": "redposture-access-probe-<RUN_ID>",
+        "credential_resource_access_checked": true,
+        "credential_users_access": "allowed",
+        "credential_users_count": 8,
+        "credential_write_access": "allowed",
+        "error": null,
+        "network_attempted": true,
+        "password": "changeme",
+        "source": "provided",
+        "status": "valid_credentials",
+        "username": "elastic",
+        "verification_capability": "identity_endpoint_supported"
+      }
+    ],
+    "auth_error_detail": null,
+    "auth_probe_endpoint": "/_security/_authenticate",
+    "auth_probe_http_status": 200,
+    "auth_probe_status": "verified",
+    "auth_required": true,
+    "auth_valid": true,
+    "can_manage": true,
+    "can_manage_security": true,
+    "can_read": true,
+    "can_write": true,
+    "cat_endpoints": [
+      "/_cat/aliases",
+      "/_cat/aliases/",
+      "/_cat/allocation",
+      "/_cat/count",
+      "/_cat/count/",
+      "/_cat/fielddata",
+      "/_cat/fielddata/",
+      "/_cat/health",
+      "/_cat/indices",
+      "/_cat/indices/",
+      "/_cat/master",
+      "/_cat/ml/anomaly_detectors/",
+      "/_cat/ml/data_frame/analytics",
+      "/_cat/ml/data_frame/analytics/",
+      "/_cat/ml/datafeeds",
+      "/_cat/ml/datafeeds/",
+      "/_cat/ml/trained_models",
+      "/_cat/ml/trained_models/",
+      "/_cat/nodeattrs",
+      "/_cat/nodes",
+      "/_cat/pending_tasks",
+      "/_cat/plugins",
+      "/_cat/recovery",
+      "/_cat/recovery/",
+      "/_cat/repositories",
+      "/_cat/segments",
+      "/_cat/segments/",
+      "/_cat/shards",
+      "/_cat/shards/",
+      "/_cat/snapshots/",
+      "/_cat/tasks",
+      "/_cat/templates",
+      "/_cat/thread_pool",
+      "/_cat/thread_pool/",
+      "/_cat/transforms",
+      "/_cat/transforms/",
+      "/_ingest/pipeline",
+      "/_remote/info"
+    ],
+    "cat_plugins": null,
+    "cluster_error": null,
+    "cluster_health": null,
+    "cluster_nodes": null,
+    "credential_accepted": true,
+    "credential_cluster_access": "allowed",
+    "credential_delete_access": "allowed",
+    "credential_documents_access": "allowed",
+    "credential_documents_scope": {
+      "catalogue_known": true,
+      "exhaustive_visible": true,
+      "global_access_inferred": false,
+      "indices": [
+        ".security-7",
+        "finance-transactions-2026.05",
+        "redposture-discover-corpus-v2",
+        "redposture-logs-2026.05",
+        "redposture-secrets-2026.05"
+      ],
+      "kind": "visible_indices"
+    },
+    "credential_indices_access": "allowed",
+    "credential_indices_count": 5,
+    "credential_nodes_access": "allowed",
+    "credential_nodes_count": 1,
+    "credential_probe_cleanup": "complete",
+    "credential_probe_index": "redposture-access-probe-<RUN_ID>",
+    "credential_resource_access_checked": true,
+    "credential_users_access": "allowed",
+    "credential_users_count": 8,
+    "credential_verification": {
+      "capability": "identity_endpoint_supported",
+      "credential_accepted": true,
+      "identity_verified": true,
+      "status": "verified",
+      "supported_endpoint": "/_security/_authenticate",
+      "unsupported_endpoints": []
+    },
+    "credential_write_access": "allowed",
+    "credentials_source": "provided",
+    "defcreds_enabled": false,
+    "detect_confidence": "high",
+    "detect_probe_trace": [
+      {
+        "error": null,
+        "scheme": "http",
+        "signal_kind": "hard_positive",
+        "signals": [
+          "security_exception_missing_auth"
+        ],
+        "status": 401,
+        "transport_error": null,
+        "vendor": "elasticsearch"
+      }
+    ],
+    "detect_signals": [
+      "security_exception_missing_auth"
+    ],
+    "detection_signals": [
+      "elastic.probe",
+      "elastic.product_fingerprint"
+    ],
+    "detection_status": "confirmed",
+    "discover": false,
+    "discover_error": null,
+    "discover_error_detail": null,
+    "discover_results": null,
+    "effective_username": "elastic",
+    "endpoint_diagnostics": [
+      {
+        "endpoint": "/_cat?help",
+        "error": null,
+        "status": 400
+      },
+      {
+        "endpoint": "/_cat/",
+        "error": null,
+        "status": 200
+      },
+      {
+        "endpoint": "/_cat/aliases",
+        "error": null,
+        "status": 200
+      },
+      {
+        "endpoint": "/_cat/aliases/",
+        "error": null,
+        "status": 200
+      },
+      {
+        "endpoint": "/_cat/allocation",
+        "error": null,
+        "status": 200
+      },
+      {
+        "endpoint": "/_cat/component_templates/_cat/ml/anomaly_detectors",
+        "error": null,
+        "status": 400
+      },
+      {
+        "endpoint": "/_cat/count",
+        "error": null,
+        "status": 200
+      },
+      {
+        "endpoint": "/_cat/count/",
+        "error": null,
+        "status": 200
+      },
+      {
+        "endpoint": "/_cat/fielddata",
+        "error": null,
+        "status": 200
+      },
+      {
+        "endpoint": "/_cat/fielddata/",
+        "error": null,
+        "status": 200
+      },
+      {
+        "endpoint": "/_cat/health",
+        "error": null,
+        "status": 200
+      },
+      {
+        "endpoint": "/_cat/indices",
+        "error": null,
+        "status": 200
+      },
+      {
+        "endpoint": "/_cat/indices/",
+        "error": null,
+        "status": 200
+      },
+      {
+        "endpoint": "/_cat/master",
+        "error": null,
+        "status": 200
+      },
+      {
+        "endpoint": "/_cat/ml/anomaly_detectors/",
+        "error": null,
+        "status": 200
+      },
+      {
+        "endpoint": "/_cat/ml/data_frame/analytics",
+        "error": null,
+        "status": 200
+      },
+      {
+        "endpoint": "/_cat/ml/data_frame/analytics/",
+        "error": null,
+        "status": 200
+      },
+      {
+        "endpoint": "/_cat/ml/datafeeds",
+        "error": null,
+        "status": 200
+      },
+      {
+        "endpoint": "/_cat/ml/datafeeds/",
+        "error": null,
+        "status": 200
+      },
+      {
+        "endpoint": "/_cat/ml/trained_models",
+        "error": null,
+        "status": 200
+      },
+      {
+        "endpoint": "/_cat/ml/trained_models/",
+        "error": null,
+        "status": 200
+      },
+      {
+        "endpoint": "/_cat/nodeattrs",
+        "error": null,
+        "status": 200
+      },
+      {
+        "endpoint": "/_cat/nodes",
+        "error": null,
+        "status": 200
+      },
+      {
+        "endpoint": "/_cat/pending_tasks",
+        "error": null,
+        "status": 200
+      },
+      {
+        "endpoint": "/_cat/plugins",
+        "error": null,
+        "status": 200
+      },
+      {
+        "endpoint": "/_cat/recovery",
+        "error": null,
+        "status": 200
+      },
+      {
+        "endpoint": "/_cat/recovery/",
+        "error": null,
+        "status": 200
+      },
+      {
+        "endpoint": "/_cat/repositories",
+        "error": null,
+        "status": 200
+      },
+      {
+        "endpoint": "/_cat/segments",
+        "error": null,
+        "status": 200
+      },
+      {
+        "endpoint": "/_cat/segments/",
+        "error": null,
+        "status": 200
+      },
+      {
+        "endpoint": "/_cat/shards",
+        "error": null,
+        "status": 200
+      },
+      {
+        "endpoint": "/_cat/shards/",
+        "error": null,
+        "status": 200
+      },
+      {
+        "endpoint": "/_cat/snapshots/",
+        "error": null,
+        "status": 200
+      },
+      {
+        "endpoint": "/_cat/tasks",
+        "error": null,
+        "status": 200
+      },
+      {
+        "endpoint": "/_cat/templates",
+        "error": null,
+        "status": 200
+      },
+      {
+        "endpoint": "/_cat/thread_pool",
+        "error": null,
+        "status": 200
+      },
+      {
+        "endpoint": "/_cat/thread_pool/",
+        "error": null,
+        "status": 200
+      },
+      {
+        "endpoint": "/_cat/transforms",
+        "error": null,
+        "status": 200
+      },
+      {
+        "endpoint": "/_cat/transforms/",
+        "error": null,
+        "status": 200
+      },
+      {
+        "endpoint": "/_ingest/pipeline",
+        "error": null,
+        "status": 200
+      },
+      {
+        "endpoint": "/_remote/info",
+        "error": null,
+        "status": 200
+      }
+    ],
+    "endpoints_error": null,
+    "error": null,
+    "host": "127.0.0.1",
+    "identity_verified": true,
+    "insecure_effective": false,
+    "is_elastic": true,
+    "misconfig_error": null,
+    "misconfig_findings": null,
+    "module": "elastic",
+    "network_attempted": true,
+    "plugins_error": null,
+    "port": 19201,
+    "provided_credentials": true,
+    "provided_password": "changeme",
+    "provided_token": false,
+    "provided_username": "elastic",
+    "rights_error": null,
+    "scheme": "http",
+    "server_version_error": null,
+    "server_version_source": "authenticated",
+    "service": "elastic",
+    "show_cluster": false,
+    "show_endpoints": true,
+    "show_plugins": false,
+    "show_users": false,
+    "stages": [
+      {
+        "attempt": 1,
+        "error": null,
+        "result": "ok",
+        "stage_name": "detect_protocol"
+      },
+      {
+        "attempt": 1,
+        "error": null,
+        "result": "auth_required",
+        "stage_name": "auth_inference_credentials"
+      }
+    ],
+    "status": "valid_credentials",
+    "tls_auto_plain": false,
+    "transport_error_kind": null,
+    "transport_errors": {},
+    "users": null,
+    "users_error": null,
+    "vendor": "elasticsearch",
+    "verification_capability": "identity_endpoint_supported"
+  }
+]

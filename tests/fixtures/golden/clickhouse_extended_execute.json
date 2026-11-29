@@ -1,0 +1,147 @@
+[
+  {
+    "_clickhouse_disk_live_emitted": false,
+    "_discover_findings_streamed": false,
+    "action_statuses": {
+      "columns": "not_requested",
+      "databases": "not_requested",
+      "discover": "not_requested",
+      "dump": "not_requested",
+      "execute": "ok",
+      "sql": "not_requested",
+      "tables": "not_requested"
+    },
+    "admin_capability": false,
+    "auth_required": true,
+    "auth_status": "valid",
+    "auth_transport_attempts": 1,
+    "credential_attempt_count": 1,
+    "credential_attempts": [
+      {
+        "credential_capabilities": {
+          "admin_capability": false,
+          "capability_error": null,
+          "database_count": 7,
+          "execute_capability": true,
+          "execute_capability_reason": "active capability probe complete",
+          "read_capability": true,
+          "server_implementation": {
+            "evidence": "authenticated_version_and_build_name",
+            "product": "ClickHouse",
+            "scope": "sql_backend"
+          }
+        },
+        "error": null,
+        "ok": true,
+        "password": "default",
+        "source": "provided",
+        "token": null,
+        "username": "default"
+      }
+    ],
+    "credential_capabilities": {
+      "admin_capability": false,
+      "capability_error": null,
+      "database_count": 7,
+      "execute_capability": true,
+      "execute_capability_reason": "active capability probe complete",
+      "read_capability": true,
+      "server_implementation": {
+        "evidence": "authenticated_version_and_build_name",
+        "product": "ClickHouse",
+        "scope": "sql_backend"
+      }
+    },
+    "credentials_source": "provided",
+    "database": "default",
+    "database_count": 7,
+    "database_fallback": false,
+    "database_names": null,
+    "default_credentials": false,
+    "defcreds_enabled": false,
+    "detection_error_kind": "auth",
+    "detection_signals": [
+      "clickhouse.probe",
+      "clickhouse.product_fingerprint"
+    ],
+    "detection_status": "confirmed",
+    "discover_report": null,
+    "discover_requested": false,
+    "effective_database": "default",
+    "effective_password": "default",
+    "effective_username": "default",
+    "error": null,
+    "execute_attempted": true,
+    "execute_capability": true,
+    "execute_command": "id",
+    "execute_error": null,
+    "execute_exit_code": 0,
+    "execute_ok": true,
+    "execute_output": [
+      "uid=101(clickhouse) gid=101(clickhouse) groups=101(clickhouse),0(root)"
+    ],
+    "execute_truncated": false,
+    "host": "127.0.0.1",
+    "is_clickhouse": true,
+    "module": "clickhouse",
+    "operational_failure": false,
+    "partial": false,
+    "partial_reasons": [],
+    "port": 19000,
+    "protocol": "native",
+    "provided_credentials": true,
+    "provided_credentials_ok": true,
+    "provided_password": "default",
+    "provided_username": "default",
+    "read_capability": true,
+    "requested_database": "default",
+    "requested_operation_failure": false,
+    "service": "clickhouse",
+    "show_columns": false,
+    "show_columns_limit": null,
+    "show_databases": false,
+    "show_databases_limit": null,
+    "show_tables": false,
+    "show_tables_limit": null,
+    "sql_attempted": false,
+    "sql_command": null,
+    "sql_error": null,
+    "sql_ok": null,
+    "sql_output": null,
+    "stages": [
+      {
+        "attempt": 1,
+        "error": null,
+        "result": "ok",
+        "stage_name": "detect_protocol"
+      },
+      {
+        "attempt": 1,
+        "error": null,
+        "result": "ok",
+        "stage_name": "auth_inference_credentials"
+      },
+      {
+        "attempt": 1,
+        "error": null,
+        "result": "ok",
+        "stage_name": "access_capabilities"
+      },
+      {
+        "attempt": 1,
+        "error": null,
+        "result": "ok",
+        "stage_name": "data"
+      }
+    ],
+    "status": "valid_credentials",
+    "table_access": [],
+    "table_columns": [],
+    "table_columns_info": [],
+    "table_dump_enabled": false,
+    "table_dump_limit": null,
+    "table_dumps": [],
+    "table_names": null,
+    "table_targets": []
+  }
+]

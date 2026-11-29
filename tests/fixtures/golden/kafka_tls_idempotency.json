@@ -1,0 +1,286 @@
+[
+  {
+    "attempted_credentials": [
+      {
+        "error": "SASL auth failed: Authentication failed: Invalid username or password",
+        "password": "12345678",
+        "provided_credentials_ok": false,
+        "source": "default",
+        "status": "auth_required",
+        "username": "admin"
+      },
+      {
+        "credential_capabilities": {
+          "topic_count": 2
+        },
+        "error": null,
+        "password": "admin",
+        "provided_credentials_ok": true,
+        "source": "default",
+        "status": "weak_default_creds",
+        "username": "admin"
+      },
+      {
+        "error": "SASL auth failed: Authentication failed: Invalid username or password",
+        "password": "admin-secret",
+        "provided_credentials_ok": false,
+        "source": "default",
+        "status": "auth_required",
+        "username": "admin"
+      },
+      {
+        "error": "SASL auth failed: Authentication failed: Invalid username or password",
+        "password": "changeme",
+        "provided_credentials_ok": false,
+        "source": "default",
+        "status": "auth_required",
+        "username": "admin"
+      },
+      {
+        "error": "SASL auth failed: Authentication failed: Invalid username or password",
+        "password": "kafka",
+        "provided_credentials_ok": false,
+        "source": "default",
+        "status": "auth_required",
+        "username": "admin"
+      },
+      {
+        "error": "SASL auth failed: Authentication failed: Invalid username or password",
+        "password": "password",
+        "provided_credentials_ok": false,
+        "source": "default",
+        "status": "auth_required",
+        "username": "admin"
+      },
+      {
+        "error": "SASL auth failed: Authentication failed: Invalid username or password",
+        "password": "broker",
+        "provided_credentials_ok": false,
+        "source": "default",
+        "status": "auth_required",
+        "username": "broker"
+      },
+      {
+        "credential_capabilities": {
+          "topic_count": 2
+        },
+        "error": null,
+        "password": "brokerpass",
+        "provided_credentials_ok": true,
+        "source": "default",
+        "status": "weak_default_creds",
+        "username": "broker"
+      },
+      {
+        "error": "SASL auth failed: Authentication failed: Invalid username or password",
+        "password": "client",
+        "provided_credentials_ok": false,
+        "source": "default",
+        "status": "auth_required",
+        "username": "client"
+      },
+      {
+        "error": "SASL auth failed: Authentication failed: Invalid username or password",
+        "password": "admin",
+        "provided_credentials_ok": false,
+        "source": "default",
+        "status": "auth_required",
+        "username": "kafka"
+      },
+      {
+        "error": "SASL auth failed: Authentication failed: Invalid username or password",
+        "password": "changeme",
+        "provided_credentials_ok": false,
+        "source": "default",
+        "status": "auth_required",
+        "username": "kafka"
+      },
+      {
+        "credential_capabilities": {
+          "topic_count": 2
+        },
+        "error": null,
+        "password": "kafka",
+        "provided_credentials_ok": true,
+        "source": "default",
+        "status": "weak_default_creds",
+        "username": "kafka"
+      },
+      {
+        "error": "SASL auth failed: Authentication failed: Invalid username or password",
+        "password": "password",
+        "provided_credentials_ok": false,
+        "source": "default",
+        "status": "auth_required",
+        "username": "kafka"
+      },
+      {
+        "error": "SASL auth failed: Authentication failed: Invalid username or password",
+        "password": "zookeeper",
+        "provided_credentials_ok": false,
+        "source": "default",
+        "status": "auth_required",
+        "username": "kafka"
+      },
+      {
+        "error": "SASL auth failed: Authentication failed: Invalid username or password",
+        "password": "password",
+        "provided_credentials_ok": false,
+        "source": "default",
+        "status": "auth_required",
+        "username": "service"
+      },
+      {
+        "error": "SASL auth failed: Authentication failed: Invalid username or password",
+        "password": "service",
+        "provided_credentials_ok": false,
+        "source": "default",
+        "status": "auth_required",
+        "username": "service"
+      },
+      {
+        "error": "SASL auth failed: Authentication failed: Invalid username or password",
+        "password": "password",
+        "provided_credentials_ok": false,
+        "source": "default",
+        "status": "auth_required",
+        "username": "user"
+      },
+      {
+        "error": "SASL auth failed: Authentication failed: Invalid username or password",
+        "password": "user",
+        "provided_credentials_ok": false,
+        "source": "default",
+        "status": "auth_required",
+        "username": "user"
+      }
+    ],
+    "auth_flow": "sasl_handshake",
+    "auth_required": true,
+    "cluster_permissions": {
+      "create": true,
+      "delete": true
+    },
+    "credential_attempts": [
+      {
+        "error": null,
+        "ok": true,
+        "password": "admin",
+        "token": null,
+        "username": "admin"
+      }
+    ],
+    "credential_capabilities": {
+      "topic_count": 2
+    },
+    "defcreds_enabled": true,
+    "dump": true,
+    "dump_coverage": {
+      "complete": true,
+      "error": null,
+      "failed_count": 0,
+      "not_attempted_count": 0,
+      "partial_count": 0,
+      "requested_count": 2,
+      "status": "complete",
+      "successful_count": 2,
+      "topics": [
+        {
+          "error": null,
+          "message_count": 1,
+          "status": "success",
+          "topic": "tls.audit"
+        },
+        {
+          "error": null,
+          "message_count": 2,
+          "status": "success",
+          "topic": "tls.orders"
+        }
+      ]
+    },
+    "dump_error": null,
+    "dump_errors": {},
+    "dump_partial": false,
+    "dump_results": {
+      "tls.audit": [
+        "<KAFKA_OFFSET> {\"event\":\"sasl_ssl_login\",\"user\":\"admin\",\"broker\":\"kafka-tls\"}"
+      ],
+      "tls.orders": [
+        "<KAFKA_OFFSET> {\"order_id\":\"tls-4001\",\"status\":\"queued\",\"tenant\":\"tls\"}",
+        "<KAFKA_OFFSET> {\"order_id\":\"tls-4002\",\"status\":\"processed\",\"tenant\":\"tls\"}"
+      ]
+    },
+    "dump_topics": [
+      "tls.audit",
+      "tls.orders"
+    ],
+    "effective_username": "admin",
+    "error": null,
+    "host": "127.0.0.1",
+    "is_kafka": true,
+    "max_messages": 5,
+    "max_messages_explicit": true,
+    "module": "kafka",
+    "partial": false,
+    "port": 29093,
+    "provided_credentials": false,
+    "provided_credentials_ok": true,
+    "provided_password": null,
+    "provided_username": "admin",
+    "query_topic": null,
+    "query_topic_value": null,
+    "rce": false,
+    "rce_probe_performed": true,
+    "service": "kafka",
+    "show_topics": true,
+    "show_topics_limit": null,
+    "stages": [
+      {
+        "attempt": 1,
+        "error": null,
+        "result": "ok",
+        "stage_name": "detect_protocol"
+      },
+      {
+        "attempt": 1,
+        "error": null,
+        "result": "ok",
+        "stage_name": "auth_inference_credentials"
+      },
+      {
+        "attempt": 1,
+        "error": null,
+        "result": "ok",
+        "stage_name": "access_capabilities"
+      },
+      {
+        "attempt": 1,
+        "error": null,
+        "result": "ok",
+        "stage_name": "data"
+      }
+    ],
+    "status": "weak_default_creds",
+    "topic_count": 2,
+    "topic_messages": null,
+    "topic_permissions": {
+      "tls.audit": {
+        "read": true,
+        "write": null
+      },
+      "tls.orders": {
+        "read": true,
+        "write": null
+      }
+    },
+    "topic_read_error": null,
+    "topics": [
+      "tls.audit",
+      "tls.orders"
+    ],
+    "transport": "tls",
+    "transport_mode": "tls",
+    "write_result": null
+  }
+]

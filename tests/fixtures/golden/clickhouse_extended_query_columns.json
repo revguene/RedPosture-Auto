@@ -1,0 +1,131 @@
+[
+  {
+    "admin_capability": true,
+    "attempted_credentials": 1,
+    "auth_attempts": [
+      {
+        "error": "",
+        "ok": true,
+        "password": "default",
+        "source": "provided",
+        "username": "default"
+      }
+    ],
+    "auth_required": true,
+    "auth_transport_attempts": 1,
+    "credentials_source": "provided",
+    "database": "secure",
+    "database_count": 7,
+    "database_names": [
+      "INFORMATION_SCHEMA",
+      "billing",
+      "default",
+      "information_schema",
+      "secure"
+    ],
+    "default_credentials": false,
+    "defcreds_enabled": false,
+    "effective_password": "default",
+    "effective_username": "default",
+    "error": null,
+    "execute_attempted": false,
+    "execute_capability": true,
+    "execute_command": null,
+    "execute_error": null,
+    "execute_ok": null,
+    "execute_output": null,
+    "host": "127.0.0.1",
+    "is_clickhouse": true,
+    "module": "clickhouse",
+    "port": 19000,
+    "protocol": "native",
+    "provided_credentials": true,
+    "provided_credentials_ok": true,
+    "provided_password": "default",
+    "provided_username": "default",
+    "read_capability": true,
+    "service": "clickhouse",
+    "show_columns": true,
+    "show_columns_limit": 5,
+    "show_databases": true,
+    "show_databases_limit": 5,
+    "show_tables": true,
+    "show_tables_limit": 5,
+    "sql_attempted": true,
+    "sql_command": "select secret_name, owner from secure.secrets_inventory limit 2",
+    "sql_error": null,
+    "sql_ok": true,
+    "sql_output": [
+      "[\"billing/gateway/api_key\", \"svc-billing\"]",
+      "[\"etl/s3/access_key\", \"svc-etl\"]"
+    ],
+    "stages": [
+      {
+        "attempt": 1,
+        "error": null,
+        "result": "ok",
+        "stage_name": "detect_protocol"
+      },
+      {
+        "attempt": 1,
+        "error": null,
+        "result": "ok",
+        "stage_name": "auth_inference_credentials"
+      },
+      {
+        "attempt": 1,
+        "error": null,
+        "result": "ok",
+        "stage_name": "access_capabilities"
+      },
+      {
+        "attempt": 1,
+        "error": null,
+        "result": "ok",
+        "stage_name": "data"
+      }
+    ],
+    "status": "valid_credentials",
+    "table_columns": [
+      "owner",
+      "value_hint"
+    ],
+    "table_columns_info": [
+      {
+        "columns": [
+          "owner",
+          "value_hint"
+        ],
+        "error": null,
+        "table": "secure.secrets_inventory"
+      }
+    ],
+    "table_dump_enabled": true,
+    "table_dump_limit": 5,
+    "table_dumps": [
+      {
+        "columns": [
+          "owner",
+          "value_hint"
+        ],
+        "error": null,
+        "rows": [
+          "[\"svc-billing\", \"billing-api-key-2026\"]",
+          "[\"svc-etl\", \"AKIA...REDACTED\"]",
+          "[\"svc-reporting\", \"vault://prod/clickhouse/reporting#password\"]"
+        ],
+        "table": "secure.secrets_inventory"
+      }
+    ],
+    "table_names": [
+      "billing.invoices",
+      "billing.payment_attempts",
+      "secure.audit_log",
+      "secure.secrets_inventory",
+      "warehouse.replication_jobs"
+    ],
+    "table_targets": [
+      "secure.secrets_inventory"
+    ]
+  }
+]
