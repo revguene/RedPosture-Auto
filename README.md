@@ -25,7 +25,7 @@ The `auto` command performs discovery and module selection automatically.
 
 Example:
 
-    ./.venv/bin/python redposture.py auto -t TARGET
+    python redposture.py auto -t TARGET
 
 The workflow is:
 
@@ -76,6 +76,8 @@ Create a virtual environment:
     python3 -m venv .venv
     source .venv/bin/activate
 
+Activate the virtual environment before running the commands below. All usage and testing examples assume it is active.
+
 Install the project:
 
     python -m pip install -e .
@@ -86,27 +88,27 @@ For development dependencies:
 
 Check the installation:
 
-    ./.venv/bin/python redposture.py --help
+    python redposture.py --help
 
 ## Usage
 
 ### Automatic discovery
 
-    ./.venv/bin/python redposture.py auto -t TARGET
+    python redposture.py auto -t TARGET
 
 Example:
 
-    ./.venv/bin/python redposture.py auto -t TARGET
+    python redposture.py auto -t TARGET
 
 ### Direct module execution
 
 Existing RedPosture modules can still be executed directly:
 
-    ./.venv/bin/python redposture.py MODULE -t TARGET
+    python redposture.py MODULE -t TARGET
 
 Show module-specific options:
 
-    ./.venv/bin/python redposture.py MODULE -h
+    python redposture.py MODULE -h
 
 The target format depends on the selected module and can include a host, `host:port`, URL, CIDR/range, comma-separated targets, or a file.
 
@@ -216,7 +218,7 @@ The operations listed above describe the command capabilities. Actual access and
 
 Run the test suite:
 
-    ./.venv/bin/python -m pytest
+    python -m pytest
 
 The automatic discovery and routing functionality is covered by tests in the `tests/` directory.
 
@@ -226,11 +228,12 @@ Create the development environment:
 
     python3 -m venv .venv
     source .venv/bin/activate
+
     python -m pip install -e '.[dev]'
 
 Run tests:
 
-    ./.venv/bin/python -m pytest
+    python -m pytest
 
 Run the repository checks:
 
