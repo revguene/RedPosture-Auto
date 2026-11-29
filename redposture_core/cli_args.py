@@ -546,6 +546,7 @@ def _build_selfcert_option_parser() -> argparse.ArgumentParser:
 
 
 _ROOT_HELP_GROUPS: tuple[tuple[str, tuple[tuple[str, str], ...]], ...] = (
+    ("Automatic workflow", (("auto", "discover services and route to audit modules"),)),
     ("Functional modules", (("spray", "credential verification across services"),)),
     (
         "Protocol & callback checks",
